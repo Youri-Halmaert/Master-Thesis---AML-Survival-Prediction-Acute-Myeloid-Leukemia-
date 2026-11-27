@@ -1,0 +1,228 @@
+{
+  "genes": [
+    "FLT3",
+    "KMT2A",
+    "NPM1",
+    "RUNX1",
+    "CD34",
+    "IDH1",
+    "KIT",
+    "IDH2",
+    "CD33",
+    "BCL2",
+    "AKT1",
+    "NRAS",
+    "CBFB",
+    "MYH11",
+    "NUP98",
+    "MPO",
+    "MTOR",
+    "NFKB1",
+    "CD38",
+    "ETV6",
+    "BCR",
+    "KRAS",
+    "MAPK1",
+    "CD47",
+    "FAM49B",
+    "CSK",
+    "NUP88",
+    "TPR",
+    "MRPL19"
+  ],
+  "clinical": [
+    "age",
+    "sex",
+    "ELN"
+  ],
+  "cohort_predictor": false,
+  "grids": {
+    "boosting": [
+      {
+        "depth": 1,
+        "trees": 100,
+        "learning_rate": 0.03
+      },
+      {
+        "depth": 1,
+        "trees": 100,
+        "learning_rate": 0.1
+      },
+      {
+        "depth": 1,
+        "trees": 300,
+        "learning_rate": 0.03
+      },
+      {
+        "depth": 1,
+        "trees": 300,
+        "learning_rate": 0.1
+      },
+      {
+        "depth": 2,
+        "trees": 100,
+        "learning_rate": 0.03
+      },
+      {
+        "depth": 2,
+        "trees": 100,
+        "learning_rate": 0.1
+      },
+      {
+        "depth": 2,
+        "trees": 300,
+        "learning_rate": 0.03
+      },
+      {
+        "depth": 2,
+        "trees": 300,
+        "learning_rate": 0.1
+      }
+    ],
+    "elastic_net": [
+      {
+        "l1_ratio": 0.1,
+        "fraction": 1.0
+      },
+      {
+        "l1_ratio": 0.1,
+        "fraction": 0.5
+      },
+      {
+        "l1_ratio": 0.1,
+        "fraction": 0.2
+      },
+      {
+        "l1_ratio": 0.1,
+        "fraction": 0.1
+      },
+      {
+        "l1_ratio": 0.1,
+        "fraction": 0.05
+      },
+      {
+        "l1_ratio": 0.1,
+        "fraction": 0.01
+      },
+      {
+        "l1_ratio": 0.5,
+        "fraction": 1.0
+      },
+      {
+        "l1_ratio": 0.5,
+        "fraction": 0.5
+      },
+      {
+        "l1_ratio": 0.5,
+        "fraction": 0.2
+      },
+      {
+        "l1_ratio": 0.5,
+        "fraction": 0.1
+      },
+      {
+        "l1_ratio": 0.5,
+        "fraction": 0.05
+      },
+      {
+        "l1_ratio": 0.5,
+        "fraction": 0.01
+      },
+      {
+        "l1_ratio": 0.9,
+        "fraction": 1.0
+      },
+      {
+        "l1_ratio": 0.9,
+        "fraction": 0.5
+      },
+      {
+        "l1_ratio": 0.9,
+        "fraction": 0.2
+      },
+      {
+        "l1_ratio": 0.9,
+        "fraction": 0.1
+      },
+      {
+        "l1_ratio": 0.9,
+        "fraction": 0.05
+      },
+      {
+        "l1_ratio": 0.9,
+        "fraction": 0.01
+      }
+    ],
+    "rsf": [
+      {
+        "leaf": 5,
+        "depth": null,
+        "max_features": "sqrt"
+      },
+      {
+        "leaf": 10,
+        "depth": null,
+        "max_features": "sqrt"
+      },
+      {
+        "leaf": 20,
+        "depth": null,
+        "max_features": "sqrt"
+      },
+      {
+        "leaf": 5,
+        "depth": 3,
+        "max_features": 1.0
+      },
+      {
+        "leaf": 10,
+        "depth": 3,
+        "max_features": 1.0
+      },
+      {
+        "leaf": 20,
+        "depth": 3,
+        "max_features": 1.0
+      },
+      {
+        "leaf": 10,
+        "depth": null,
+        "max_features": 0.5
+      },
+      {
+        "leaf": 20,
+        "depth": null,
+        "max_features": 0.5
+      }
+    ]
+  },
+  "n": 252,
+  "deaths": 98,
+  "seed": 20261125,
+  "validation": "archived 3 repeats x 5 outer x 3 inner",
+  "selection": "mean inner Uno36; all 3 folds; ties grid order",
+  "normalization": "same as panel29 Cox; train-only by German platform; published imputation unchanged",
+  "rsf_trees": 200,
+  "boosting_leaf": 10,
+  "boosting_subsample": 0.8,
+  "elastic_net_penalty": "all predictors penalized; alpha_max training-specific; no clinical exemption",
+  "source_sha256": {
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\outputs\\04_impute_sexe_remission_validation\\prepared.joblib": "e2d45a32bec16b2c5743e9c58389483f40d7050f558f876b99455af5eb28eeef",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\outputs\\04_impute_sexe_remission_validation\\clinique_validation_evaluation.csv": "af00969bc93ad8ab57ddd30d96eeb422a0b1d2c340c16472e3d9e9c693bf01d5",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\outputs\\08_optimisation\\audit_partitions.json": "c331a19ed2f0e7005565cc544922e756e541b1a0b7fed46524086bbcbe733417",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\outputs\\panel29_cox_20261125\\manifest.json": "e30546a2e153d3cf5afd7bf5efe9d5834737641ee91cd9c5cbc6b24ed1420f49",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\outputs\\panel29_cox_20261125\\comparaison_modeles.csv": "332b3b5774ed6787559a85a4155cffe3032bb1dd23cf27c62b5bb6073f61b561",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\outputs\\panel29_cox_20261125\\metrics_par_pli.csv": "30250d6478824eacb7fb998ed0f59ffce0ec970023fd087fbea2d478875ed56d",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\outputs\\panel29_cox_20261125\\predictions.csv": "eff73a3123f891b1e2b2600f302e193076cd7fd78de42f9a5fc324b319fe9484",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\src\\aml_pool.py": "f6e18ae0c9bc618f6e425647a737016c8fdad39ab9b706ae892e90c4554a04ba",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\src\\aml_imputed_validation.py": "cbc71153e29561a4f9b886e957641257455ce9ea97f0a27b5415a1cd977750d7",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\src\\aml_optimisation.py": "9ca22a24451a45290d4e0d0be097f34801da42896f5d9a58142c5d71c7eda347"
+  },
+  "script_sha256": "0039bec37a4173e56217d5d57ae30be26f37cb54b8e4f26e2a57aa0121235264",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scikit-survival": "0.28.0"
+  }
+}

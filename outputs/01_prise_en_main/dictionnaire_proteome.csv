@@ -1,0 +1,8 @@
+﻿Champ,Définition,Nature
+Mesure protéomique,Abondance préthérapeutique publiée en intensité log2,Diagnostic
+PG.ProteinAccessions,Clé du groupe ; plusieurs accessions séparées par ; possibles,Annotation
+PG.Genes,Symboles de gènes ; valeurs absentes ou multiples possibles,Annotation
+PG.UniProtIds,Identifiants UniProt publiés,Annotation
+PG.ProteinNames,Noms protéiques publiés,Annotation
+Nom d'acquisition,Fichier technique .raw de la ligne 2 du classeur,Technique
+Date d'acquisition extraite,Date contenue dans le nom technique ; ce n'est pas le diagnostic,Technique

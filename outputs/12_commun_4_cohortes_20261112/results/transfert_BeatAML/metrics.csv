@@ -1,0 +1,5 @@
+﻿fold,cohort,model,n,events,harrell,uno36,brier12,brier24
+1,BeatAML,null,127,70,0.5,,,
+1,BeatAML,clinical,127,70,0.7168344815403639,,,
+1,BeatAML,pca_proteomic,127,70,0.6076664900194312,,,
+1,BeatAML,pca_combined,127,70,0.724960254372019,,,

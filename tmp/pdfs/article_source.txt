@@ -1,0 +1,2083 @@
+
+=== PAGE 1 ===
+Article
+The proteogenomic subtypes of acute myeloid
+leukemia
+Graphical abstract Authors
+AshokKumarJayavelu,
+SebastianWolf,FlorianBuettner,...,
+HubertServe,MatthiasMann,
+AMLpatients(252)
+ThomasOellerich
+Genomics Proteomics Cytogenetics
+Correspondence
+ClinicalData AAAA AAAA Transcriptomics hubert.serve@kgu.de(H.S.),
+mmann@biochem.mpg.de(M.M.),
+MOFA thomas.oellerich@kgu.de(T.O.)
+Clusters In brief
+C-MitoC3C4C5 C6 Outcome Validationof Jayaveluetal.performanintegrated
+Mito-AML
+multi-omicsapproachtoelucidatethe
+Highexpressionof
+proteogenomiclandscapeofacute
+mitochondrialproteins
+myeloidleukemia.FiveproteomicAML
+subtypesareidentified,eachreflecting
+CI
+Proteomics specificbiologicalfeatures.One
+CI-dependent proteomicsubtype(Mito-AML)is
+respiration
+characterizedbyhighexpressionof
+CellLines
+PrimaryAMLblasts mitochondrialproteins,showspoor
+outcome,andishyper-dependenton
+complexI-dependentrespiration.
+Highlights
+d Proteogenomiccharacterizationofacutemyeloidleukemia
+blastsfrom252patients
+d IdentificationoffiveproteomicAMLsubtypeswithspecific
+biologicalfeatures
+d ProteomicsrevealsMito-AMLasahigh-risksubtypenot
+evidentingenomics
+d Mito-AMLishypersensitivetodrugstargetingmitochondrial
+complexI
+cimonegoetorP
+cimoetorP
+lanoitcnuF
+sisylana
+sepytbuSLMA
+ecnaveleR
+citsongaiD erutangiS
+GG
+Mito-high
+Mito-low
+Response
+toVenetoclax
+Jayaveluetal.,2022,CancerCell40,301–317
+March14,2022ª2022ElsevierInc.
+ll
+https://doi.org/10.1016/j.ccell.2022.02.006
+
+=== PAGE 2 ===
+ll
+Article
+The proteogenomic subtypes
+of acute myeloid leukemia
+AshokKumarJayavelu,1,4,26,27SebastianWolf,2,23,27FlorianBuettner,3,5,23,27GabrielaAlexe,6Bjo¨rnHa€upl,2,3,23
+FedericoComoglio,7ConstanzeSchneider,2CarmenDoebele,2,3DominikC.Fuhrmann,8SebastianWagner,2
+ElisaDonato,9,10CarolinAndresen,9,10AnneC.Wilke,2AlenaZindel,2,3DominiqueJahn,2,3BiancaSplettstoesser,1
+UwePlessmann,11SilviaMu€nch,2KhaliAbou-El-Ardat,2PhilippMakowka,2FabianAcker,2JuliusC.Enssle,2
+AnjaliCremer,2FrankSchnu€tgen,2,3,23NinaKurrle,2,3,23Bjo¨rnChapuy,12,24JensLo¨ber,12,24SylviaHartmann,13
+(Authorlistcontinuedonnextpage)
+1DepartmentofProteomicsandSignalTransduction,MaxPlanckInstituteofBiochemistry,Martinsried,Germany
+2DepartmentofMedicineII,Hematology/Oncology,UniversityHospitalFrankfurt,GoetheUniversity,Theodor-Stern-Kai7,Frankfurt,
+Germany
+3GermanCancerConsortium(DKTK),PartnerSiteFrankfurt/MainzandGermanCancerResearchCenter(DKFZ),Heidelberg,Germany
+4ClinicalCooperationUnitPediatricLeukemia,DKFZandDepartmentofPediatricOncology,HematologyandImmunology,Universityof
+Heidelberg,Germany
+5DepartmentofMedicine,UniversityHospitalFrankfurt,GoetheUniversity,Frankfurt,Germany
+6DivisionofHematology/Oncology,DepartmentofPediatricOncology,Dana-FarberCancerInstituteandBostonChildren’sHospital,Boston,
+MA,USA
+7enGeneStatisticsGmbH,Basel,Switzerland
+8DepartmentofBiochemistryI,GoetheUniversity,Frankfurt,Germany
+9DivisionofStemCellsandCancer,GermanCancerResearchCenter(DKFZ)andDKFZ-ZMBHAlliance,Heidelberg,Germany
+10HeidelbergInstituteforStemCellTechnologyandExperimentalMedicine(HI-STEMgGmbH),Heidelberg,Germany
+11BioanalyticalMassSpectrometryGroup,MaxPlanckInstituteforBiophysicalChemistry,Go¨ttingen,Germany
+12DepartmentofMedicalHematologyandOncology,UniversityMedicalCenterGo¨ttingen,Go¨ttingen,Germany
+13Dr.SenckenbergInstituteofPathology,UniversityHospitalFrankfurt,Frankfurt,Germany
+14FunctionalProteomics,InstituteofCardiovascularPhysiology,GoetheUniversity,Frankfurt,Germany
+15PatternRecognitionandDigitalMedicine,HeidelbergInstituteforStemCellTechnologyandExperimentalMedicine(HI-STEM),Heidelberg,
+Germany
+16ComputationalOncology,MolecularPrecisionOncologyProgram,NationalCenterforTumorDiseases(NCT)HeidelbergandGerman
+CancerResearchCenter(DKFZ),Heidelberg,Germany
+17InstituteofBioinformatics,UniversityMedicineGreifswald,Greifswald,Germany
+18ComputationalSystemsBiochemistryResearchGroup,MaxPlanckInstituteofBiochemistry,Martinsried,Germany
+19DepartmentofInternalMedicineI,UniversityHospitalCarlGustavCarusTUDresden,Dresden,Germany
+(Affiliationscontinuedonnextpage)
+SUMMARY
+Acutemyeloidleukemia(AML)isanaggressivebloodcancerwithapoorprognosis.Wereportacomprehen-
+siveproteogenomicanalysisofbonemarrowbiopsiesfrom252uniformlytreatedAMLpatientstoelucidate
+the molecularpathophysiologyof AML inorderto inform future diagnostic andtherapeutic approaches. In
+addition to in-depth quantitative proteomics, our analysis includes cytogenetic profiling and DNA/RNA
+sequencing.WeidentifyfiveproteomicAMLsubtypes,eachreflectingspecificbiologicalfeaturesspanning
+genomic boundaries. Two of these proteomic subtypes correlate with patient outcome, but none is exclu-
+sivelyassociatedwithspecificgenomicaberrations.Remarkably,onesubtype(Mito-AML),whichiscaptured
+only in the proteome, is characterized by high expression of mitochondrial proteins and confers poor
+outcome, with reduced remission rate and shorter overall survival on treatment with intensive induction
+chemotherapy. Functional analyses reveal that Mito-AML is metabolically wired toward stronger complex
+I-dependentrespirationandismoreresponsivetotreatmentwiththeBCL2inhibitorvenetoclax.
+INTRODUCTION withimmatureleukemicblastsleadingtobonemarrowfailure.
+GenomicstudieshaveidentifieddrivereventsinAML:mutations
+Acutemyeloidleukemia(AML)isaclinicallyandgeneticallyhet- andcytogeneticaberrations,whichdefineprognosticsubgroups
+erogeneous disease characterized by bone marrow infiltration and suggest drug targets (Do¨hner et al., 2017; Papaemmanuil
+CancerCell40,301–317,March14,2022ª2022ElsevierInc. 301
+
+=== PAGE 3 ===
+ll
+Article
+PeterJ.Wild,13IlkaWittig,14DanielHu€bschmann,9,10,15,16LarsKaderali,17Ju€rgenCox,18BernhardBru€ne,8
+ChristophRo¨llig,19ChristianThiede,19Bjo¨rnSteffen,2MartinBornha€user,19,20AndreasTrumpp,9,10,25
+HenningUrlaub,11,21KimberlyStegmaier,6,22HubertServe,2,3,23,*MatthiasMann,1,*andThomasOellerich2,3,23,28,*
+20NationalCenterforTumorDiseases,Dresden(NCT/UCC),Dresden,Germany
+21Bioanalytics,InstituteforClinicalChemistry,UniversityMedicalCenterGo¨ttingen,Go¨ttingen,Germany
+22TheBroadInstituteofMITandHarvard,Cambridge,MA02142,USA
+23FrankfurtCancerInstitute,GoetheUniversityFrankfurt,Frankfurt,Germany
+24DepartmentofHematology,OncologyandTumorImmunology,Charite´,CampusBenjaminFranklin,UniversityMedicineBerlin,Berlin,
+Germany
+25GermanCancerConsortium(DKTK),Heidelberg,Germany
+26HoppChildren’sCancerCenterHeidelberg-KiTZ,Heidelberg,Germany
+27Theseauthorscontributedequally
+28Leadcontact
+*Correspondence:hubert.serve@kgu.de(H.S.),mmann@biochem.mpg.de(M.M.),thomas.oellerich@kgu.de(T.O.)
+https://doi.org/10.1016/j.ccell.2022.02.006
+etal.,2016).Knowledgeoftheindividualgenomicfeaturesofa However,therearestillonlyveryfew,ifany,clinicallyrelevantbio-
+givenAMLhasbecomevaluablefordecisionsregardingtherapy markersanddiseasesubtypesthathavebeenidentifiedbythis
+stratification(DiNardoetal.,2018;Stoneetal.,2017).However, technology.Inrecentyearstheconstantimprovementofproteo-
+eventhoughgenomicshashelpedtoresolvesomeoftheclinical mic techniques has paved the way for very deep quantitative
+heterogeneity of AML and has revealed specific drug targets, profilingofcellularproteomes,nowmakingitpossibletoeluci-
+there remain many challenges. First, there continues to be a datethemolecularpathophysiologyofcancerbeyondmerege-
+mismatch between the genomic risk stratification and clinical nomicsandtosystematicallydefineproteogenomicdiseasesub-
+outcomeforsomeindividualpatients.Forexample,aconsider- typesandbiomarkerswithclinicalrelevance(Cosciaetal.,2018).
+ablenumberofpatientswithgeneticfeaturesassociatedwitha Here,wepresentanintegratedmulti-platformanalysisofpro-
+favorable outcome (e.g., Nucleophosmin [NPM1]-mutant and teinandgeneexpression,aswellascytogeneticsandsomatic
+core-bindingfactor[CBF]leukemias)infactshowpooroutcome mutations,tocapturetherewiringoftheintracellularproteome
+understandardtherapy,highlightingourincompleteunderstand- that appears to be caused by a combination of genomic and
+ingofthepathophysiologyofAMLanditsresponsetotherapy non-genomic mechanisms. Because the rewiring of the prote-
+(Lachowiezetal.,2020;Solhetal.,2014).Second,mostmutated ome is the downstream consequence of these mechanisms,
+effectors in AML are still not druggable, and their impact on we hypothesized that our approach may add to the current
+downstreamprocesses,suchasproteinnetworksandparticu- AMLclassificationbyidentifyingproteomicAMLsubtypeswith
+larly drug response, remains poorly understood (Shafer and specificclinicalandmolecularfeaturesthatcouldidentifythera-
+Grant,2016).Hencethereisastrongmedicalneedtoelucidate peuticvulnerabilitiesandaidintheidentificationofpathogenic
+themechanismsgoverningthemaintenanceofAMLasabasis mechanismsandpredictivebiomarkers.
+for identifying new drug targets. Moreover, future efforts are
+needed to refine AML classification beyond genomic features, RESULTS
+toimprovebiomarkeridentificationandtherapystratification.
+Morerecently,thecombinationtreatmentwithazacitidineplus DiscoveryofproteomicAMLsubtypesandtheir
+theBCL2antagonistvenetoclaxshowedstrongefficacyinAML biologicalfeatures
+patients who are ineligible for intensive induction therapy (Di- Ourmulti-platformapproachaimingattheidentificationofprote-
+Nardo et al., 2020). This efficacious ‘‘mutation-agnostic’’ omicandproteogenomic AMLsubgroupsincluded: (1)protein
+approachisnowregardedasthepreferredtherapyforsuchpa- expression,(2)geneexpression,aswellas(3)mutationand(4)
+tientsandhasbecomeanimportantbackboneforthedevelop- cytogeneticprofiling.Weperformedin-depthproteomequantifi-
+mentoffuturetherapies.Mechanistically,thiscombinationhasa cationofAMLsamplesusingoursensitivehigh-throughputsin-
+synergistic effect on AML cell survival, because it not only in- gle-runworkflow(Kulaketal.,2014).Inthisstudy,weidentified
+hibits antiapoptotic pathways but also disrupts energy supply 9,564distinctproteingroupsinAMLcellsatapeptideandprotein
+by inhibition of mitochondrial oxidative phosphorylation (OX- falsediscoveryrate(FDR)oflessthan1%.Thiscoveredady-
+PHOS),therebyinducingametaboliccrisisinAMLblasts(Pol- namicrangeofaproteinsignalspanningmorethansixorders
+lyea et al., 2018; Sharon et al., 2019). However, despite the ofmagnitude.Twocohortsoftreatment-naivepatientswerepro-
+high efficacy of this combination treatment, biomarkers for filed: a discovery cohort of 177 patients (proteome coverage
+response prediction are currently lacking, especially because 6,522proteins)andanindependentvalidationcohortof75pa-
+genomic markers showed only limited predictive value (Bhatt tients (proteome coverage 6,754 proteins) (Figure S1A). In the
+et al., 2020). More accurate response predictions, which go discoverycohort,proteinexpressionwasanalyzedquantitatively
+beyondgenomicaberrations,areneededforsomeofournewest by label-free mass spectrometry (Figure S1B) in Ficoll-
+approachestotreatingAML. enrichedbonemarrowblastsfrom177untreatedpatientswith
+Proteomicshaslongbeenseenasapromisingtechniquecom- AMLwhowerealltreatedbyintensiveinductionchemotherapy
+plementarytogenomicsforelucidatingcancerbiologyandiden- (cytarabine and daunorubicin; 7 + 3 regimen). This cohort
+tifyingdiagnosticandpredictivebiomarkers(Chopraetal.,2013). included de novo and secondary and therapy-related AML; it
+302 CancerCell40,301–317,March14,2022
+
+=== PAGE 4 ===
+ll
+Article
+investigate specific biological features of individual proteomic
+Table1. ClinicalcharacteristicsofAMLpatients
+subgroups. We identified biological profiles for all six clusters
+Discovery Validation
+(FigureS1D;TableS2).Acomparativeclusteranalysisrevealed
+cohort cohort
+thatC1andC2hadacommonprofiledominatedbyhighlyex-
+(N=177) (N=75)
+pressed mitochondrial proteins and mitochondria-related pro-
+Ageatfirstdiagnosis(years)
+cesses,distinctfromallotherclusters(FigureS1D).Therefore,
+Median 58 46
+we merged patients from those clusters to form a larger sub-
+Range 18.6–79.0 18.0–78.0 population (frequency 14%). We confirmed the unique mito-
+Femalesex,n(%) 72(40.7) 43(45.3) chondrial profile of this merged cluster by performing a gene
+EuropeanLeukemiaNetclassification,n/N(%) set variation analysis (GSVA) of all patients, and we analyzed
+Favorable 57/177(32.2) 49/75(65.3) the cluster-wise enrichment profiles of pathways that were
+Intermediate 84/177(47.5) 25/75(33.3) differentially regulated between the five consolidated clusters
+(FDR<0.01;Figure1C);werefertothemergedclusterasthe
+Adverse 36/177(20.3) 1/75(1.3)
+Mitocluster(C-Mito).Notably,enrichmentofmitochondrialpro-
+French-American-British(FAB)classification,n/N(%)
+teinswasnotcorrelatedwithmitochondrialmass(FigureS1E)or
+M0 8/177(4.5) 0/75(0)
+higher proliferation rates of the respective AML blasts as re-
+M1 32/177(18.1) 11/75(14.7) vealedbyanassessmentofKi-67expressionbyexpertpathol-
+M2 66/177(37.3) 25/75(33.3) ogists who were blinded for the proteomic cluster assignment
+M4 46/177(26.0) 9/75(12.0) (Figures S1F and S1G); therefore, C-Mito does not just reflect
+M4Eo 11/177(6.2) 20/75(26.7) more proliferative disease. Also, C-Mito was not enriched for
+M5 4/177(2.3) 0/75(0) anyspecificFrench-American-British(FAB)subtype,indicating
+that C-Mito is not linked to particular cellular differentiation
+M5a 2/177(1.1) 2/75(2.7)
+stages(TableS3).C3–6areassociatedwithprocessesrelated
+M5b 7/177(4.0) 1/75(1.3)
+toRNA-processing (C3),andmyeloidleukocyteactivationand
+M6 1/177(0.6) 0/75(0)
+immuneresponse(C4–6).C4andC6hadahigherfrequencyof
+Notclassified 0/177(0) 7/75(9.3) AMLwithmaturation(M2),whileC3wasenrichedforundifferen-
+Precursor,n/N(%) tiated (M0) and minimally differentiated (M1) AML and C5 for
+SecondaryAML 29/177(16.4) 2(2.7) myelomonocytic(M4)AML(TableS3),respectively.
+Therapy-relatedAML 7/177(4.0) 3(4.0) Our resource dataset allows assessment of protein expres-
+Whitebloodcountatfirstdiagnosis,mg/dL sion patterns in proteomic and genomic AML subtypes. To
+obtainmoredetailedinsightintoproteomicdifferencesamong
+Median 10,000 30,000
+the proteomic AML subtypes identified, we explored the
+Range 400–289,000 2,000–287,000
+expression patterns of transcription factors and kinases. We
+Secondinductioncycle,n/N(%) 126/177(71.2) 63/75(84.0)
+foundsignificantdifferencesinexpressionoftheseproteinclas-
+Allogeneicstemcell 104/177(58.8) 21/75(28.0) ses among the proteomic subtypes (Figures 1D and 1E). For
+transplantation,n/N(%)
+example,transcriptionfactorsofthesignaltransducersandac-
+SeealsoDataS3. tivators of transcription (STAT) family were less strongly ex-
+pressed in C-Mito (Figures 1D and S2A), which is interesting
+inlightofpreviousstudiesshowingthatSTATsareinvolvedin
+coveredallEuropeanLeukemiaNet(ELN)(Do¨hneretal.,2017)cy- the regulation of mitochondrial function (Meier and Larner,
+togeneticriskcategoriesandshowedoutcomessimilartothose 2014). Similarly, differences in the expression of kinases were
+ofpreviouslypublishedrepresentativeAMLcohorts(Bodduetal., observed. For example, a significant upregulation of pyruvate
+2019;Heroldetal.,2020)(Table1;Figure1A).Inaddition,tar- dehydrogenase kinases (PDHKs) in C-Mito, among others,
+getedsequencingofsomaticmutationsrevealedmutationfre- pointedtowardaspecificmetabolicwiringofthisAMLsubtype
+quenciessimilartothosepreviouslyreportedinAML(FigureS1C; (Figure1E).Ourproteogenomicresourcefurthermoreallowsthe
+DataS1).Cytogeneticaberrationsweredeterminedbyconven- investigation of protein drug targets. As an example, we as-
+tionalmetaphasekaryotypingandconfirmedbyfluorescencein sessedCD47expression,adrugtargetcurrentlyunderclinical
+situhybridizationduringroutinediagnostics(TableS1). evaluation (Sallman et al., 2019). Interestingly, we found that
+Tocharacterize patientsubpopulations withinthe proteomic CD47 expression was highly variable and is particularly up-
+landscape in the discovery cohort, we performed a distance- regulatedinC-MitoandC4(FiguresS2BandS2C),whichmight
+based analysis of the quantitative proteome data (Data S2, havetherapeuticimplications.
+filteredforquantifiedproteins).Wecomputedpairwisedistances To gain an integrated proteogenomic perspective, we next
+betweenpatientsandperformedunsupervisedhierarchicalclus- performedRNAsequencingtocharacterize(inadditiontomuta-
+tering to identify coherent proteomic subgroups of similar pa- tions,cytogenetics,andproteome)thetranscriptomeoftheAML
+tients (Figure 1B). This data-driven approach revealed six blasts from our discovery cohort (Table 1). We obtained tran-
+distinct proteomic subgroups (clusters [C] 1–6). Notably, none scriptome data for 136 patients in the discovery cohort, and
+ofthemshowedanexclusiveassociationwithanyspecificmu- 60,523 unique transcripts were quantified (Figure S1A; Data
+tation type or cytogenetic aberration. Next, we performed a S1).Thetranscriptomicdataobtainedwerestronglycorrelated
+pathway-based characterization of all proteomic clusters to with previously published gene expression analyses in AML
+CancerCell40,301–317,March14,2022 303
+
+=== PAGE 5 ===
+0 0 1 . . . 5 7 0 0 5 0 + + + ++ + + ++ ++ + +++ + + + +++ + + + + + + +++++ + + +++ ++ ++ + + ++ + + + +++ ++ + + + + + ++ + + +++++ + + +++++++ +++++++ + + +++ ++ + +++ + + + + ++ +++++ + + A D B C A P C N L H E O O T T F A A I I E O G G N M N D O U I F C S C L M I E R L A Y I A T O C T R I M O B O R E E I O S N S A N I P P L S T A O H R O N U T S R M IC E G O L A T R E O N A I Z B L A A R T C E IO T S E N P R O IU N M SE 0.25 + ++ S LE E U C K R O E C TI Y O T N E MIGRATION p = 0.00028 LEUKOCYTE MEDIATED IMMUNITY
+0.000 25 M 50 onths 75 100 M RN Y A E L E O X I P D O L R E T U K F O RO C M YT N E U A C C L T E IV U A S TION
+RNA PROCESSING VIRAL GENE EXPRESSION mRNA BINDING ncRNA METABOLIC PROCESS
+CHROMATIN
+MITOCHONDRIAL MATRIX
+AEROBIC RESPIRATION
+MITOCHONDRIAL PROTEIN COMPLEX
+Cluster
+C-
+Mit o
+Cl ust
+er 3
+Cl ust
+er 4
+Cl ust
+er 5
+Cl ust
+er 6 Sp
+− 0
+0 e .
+0
+a 5
+.5
+rman Rho Z-S
+0 1
+2 core
+−1
+Transcription Factors
+C-Mito
+C3
+C4
+C5
+C6
+DBD
+bHLH b C Z 2 IP H2 ZF Fo E r t k s head G H H A M o T m A N G e u /S o c d l o e o x a m r a re in cept O or thers* STA T T −box Kinases
+C-Mito
+C3
+C4
+C5
+C6
+Kinase Family
+A A G t C ypica C l AMK CK C 1 MGC Other STETK TKL
+(FigureS2D)(Leyetal.,2013).BecausecorrelationbetweenRNA ingalargeheterogeneityacrossgenesintermsofthecorrelation
+and protein has been reported to be highly variable and to be betweenRNAandproteininAMLblasts(FiguresS2EandS2F).
+dependent on the cellular models studied, we first compared Highlycorrelatedgene-proteinpairswereenrichedforpathways
+protein and RNA expression data in our cohort (Chen et al., relatedtoimmuneresponseandmicrobialdefense,whilegenes
+2002;Ghazalpouretal.,2011).Wefoundasignificantcorrelation associatedwiththemitochondrionhadasignificantlylowerab-
+(FDR<1%)for1,588outof5,702gene-proteinpairsthatwere solute correlation than other genes did (p = 0.005, Wilcoxon
+measuredinboththetranscriptomeandtheproteome,confirm- rank-sumtest;FigureS2G).
+lavivruS llarevO fo ytilibaborP 1.00 ++ 0.75 ++++++++ 0.50 + ++++++++++++ + + + + +++ + +++++ + ++++++++++++++++++++++++++++ + ++ 0.25 p = 0.0033
+0.000 25 50 75 100 Months
+IntermediateN 8 o 4 . at ris 4 k 1 16 4 0 Favorable57 37 22 7 0 Adverse36 12 5 2 0 0 25 50 75 100
+lavivruS eerf−espaleR fo ytilibaborP 1.00 ++ 0.75 +++++ +++ 0.50 +++ + +++ ++ + ++ + + + + +++ + + + +++ + ++++++ ++++ + + +++ + + + + ++ + ++++ + + + 0.25 + ++ p < 0.0001
+0.000 25 50 75 100 Months
+Inte F r a m vo e r d a ia b t le eN 5 5 o 0 7 . at ris 2 2 k 5 7 1 1 4 3 6 2 0 0 Adverse17 5 0 0 0 0 25 50 75 100
+lavivruS eerf−tnevE fo ytilibaborP
+ll
+Article
+A C
+No. at risk Inte F r a m vo e r d a ia b t le e 5 8 7 4 2 2 5 7 1 1 4 3 6 2 0 0 Adverse36 5 0 0 0 0 25 50 75 100
+B
+t(8;21)(q22;q22.1)
+inv(16)
+NPM1 FLT3 FLT3 ITD VAF NPM1/FLT3 ITD
+ELN 2017 FAB
+D
+E
+NPM1/FLT3 ELN 2017 FLT3 FAB
+NPM1mut/FLT3WT Intermediate WT M0
+Distance NPM1mut/FLT3 ITDlow* Favorable ITD M1
+120 NPM1mut/FLT3 ITDhigh* Adverse TKD M2
+6 8 10 0 0 0 N N N P P P M M M 1 1 1 W W W T T T / / / F F F L L L T T T 3 3 3 W I I T T T D D l h o i w gh * * NPM W M 1 u T t FLT V V 3 A A I F F T < D ≥ 0 0 . . 5 5 M M M M 5 5 4 4 a Eo
+1 2 3 4 55 6 Cluster M5b
+M6
+Figure1. ProteomicAMLsubtypes
+Mass-spectrometry-basedlabel-freequantificationofproteinsinbonemarrow-derivedAMLblastsfrom177untreatedAMLpatients.
+(A)SurvivalprobabilitystratifiedbyELNclassificationofcytogeneticrisk.Overall,relapse-free,andevent-freesurvivalareshownforthe177patientsbelongingto
+thediscoverycohort.
+(B)Unsupervised,hierarchicalclusteringofpatient-patientdistances.Rowsandcolumnscorrespondtopatients,witheachentryintheheatmapquantifyingthe
+distancebetweentwopatients.Theclusteringisusedtodefinesixdistinctclusters(C1–C6,color-coded).Annotationsatthetopoftheheatmapshowpatientrisk
+categoryaccordingtotheELNandFABclassification,mutations,andcytogeneticaberrations.
+(C)Cluster-wiseup-anddownregulationofgenesetvariationanalysis(GSVA)scoresbasedondifferentiallyregulatedGeneOntology(GO)pathways(left
+heatmap;shownasredandblue,respectively).Cluster-wiseSpearmancorrelationcoefficientoftheproteomeandthetranscriptomefortheannotatedpathways
+(rightheatmap,dotsmarksignificantlycorrelatedpathwayswithp<0.05,Benjamini-Hochberg-corrected).
+(D)Cluster-wiseup-anddownregulationoftranscriptionfactors.Thetopannotationcolor-codesDNA-bindingdomains(DBD,othersincludingunknown,THAP
+finger,C2H2ZF;Homeodomain,MBD,BEDZF,CENPB,SMAD,Homeodomain;POU,CSD,AThook,Rel,RFX,SAND,CxxC,CUT;Homeodomain,MBD;AThook,
+GTF2l-like,HSF,Runt,CxxC;AThook,CSL,IRF,MADSbox,Myb/SANT,ARID/BRIGHT;RFX,TCR/CxC,C2H2ZF;BEDZF,ARID/BRIGHT,MBD;CxxCZF).
+(E)Cluster-wiseup-anddownregulationofhumankinases.Thetopannotationcolor-codesthekinasefamily.
+SeealsoFiguresS1andS2,TablesS1andS2,andDataS1,S2,andS3.
+304 CancerCell40,301–317,March14,2022
+
+=== PAGE 6 ===
+ll
+Article
+Toinvestigatewhetherthecluster-specificproteomicpathway ture(Figures2Band2C)(Armstrongetal.,2002;BerntandArm-
+profileswerereflectedinthetranscriptome,werepeatedaGSVA strong,2011;Huangetal.,2012).Wethereforerefertothisfactor
+forthetranscriptomicdataandquantifiedtheintra-clustercorre- asLF1-NPM1/HOX.Notably,LF1-NPM1/HOXalsodetectedco-
+lation of enrichment scores between proteome and transcrip- ordinatedvariationrelatedtothemajorhistocompatibilitycom-
+tome. For most pathways and clusters, except for a few pro- plex in the proteome and the transcriptome. An HLA class I
+cessessuchasthoserelatedtoantibacterialandantimicrobial bias has recently been described for NPM1-mutant AML, and
+defense mechanisms, proteomic enrichment scores were not our data suggest that there may be a molecular connection
+significantly correlated with transcriptomic enrichment scores between NPM1 mutations and specific HLA-related RNA and
+(Figure1C),highlightingthatRNAandproteinexpressionseem proteinprofiles(Ku(cid:2)zelova´ etal.,2018)(Figure2B;FiguresS3A–
+tobelargelyuncoupledinAML. S3C; Table S2). Importantly, MOFA identified positive associa-
+Because AML cells originate from hematopoietic stem and tions betweendifferent data layersandalso inversecouplings.
+progenitor cells, we next profiled protein expression in CD34- For example, LF1-NPM1/HOX revealed a mutually exclusive
+positivebonemarrowcellsfrom13healthydonorstoidentifypo- pattern for NPM1 mutations and cytogenetic characteristics of
+tential disease-specific proteomic features that differentiate CBFleukemia(t(8;21)andinv(16)).Thisconfirmspreviousfind-
+bothcelltypes(DataS3).Afterbatchcorrectionanddataintegra- ingsthatNPM1mutationsoccuralmostexclusivelyinAMLwith
+tion,weperformedasingle-samplegenesetenrichmentanal- normalkaryotypeandarerarelyfoundinpatientswithreciprocal
+ysis of the proteins differentially expressed between the AML translocations, especially the CBF-AML-defining aberrations
+andtheCD34+cells(FiguresS2HandS2I).Notably,regulation inv(16)andt(8;21)(Thiedeetal.,2006).MOFArevealedthislink
+of stem cell differentiation and the Toll-like receptor 2 (TLR2)/ throughahighweightoftheseCBFfeaturesinthecytogenetic
+CD282 pathway were among the top differentially regulated dataview(FigureS3D;TableS2).
+pathways, which is in line with published literature (Brenner Similarly, LF4-RUNX1-RUNX1T1 and LF12-TET2 uncovered
+andBruserud,2019;Erikssonetal.,2017).Othertermsincluded coordinated variation driven by common genomic aberrations
+SMAD signaling and protein deglycation (Blank and Karlsson, that are also reflected in the transcriptome and the proteome.
+2011; Blank et al., 2006; Utsugisawa et al., 2006), indicating Inspection of the content of LF4 revealed that the RUNX1-
+that disease-specific changes in the proteome are orthogonal RUNX1T1 translocation was driving cytogenetic variation.
+to the inter-patient variation identified between patients in the Although RUNX1 was the gene with the highest weight in the
+discoverycohort. transcriptome,variationintheproteomewasdrivenbyCEBPa
+and MAFG, both of which have been linked to the RUNX1-
+Multi-omicsintegrationrevealstheproteogenomic RUNX1T1-positiveAML(FigureS3E;TableS2)(PabstandMuel-
+landscapeofAML ler,2009;Ptasinskaetal.,2019).ContentforLF12-TET2linked
+To disentangle inter-patient variability more comprehensively TET2 in the mutation data layer to caspase-3 in the proteome
+andtounderstandtherelationshipsbetweenthedifferentmolec- and PRDM16 in the transcriptome data layers, respectively,
+ularlayers,wenextperformedanintegratedmulti-omicsfactor again revealing a known association (Figure S3F; Table S2)
+analysis(MOFA).Thisanalysisdeterminedcoordinatedbiolog- (Guoetal.,2019;Koetal.,2013).
+icalprocessesthatweredrivingvariationinseveraldatalayers WenextusedMOFAtofocusontheinter-patientvariabilityre-
+(i.e., protein and gene expression, mutations, cytogenetics). flectedintheproteomeonly.Herethemostdominantfactorwas
+Moreover, it also identified biological processes that were re- LF6; its content revealed that genes associated with the mito-
+flectedonlyinasingledatalayer.Inbrief,MOFAjointlydecom- chondrion drive variation in LF6-Mito (Figure 2D). Remarkably,
+poses all data layers into distinct sources of variation in an theintrinsicorderofpatientsalongLF6-mitoshowedthatLF6-
+interpretablelinearmodel.Thesesourcesofvariationarerepre- Mito largely detected patients assigned to C-Mito (Figure 2E).
+sentedbylatent factors(LFs)inthesenseof generalizedprin- WefurtherconfirmedthemitochondrialsignatureofLF6byquan-
+cipal components. We referred to LFs that explain variance in tifying the association between LF6-Mito and a mitochondrial
+atleastonedatalayerasbeingactiveinthatlayer,andweor- principalcomponent(PC1-Mito)thatwascomputedonthebasis
+deredLFsbyoverallvarianceexplainedakintoprincipalcompo- ofproteinsannotatedtothemitochondrion,revealingasignificant
+nents.MOFAidentifiedatotalof28LFsdrivingvariationbetween correlation(Spearman’srho=0.88;Figure2F).Incontrast,noLF
+patients(Figure2A),withLF1explainingmostvarianceandLF28 thatwasactiveinadatalayerotherthantheproteomewasableto
+explainingleastvarianceacrossalldatalayers.Althoughmost identifythoseC-Mitopatients(FigureS3G;TableS2).Toprovide
+LFs explained variance in several data layers in a coordinated furtherconfirmationthatpatientswithaproteomicC-Mitosigna-
+fashion, MOFA also identified a set of 17 unique factors that turecould not bedetectedthroughthetranscriptome, weper-
+wereactiveinonlyasingledatalayer,namely,12intheprote- formed independent principal-component analyses (PCAs)
+omeand5inthetranscriptome. basedongenesannotatedtothemitochondrionfortheproteome
+Themostdominantfactor(LF1)wasactiveinalldatalayersand and the transcriptome (Figure 2G). C-Mito patients were again
+representsthewell-characterizeddimensionofAMLheterogene- detected only by the proteome data. Similarly, the proteomic
+ityrelatedtoNPM1mutationsandHOXgenesignatures,inturn mitochondrialsignaturecouldnotbedetectedinthetranscrip-
+indicating that NPM1 mutations and strongly expressed HOX- tomeofCD34-positiveand-negativeleukemicstemcells,which
+dependentgenesco-occurinasignificantnumberofAMLcases. werepurifiedfromMito-AMLbulksamplesfromourcohort(Fig-
+NPM1mutationshavepreviouslybeenreportedtodysregulate uresS4AandS4B).Thisillustratesthatpost-transcriptionalregu-
+theHOX-genetranscriptionnetwork,andMOFAherelinkedthe lationcanleadtoasubstantialuncouplingoftranscriptandpro-
+identifiedNPM1mutationstotheHOX-genetranscriptomesigna- teinexpressionlevels.
+CancerCell40,301–317,March14,2022 305
+
+=== PAGE 7 ===
+LF12
+LF1
+LF3
+LF4
+LF28
+LF27
+LF26
+LF25
+LF23
+LF21
+LF16
+LF14 LF11 LF8 LF7 LF20 LF10 LF9 LF2
+LF5
+LF24
+LF22
+LF19
+LF18
+LF17 LF13 LF15 snoitatuM snietorP ANR scitenegotyC
+Score NPM1
+Mut
+−1 −0.500.51 WT
+Latent Factors
+ve
+Active
+erocS otiM - 6FL
+●●●
+●● ● ● ● ● ●● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ●● ●● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ●● ●● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ●● ●● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ●● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ●● ●● ●●
+3
+2 1 0 1− 2−
+MHC
+Proteome
+MHC
+Transcriptome
+HOX
+Signaling
+NPM1
+Preribosome rRNA modification in the nucleus and cytosol Mitochondrial part Mitochondrion Small−subunit processome Mitochondrial matrix 90s preribosome Actin cytoskeleton
+Mitochondrial inner 30
+Membrane 25
+Nucleolus 20
+9 10 11 12 13
+C−
+Mito
+Cluster
+3
+Cluster
+4
+Cluster
+5
+Cluster
+6
+2
+1
+0
+−1
+C-Mito
+−2 Mito
+Non-Mito
+−2 −1 0 1 2 3
+PC1−Mito Proteome
+emotpircsnarT
+otiM−1CP
+3 Spearman‘s rho = 0.88 2 1 0 −1 −2
+−2 −1 0 1 2 3
+PC1−Mito Proteome
+erocS 6FL
+A B
+●
+●
+●
+● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ●● ●●●● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ●●
+●●
+●
+●
+erocS 1FL
+2
+1 0 1−
+2−
+ll
+Article
+C D
+LF6 -log(P-Value)
+Test statistic
+E
+F
+G
+Figure2. TheproteogenomiccharacteristicsofAML
+Multi-omicsdataanalysisintegratingproteome,transcriptome,mutations,andcytogenetics.
+(A)28factorsdrivevariationinalldatalayers.Rowsrepresentlatentfactors;columnsrepresentdatamodalities.Eachsquarecolor-codeswhetherafactoris
+activeinaspecificdatalayer(redmarksactive,bluemarksinactive).
+(B)Patient-specificenrichmentscoresforLF1-NPM1/HOX,whereeachlinecorrespondstoapatientandcolorencodesthepathway-andpatient-specific
+normalizedenrichmentscore.MHCexplainsvariationinacoordinatedfashionforbothproteomeandtranscriptome(top).HOXsignalingisenrichedinNPM1
+mutantpatientsinthetranscriptome(bottom;annotatedwithNPM1mutationstatus).
+(C)LF1-NPM1/HOXscorescolor-codedbyNPM1mutationstatus.Eachsymbolcorrespondstoapatient.
+(D)PathwayanalysisforfactorweightsofLF6-MitoshowthatLF6-Mitoisenrichedforpathwaysrelatedtomitochondrialprocesses.
+(E)LF6-Mitoscoresareshownforeachproteomiccluster;LF6-MitoscoreslargelyseparatepatientsassignedtoC-MitoandC5.
+(F)ScatterplotoftheLF6-Mitoscore(yaxis)versusthefirstPCofthemitochondrialproteome(xaxis)foreachpatient(Spearman’srhoof0.88).Proteomiccluster
+membershipiscolorcoded.
+(G)Principal-componentanalysesoftheproteomeandtranscriptomeforgenesannotatedtothemitochondriononly.C-Mitopatientscanberecoveredfromthe
+proteome,butnotthetranscriptome,whenconsideringmitochondrialgenesonly.Eachsymbolcorrespondstoapatient;patientsassignedtoC-Mitoare
+highlightedinred.
+SeealsoFiguresS3andS4andTableS2.
+306 CancerCell40,301–317,March14,2022
+
+=== PAGE 8 ===
+1.00 ++++++++
+0.75 ++++ + +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+0.50 ++ ++ + p = 0.0034
+0.25 +++
+0.00 0 25 50 75 100
+Months
+lavivruS
+llarevO
+fo
+ytilibaborP
+A B
+Cluster C (N -M =1 it 5 o 2) reference
+Mito 3.57 <0.001 (N=25) (1.92 − 6.62) Non-Mito
+ELN 2017 I ( n N t = e 8 rm 4) ediate reference
+Favorable 0.41 0.011
+(N=57) (0.21 − 0.82)
+C-Mito ( A N d = v 3 e 6 rs ) e (1.3 2 5 . 3 − 9 4.24) 0.003
+Age 50−65 reference (N=77)
+No.at risk ( > N 6 = 5 53) (1.2 2 5 . 0 − 9 3.50) 0.005
+C-Mito 25 10 4 0 0
+Non-Mito152 80 39 13 0 <50 0.34 0.011
+(N=47) (0.15 − 0.78)
+0 25 50 75 100
+0.1 0.2 0.5 1 2 5
+0.6
+0.4
+0.2
+C-Mito
+0.0 Non-Mito
+Favor I a n b te le rmediate Adverse
+0.5
+0.4
+0.3
+0.2
+0.1
+0.0
+Favora In b t l e e rmediate Adverse
+ycneuqerF
+1.00
+0.75 +++ +++ + + +++ ++++++ +++ ++ + ++++ + + ++ ++ ++ ++ + ++++++ +++ +++ ++ +++ + ++ + + + ++++ ++ +++++++++++ ++++ p ++ + = + ++ 0.011 0.50 +++++++++++++++++++++
+0.25
+0.00 0 25 50 75 100
+Months
+No. at risk
+Cluster 5 64 38 21 10 0
+Non-Cluster 5 113 52 22 3 0
+0 25 50 75 100
+Cluster 5
+Non-
+Cluster 5
+lavivruS
+llarevO
+fo
+ytilibaborP
+C
+0.5
+0.4
+0.3
+0.2
+0.1
+NP
+0
+M
+.
+N
+0
+1 P m F M u L t/ T F N 1 3 L P T I M T 3 D 1 IT mu D t/F hig L h T D 3 N WT MT3A N R A R S U N N P X M 1 1 ID W R T H U /F 1 N L ID X T3 H 1 − 2 IT R D U lo N w X1T S 1 RSF2 TET A 2 S N X P L M 1 d 1 e N W l( P T 5 i / n M F ) v L 1 ( T 1 m 3 6 ut ) / I F T L D T h 3 ig h ITDlo T w P53 ASXL
+D E
+Cluster N (N o = n 1 -C 13 lu ) ster 5 reference
+Cluster 5 C (N lu = s 6 t 4 e ) r 5 (0.26 0 . − 4 5 0.79) 0.006 ELN 2017 I ( n N t = e 8 rm 4) ediate reference ( F N a = vo 5 r 7 a ) ble (0.25 0 . − 4 9 0.95) 0.035
+Non-Cluster 5 Adverse 2.09 0.009 (N=36) (1.20 − 3.62)
+Age ( 5 N 0 = − 7 6 7 5 ) reference
+>65 2.17 0.003
+(N=53) (1.29 − 3.64)
+( < N 5 = 0 47) (0.16 0 − .3 7 0.84) 0.017
+0.1 0.2 0.5 1 2
+F
+0.4
+0.3
+0.2
+0.1
+0.0
+DNMT3A N N P F P M L M T 1 3 1 m IT ut/ D F T L E T T 3 2 ITDWT IDH R 2 U N N P X M 1 N 1W R T A /F A S L S T X 3 L I 1 T N D P h M i S gh N R 1W P S T M F / i F n 2 1 v L N m T ( u 1 P 3 t/ 6 M F I ) L T 1 T D m 3 u lo t / w I F T L D T h 3 ig h ITDl d ow e R l( U 5) N I X D 1 H − 1 R A U SX N L X1T1 TP53
+ycneuqerF
+ycneuqerF
+ycneuqerF
+ll
+Article
+(legendonnextpage)
+CancerCell40,301–317,March14,2022 307
+
+=== PAGE 9 ===
+ll
+Article
+BecauseBaccellietal.(2019)haverecentlydescribedasub- Patients belonging to C-Mito showed shorter overall survival
+setofAMLcharacterizedbyhighOXPHOS,wenextexamined (OS;logrankp=0.0034;Figure3A),andbothC-Mitosubclus-
+whethertheproteomicC-Mitosubtypecorrespondstothispre- ters(showninFigure1)haveanindependentandsignificantsur-
+viouslydescribedpatientsubset.Visualizingthepatientsinour vival phenotype (Figure S5A). In a multivariate analysis that
+discovery cohort based on the RNA signature from Baccelli included patient age and the cytogenetic ELN risk categories,
+etal.(2019)usingaUniformManifoldApproximationandProjec- thedistinctionregardingtheC-Mitosubgroupcontributedinde-
+tion(UMAP)(Bechtetal.,2018)revealedtwoclusters,withmost pendently, as a poor risk factor, to OS (hazard ratio [HR], 3.6;
+C-MitopatientsbeingassignedtothetopleftUMAPcluster(Fig- 95%confidenceinterval[CI],1.92–6.62;p<0.001;Figure3B).
+ureS4C).However,thisclusterissubstantiallylessspecificthan Basicpatient characteristics were similar inthe Mitoand non-
+ourC-MitoandmainlydrivenbyoverexpressionofHOXnetwork Mito groups, because no significant difference between the
+genes (as discussed by Baccelli et al., 2019). This is also re- twogroupswas observedforage,sexdistribution, ortherate
+flected by a weak absolute correlation between proteomic C- ofallogeneicstemcelltransplantation(TableS3).Incontrast,dif-
+Mito scores and transcriptomic Baccelli signature scores of ferenceswereobservedregardingcytogeneticriskgroupsand
+0.17 (Spearman’s rho, both computed as PC1; Figure S4D). mutation profiles (Figure 3C; Table S3). Surprisingly, although
+Only the proteomic approach was able to reveal the specific characterizedbyshorterOS,C-Mitowasenrichedforfavorable
+C-Mitopopulation,whereastheRNA-basedsignaturefromBac- riskdiseasecharacteristicsaccordingtotheELNriskclassifica-
+cellietal.(2019)wasonlyabletoseparateamuchbroaderpa- tion,whilenon-MitoAMLshowedanenrichmentofadverserisk
+tientpopulation,includingpatientswithHOXoverexpressionin features,includinganenrichmentofsecondaryAML(Figure3C;
+thetranscriptome,butnoproteomicupregulationofmitochon- TableS3).Genetically,weobservedatrendtowardahigherfre-
+drial processes. Similarly, C-Mito was not detectable by a quencyofNPM1mutationsintheC-Mitogroup(12/25,48%)as
+broadertranscriptomicOXPHOSsignature(GOterm‘‘oxidative comparedwiththenon-Mitogroup(44/152,29.9%;Figure3C;
+phosphorylation’’)(FigureS4E).Notably,usingMOFA,wewere TableS3). Clinically, therate of first complete remission (CR1)
+furthermoreabletoindependentlyrecoverthedimensionofdis- wassignificantlylowerintheC-Mitothaninthenon-Mitogroup
+easeheterogeneitydiscussedbyBaccellietal.(2019),namely, (C-Mito:13/25,52%;non-Mito:112/152,73.7%;p<0.05),while
+via LF1-NPM1/HOX (Figures 2B and 2C). This LF is strongly relapse-freesurvivaldidnotdifferbetweenthetwogroups(Fig-
+correlatedwiththeBaccellietal.(2019)phenotypewithacorre- ure S5B), indicating an immediate chemotherapy resistance
+lationcoefficient(Spearman’srho)of0.89(FigureS4F). phenotypeintheC-Mitogroup(TableS3).
+Takentogether,theseresultsshowthatthesubgroupofpa- IncontrastwithC-Mito,OSwaslongerinC5thaninnon-C5
+tientsassignedtoC-Mitoisreflectedintheproteomeonly,high- patients(logrankp=0.011;Figure3D),andthemultivariateanal-
+lightingtheimportanceofproteomicsasadiscoverytool.Simi- ysisidentified C5 asanindependent favorable risk factor (HR,
+larly, LF7 and LF8 largely recover the clusters identified in the 0.45; 95% CI, 0.26–0.79; p = 0.006; Figure 3E). Basic patient
+distance-based analysis of the proteome, because LF7 and characteristics, including age, sex distribution, and the rate of
+LF8 identify patients in C3 and C4, respectively (Figures S4G allogenictransplantation,aswellasthecytogeneticriskgroups,
+andS4H).Individualweightsforall28factorsarepresentedin werebalancedbetweenthesegroups(TableS3).Genetically,C5
+thesupplementalinformation(TableS2). showedan enhancedfrequency of DNMT3A mutations, which
+mightaffecttheproteomeanddiseaseoutcomeofthepatients
+ClinicalandgenomicattributesoftheproteomicAML intheC5group(Figure3F;TableS3).Overall,C5wasidentified
+subtypes as the largest proteomic cluster, and it lacked, in contrast to
+After having identified five proteomic AML subtypes and their C-Mito, a unique protein expression signature pointing toward
+specificproteogenomicfeatures,weexploredtheirclinicalrele- acertaindegreeofheterogeneitywithinthiscluster.Toresolve
+vance.Clinicalcorrelationanalysesrevealedthattwoofthefive thisheterogeneity,weperformedamorein-depthbioinformatic
+proteomicAMLsubtypesidentifiedhaveprognosticrelevance. characterization of C5 and explored biological features of this
+Figure3. RelationshipbetweenAMLproteomicsubtypesandsurvivalafterintensiveinductiontherapy
+ClinicalphenotypesofproteomicclustersC-MitotoC5.
+(A)Kaplan-MeiermodelofoverallsurvivalfortheC-Mitoandnon-Mitopatients.
+(B)ForestplotbasedonHRsofamultivariateCoxregressionanalysisfortheoverallsurvivalofpatientsinthediscoverycohort.CovariatesusedintheCox
+regressionareshownintheleftmostcolumn.Thesecondcolumnlistsallmodeledlevelsofthecovariates,withthetop-mostlevelbeingthereferencelevelfor
+eachcovariate.HRestimateswith95%CIsrelativetothesereferencesareshowninthethirdcolumnandvisualizedasboxesandhorizontallines,respectively,in
+thefourthcolumn.ThedottedverticallinemarksanHRof1.pvaluesindicatingsignificanceareshownontheright.
+(C)(Leftpanel)Group-wisefrequencyofcytogeneticandmoleculargeneticfeaturesintheC-Mitoandnon-Mitogroups.(Rightpanel)Group-wisefrequencyof
+ELNcytogeneticriskcategoriesintheC-Mitoandnon-Mitogroups.
+(D)Kaplan-MeiermodelofoverallsurvivalfortheC5andnon-C5patients.
+(E)ForestplotbasedonHRsofamultivariateCoxregressionanalysisfortheoverallsurvivalofpatientsinthediscoverycohort.CovariatesusedintheCox
+regressionareshownintheleftmostcolumn.Thesecondcolumnlistsallmodeledlevelsofthecovariates,withthetop-mostlevelbeingthereferencelevelfor
+eachcovariate.HRestimateswith95%CIsrelativetothesereferencesareshowninthethirdcolumnandvisualizedasboxesandhorizontallines,respectively,in
+thefourthcolumn.ThedottedverticallinemarksanHRof1.pvaluesindicatingsignificanceareshownontheright.
+(F)(Leftpanel)Group-wisefrequencyofcytogeneticandmolecular-geneticfeaturesintheC5andnon-C5groups.(Rightpanel)Group-wisefrequencyofELN
+cytogeneticriskcategoriesintheC5andnon-C5groups.
+SeealsoFigureS5andTableS3.
+308 CancerCell40,301–317,March14,2022
+
+=== PAGE 10 ===
+ll
+Article
+Figure4. Validationcohortandmachinelearning-basedC-Mitoprediction
+Super-SILAC-basedquantificationofproteinsinbonemarrow-derivedAMLblastsfrom75untreatedAMLpatients(validationcohort).
+(A)Unsupervised,hierarchicalclusteringofpatient-patientdistances.Rowsandcolumnscorrespondtopatients,witheachentryintheheatmapquantifyingthe
+distancebetweentwopatients.Theclusteringisusedtodefinethreedistinctclusters(C1–C3;color-coded).AnnotationsatthetopoftheheatmapshowNPM1
+mutationstatus,FLT3-ITDstatus,FLT3-ITDallelicratio,andNPM1/FLT3status.AnnotatedatthebottomisaC-Mitoclassmembershippredictedbyaclassifier
+trainedonthediscoverycohort(predictedC-Mitoinred).
+(B)Characterizationofthethreeproteomicclustersusingapathwayanalysisofdifferentiallyexpressedproteinsbetweeneachclusterandtheremainingpatients.
+Mitochondrialtermswerethedistinctfeaturescharacterizingcluster1.
+(C)Precisionversusrecallandreceiveroperatingcharacteristic(ROC)curveoftheC-Mitoclassifier,whichwastrainedonthediscoverycohortandtestedonthe
+validationcohort.Metricswerecomputedbasedonunsupervisedclusteringofthevalidationcohort(C1patientswereconsideredasMito).Areasunderboth
+curvescloseto1indicateahighconcordancebetweentheunsupervisedanalysisofthevalidationcohortonlyandclassificationsupervisedbythediscovery
+cohort.
+(legendcontinuedonnextpage)
+CancerCell40,301–317,March14,2022 309
+
+=== PAGE 11 ===
+ll
+Article
+favorableriskpatientsubset.FurthersubclusteringC5inorderto ofthediscoverycohortonly,usingarecursivefeatureselection
+detectmorebiologicallyspecificgroupswithinthislargecluster approach.Wethenappliedthetrainedmodeltothevalidation
+yieldedthreeC5subclusters,withtwoofthem,subclustersC5.1 cohort,prospectively classifying all patientsinto ‘‘C-Mito’’and
+andC5.3,havingmorefavorablesurvivaloutcomes(FigureS5D). ‘‘non-Mito’’ on the basis of a set of 27 proteins (Figure S6A).
+Amultivariatesurvivalanalysisrevealedthatthesurvivalpheno- Remarkably,14outof15patientsinthevalidationcohortwho
+typeofsubclusterC5.1isconfoundedbyELNcytogeneticrisk had been identified as C-Mito by unsupervised clustering and
+categories(HR,0.53;95%CI,0.22–1.2;p=0.143).Incontrast, pathway analysis were classified by our predictive model as
+themultivariateanalysisidentifiedC5.3asanindependentfavor- C-Mito (recall of 93.3% with a precision of 100%; Figure 4C).
+ableriskfactor(HR,0.23;95%CI,0.055–0.93;p=0.04).Agene Toelucidate furtherthepredictive cross-cohort Mito-signature
+setenrichmentanalysisrevealedthatC5.3wascharacterizedby driving the Mito-classifier, we computed the contribution of
+anegativeregulationofNOTCH4signaling(FigureS5E).Interest- eachproteininthesignaturetotheclassificationsofallpatients
+ingly,highlevelsofNOTCH4expressionwerefoundtobeanin- inthevalidationcohort.Ofthefiveproteinswiththelargestcon-
+dependentprognosticfactorforpoorersurvivalinpatientswith tributionstoC-Mitoprediction,twoproteinswererelatedtothe
+AML(Kamgaetal.,2019).HencenegativeregulationofNOTCH4 mitochondrion (CYFIB-related Rac1 interactor B [CYRIB]) and
+signaling could inpartexplainthefavorable prognosis ofC5.3 mitochondrial39SribosomalproteinL19(MRPL19)andtwoto
+patients. The remaining subcluster C5.2 showed no survival a nuclear pore complex (nuclear pore complex protein 88
+phenotype(FigureS5D),nordidclustersC3,C4,andC6(Figures [NUP88],nucleoproteinTPR),representingacondensedpredic-
+S5F–S5H). tive signature of C-Mito and a first step toward establishing a
+diagnosticmarkerpanel(Figure4D).
+ValidationoftheMito-AMLsubtypeinanindependent We further used the validation cohort to confirm the poor
+patientcohort outcomeofC-Mitopatientswhentreatedwithintensiveinduc-
+Because our discovery analysis identified proteomic subtypes tion therapy. As for the discovery cohort, we found that OS
+withclinicalrelevance,wenextvalidatedourresultsinaninde- was significantly shorter for C-Mito patients compared with
+pendent, genetically characterized cohort of 75 AML patients non-Mitopatients,bothforpredictedC-Mitopatients(Figure4E)
+who,asinthediscoverycohort,wereuniformlytreatedbyinten- and for those identified as C-Mito by unsupervised clustering
+siveinductiontherapy(Table1;DataS3).BecauseAMLisgenet- (Figures4Fand4G;TableS4).
+icallyheterogeneous,werestrictedthesmallervalidationcohort
+to specific genomic subtypes (CBF leukemia and NPM1- TheMito-AML-definingproteomenetwork
+mutated leukemia with and without FLT3-ITD) so that we re- To gain further insight into the biological characteristics of
+tainedstatisticalpowerforlinkingspecificproteomicandclinical C-Mito,weextractedthetop100proteinsthatshowedasignifi-
+features to genetic characteristics (Table 1). For quantitative cantexpressiondifferencewhencomparingC-Mitowithallother
+analysis of the proteome of Ficoll-enriched pretherapeutic proteomicclusters.Themajorityoftheseproteinsbelongedto
+bonemarrowblasts,analternative,Super-SILAC-based,quan- oneofthreebiologicalcategories,namely,mitochondria,thenu-
+titative mass spectrometric workflow was used (Figure S1B; clearenvelope,andchromatinregulators(Figure5A).Thestrong
+Data S3). This method has high quantification accuracy, and interconnectivityoftheseproteinswasrevealedbysuperimpos-
+henceweusedthisalternativequantitativemassspectrometry ingpreviouslypublishedproteininteractionstoobtainaprotein
+approach to achieve a robust validation, particularly by ruling interaction network for the proteins that characterize C-Mito.
+outanytechnology-relatedartifactspotentiallyrelatedtoourla- Withregardtomitochondria,C-Mitowascharacterizedbyhigh
+bel-freeproteomicapproach(Bohnenbergeretal.,2018;Geiger expressionlevelsofalmostallmitochondrialproteins,including
+etal.,2010). the respiratory complexes I–V, and in accordance with our
+In the validation cohort, a distance-based hierarchical clus- MOFAanalysisthisphenomenonwasobservedonlyatthelevel
+teringanalysisofthequantitativeproteomedatarevealedthree ofproteinandnotofRNA(Figures5B–5E).Thus,ourdatapoint
+independentclusters(Figure4A).Acomparativeclusterenrich- towardapost-transcriptionalmechanismleadingtotheaccumu-
+mentanalysisvalidatedC-Mito(frequency20%)andanenrich- lationofmitochondrialproteinsinC-Mito.Similarly,nuclearpore
+mentofNPM1mutationsinthiscluster(Figures4Aand4B).To components were upregulated exclusively at the protein level
+confirm that the C-Mito in the validation cohort indeed corre- (Figure S6B). For further analysis of this phenotype, we per-
+spondstotheC-Mitointhediscoverycohort,wetrainedapre- formedaGSVAtogenerateapatient-levelheatmapofmitochon-
+dictivemodeltoclassifyC-Mitopatientsbasedontheproteome drial pathways based on the recently published Mitocarta 3.0
+(D)BeeswarmplotofthecontributionsofthefivemostrelevantproteinstotheclassificationofpatientstoC-Mitointhevalidationcohort.Eachsymbolrepresents
+apatientinthevalidationcohort,andpatientsclassifiedasC-Mitoareshowninredandpatientsclassifiedasnon-Mitoingray.
+(E)Kaplan-MeiermodelofoverallsurvivalforthepatientsofthevalidationcohortpredictedtobeC-Mitoandnon-Mitobyusingtheclassifiertrainedonthe
+discoverycohort.PatientsclassifiedasMitohavesignificantlyshorteroverallsurvival.
+(F)Kaplan-MeiermodelofoverallsurvivalfortheC-Mitoandnon-Mitopatientsofthevalidationcohortbasedonhierarchicalclustering;Mitopatientsagainhavea
+significantlyshorteroverallsurvival.
+(G)ForestplotbasedonHRsofamultivariateCoxregressionanalysisfortheoverallsurvivalofpatientsinthevalidationcohort.CovariatesusedintheCox
+regressionareshownintheleftmostcolumn(hierarchicalcluster-basedC-Mito).Thesecondcolumnlistsallmodeledlevelsofthecovariates,withthetop-most
+levelbeingthereferencelevelforeachcovariate.HRestimateswith95%CIsrelativetothesereferencesareshowninthethirdcolumnandvisualizedasboxes
+andhorizontallines,respectively,inthefourthcolumn.ThedottedverticallinemarksanHRof1.pvaluesindicatingsignificanceareshownontheright.
+SeealsoFigureS6andTableS4.
+310 CancerCell40,301–317,March14,2022
+
+=== PAGE 12 ===
+LLLLPPPPCCCCAAAATTTT3333
+Mitochondria
+DDDDPPPPMMMM3333 MMMMAAAAFFFFGGGG
+LLLL2222HHHHGGGGDDDDHHHH
+TTMMEEMM112266AA
+SSSSTTTTXXXX11118888
+DDDDPPPPMMMM1111
+DDDDAAAADDDD1111
+MMMMTTTTCCCCHHHH2222
+MMAAGGTT11 FFFFUUUUNNNNDDDDCCCC2222
+GGGGBBBBAAAASSSS SSSSLLLLCCCC22225555AAAA11113333 NNDDUUFF CC AA OO 22 XX66BB1111 CCCCOOOOXXXX6666CCCC MMRRPPLL333 RRRRPPPP MMMM NNNN RRRR 1111 PPPPLLLL1111 SSSS 9999 TTTTTTTT3333BBBB TTTTMMMMXXXX1111
+MMMMBBBBDDDD1111
+CCCCLLLLPPPPXXXX PPPPHHHHBBBB2222 NN NN DD DD UU UU FF FF BB AA 33 99 NNDDUUFFSS33 MMMMRRRRPPPPLLLL11115555 AAAAHHHHCCCCTTTTFFFF1111 NNNNUUUUPPPP88885555TTTTPPPPRRRR
+CCCCOOOOXXXX5555BBBB UUUUQQQQCCCCRRRRBBBB DDDDDDDDOOOOSSSSTTTT NNNNUUUUPPPP99998888 NNNNUUUUPPPP55554444
+DDDDNNNNAAAAJJJJAAAA333333 NNNNUUUUPPPP88888888
+DDDDNNNNAAAAJJJJCCCC1111 NN 9999 DDUUFFAA55NNNNDDDDUUUUFFFFSSSS1111 AAAATTTTPPPP AA 5555FFFF TT 1111 PP55AA11 MMRRRRRPPPPPPPPPPPPPPPPPSSS77 SSSSFFFF3333BBBB3333 NNUUPP221100 NNNNUUUUPPPP111166660000 NNNNUUUUPPPP111155555555
+AAAATTTTPPPP5555BBBB CCOOXX44II11 LLLLMMMMNNNNBBBB1111 NNNNUUUUPPPP33335555
+PPPPAAAAMMMM11116666 CCCCSSSS PPHHBB SSSSLLLLCCCC22225555AAAA3333 TTTTBBBBLLLL3333 YYYYTTTTHHHHDDDDCCCC2222 NNNNUUUUPPPP66662222 NNNNUUUUPPPP222200005555 NNNNUUUUPPPP33337777
+GGGGOOOOTTTT2222 TTTTIIIIMMMMMMMM55550000 AATTPP55HH AAAATTTTPPPP5555IIII NNNNOOOOLLLL6666 WWWWDDDDRRRR44443333 HHHHIIIISSSSTTTT1111HHHH1111 HHHH BBBB MMMMGGGGAAAA1111 LLLLMMMMNNNNBBBB2222 NNNNUUUUPPPP111155553333
+DDDDLLLLDDDD
+SSSSAAAAMMMMMMMM55550000 BBBBRRRRDDDD1111
+CCCCOOOOQQQQ7777 IIMMMMTT HHHHAAAADDDDHHHHBBBB LLLLEEEEMMMMDDDD2222 SSSSMMMMPPPPDDDD4444
+EEEETTTTFFFFDDDDHHHH
+Chro
+LLLLEEEEMMMMDDDD3333
+EEEETTTTFFFFBBBB m
+TTTTRRRRMMMMTTTT11110000CCCC HHHHPPPP1111BBBBPPPP3333 HHHH2222AAAAFFFFYYYYa
+AAPPOOOOLL HHHHHHHSSSSSSSDDDDDDD11111117777777BBBBBBB11111110000000
+tin
+SSSSAAAAPPPP11118888 R
+SSLLCC2255AA2200 EEEECCCCIIII1111 PPHHFF1144g e
+u
+PPPPGGGGRRRRMMMMCCCC2222 SSSSMMMMAAAARRRRCCCCAAAA5555 al
+BBBBAAAAZZZZ1111BBBB ot
+sr
+SSSSMMMMAAAARRRRCCCCCCCC2222
+RRRRSSSSFFFF1111 SSSSMMMMAAAARRRRCCCCAAAA2222
+TTTTOOOOPPPP2222BBBB
+25 **** ** **** **** ****
+20
+15
+10
+CI CII CIII CIV CV
+OXPHOS Complex
+noisserpxE
+nietorP
+otiM
+****
+**** 22 **** ****
+20
+18
+16
+14
+12
+C−
+Mito
+Cluster
+3
+Cluster
+4
+Cluster
+5
+Cluster
+6
+ns ns ns ns ns
+●●● 15
+●●
+10
+5 0 ● ●● ●●● ●● ●● ● ● ● ● ●● ● ● ● ● ● ● ●● ●● ● ● ● ● ● ●● ●● ●● ●● ● ● ●●● ● ● ● ●● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ●● ● ● ● ● ● ●●● ● ● ●●● ● ●●●●● ●●● ● ● ● ● ● ● ●● ● ●● ●● ● ● ● ●●● ● ● ● ● ●●●● ● ●●●●● ●●●● ●● ●● ● ●●●● ● ● ●● ●●●●●●● ●● ●● ● ●●●●●●●●●●●●●● ●●● ●● ●●●● ● ●● ● ●●●● ●●● ●●●● ● ● ● ● ● ●● ● ●● ● ● ● ● ● ● ● ●●●● ● ● ● ● ● ●●●● ●● ● ●●● ● ●●●●●●●●● ● ● ●●● ● ● ●●●●●●● ● ●●●●●●
+CI CII CIII CIV CV
+OXPHOS Complex
+noisserpxE
+nietorP
+otiM
+15
+10
+5 0
+noisserpxE
+ANRm
+otiM
+C−
+Mito
+Cluster
+3
+Cluster
+4
+Cluster
+5
+Cluster
+6
+noisserpxE
+ANRm
+otiM
+ll
+Article
+A
+uclearEnvelope
+N
+B C
+C-Mito
+Non-Mito
+D E
+ns ns ns
+ns
+C-Mito Non-Mito
+Figure5. TheMito-AML-definingproteomicnetwork
+(A)StringDBnetworkofthetop100differentially(FDR<0.01)upregulatedproteinsinC-Mitoversusnon-Mitopatients.Eachnoderepresentsaprotein,and
+edgesindicateinteractiontype(purple=experimentalevidence,lightblue=databaseevidence,yellow=text-miningevidence,black=coexpressionevidence).
+(legendcontinuedonnextpage)
+CancerCell40,301–317,March14,2022 311
+
+=== PAGE 13 ===
+ll
+Article
+dataset(Rathetal.,2021).Wethenclusteredthepatientsinan stronger dependencies in the Mito-high cell lines (Figures 6B
+unsupervisedwaybasedonthepathway-levelexpressionpro- andS6G).
+files (Figure S6C). The first cluster (left) mainly consists of Targetingmitochondrialrespirationhasrecentlygainedinter-
+C-Mitopatientsandischaracterizedbyamarkedupregulation est in AML because the high clinical efficacy of venetoclax-
+ofnearlyallmitochondrialpathways.However,proteinsrelated basedregimenshasbeenattributedinparttoitsinhibitoryeffect
+tomitophagyandautophagyweredownregulatedincomparison onmitochondrialrespiration(Pollyeaetal.,2018;Sharonetal.,
+with the other clusters. Because these are key processes in 2019).WethereforeprofiledtheinvitrosensitivityofMito-high
+the regulation of mitochondrial dynamics and surveillance, and-lowcelllinestothecomplexIinhibitorsmubritinibandrote-
+this finding suggests that dysregulated mitochondrial protein none,aswellastovenetoclaxandtocombinedvenetoclax/aza-
+qualitycontrolcouldcontributetoexplainingtheC-Mitopheno- citidinetreatment,allofwhichalsotargetmitochondrialrespira-
+type.Furthermechanisticstudieswillbeneededtoinvestigate tion(Baccellietal.,2019;Pollyeaetal.,2018).Thisrevealeda
+whetherthehighexpressionofmitochondrialproteinsinMito- significanthypersensitivityofMito-highAMLlinestothesedrugs
+AML is caused, for example, by altered mitophagy or other (Figures 6D and S6H). Moreover, we conducted a Seahorse
+non-genomic,post-transcriptionalmechanisms(Peietal.,2018). metabolicanalysisandfoundthatMito-highAMLlinesshowed
+a stronger complex I-dependent respiration (Figure 6E) and a
+MitochondrialcomplexIdependenceofMito-AML highersparerespiratorycapacity(FigureS6I).Inlinewiththese
+GiventhatourproteomicapproachhasidentifiedMito-AMLasa results,venetoclaxtreatmentledtoastrongerreductioninthe
+high-risk AML subtype, we investigated whether this subtype oxygenconsumptionrateinMito-highcomparedwithMito-low
+hasspecificpathomechanisticfeatures.Tothisend,weprofiled cells (Figure 6F). Stronger complex I-dependent respiration
+proteinexpressionin25acuteleukemiacelllinestoinvestigate wasfurthermorevalidatedinprimarysamplesfromourdiscov-
+whetherproteomicprofilingcandistinguishMitofromnon-Mito erycohort(Figure6G).Lastly,weconfirmedtheincreasedsensi-
+AML cell lines and whether we could use these models for tivity of Mito-AML patient blasts to venetoclax ex vivo by
+functional research. Inthese celllines, protein expression was comparing the fraction of Annexin V(cid:1)/7-aminoactinomycin D(cid:1)
+quantifiedbylabel-freemassspectrometry,leadingtotheiden- (7AAD(cid:1))cellsbyflowcytometryafter24-htreatment(Figure6H).
+tificationof8,573proteins.Unsupervisedclusteringidentified14 Together,theseresultsindicatethatMito-AMLcellshaveaspe-
+celllinesasMito-highand11asMito-low(Figure6A;DataS2). cificwiringoftheirmitochondrialrespiration,whichmakesthem
+Because differential expression of mitochondrial proteins was morevulnerabletodrugsthattargetthismetabolicpathway.
+also observed in AML cell lines, we used them as models to
+investigatewhethertheproteomicMito-featurehasafunctional DISCUSSION
+relevance.Asinpatientblasts,mitochondrialmasswassimilar
+betweenMito-highandMito-lowcelllines(FigureS6D). HerewepresentaproteogenomicframeworkofAMLthatpro-
+Wefirstintegratedfunctionalgenomicdatafrompubliclyavail- vides insight into the pathogenesis of AML and that identifies
+ableCRISPR-Cas9loss-of-functionscreenstoelucidatethevul- molecularfeaturesinfluencingtherapyresponse.Wediscovered
+nerabilitiesinMito-highversusMito-lowcelllines.For10AML fivedistinctproteomicsubgroupsthatdifferfromoneanotherby
+lines from the DepMap CRISPR dataset we had proteomic specificproteinexpressionpatternsandhenceprovideaprote-
+dataavailable,andofthose,6fellintotheMito-highand4into omicclassificationofAML.
+the Mito-low categories, respectively. The CRISPR screens Ourstudybuildsonpreviousworkthatcataloguedgeneticab-
+showedthatthedependencyonmitochondrialcomplexIgenes errationsinAMLandlinkedthemtoclinicaloutcome,ultimately
+wasmuchstrongerintheMito-highversusMito-lowlines(Fig- resultinginagenomicclassificationofthedisease(Do¨hneretal.,
+ure 6B), while genes belonging to complexes II–V showed 2017; Papaemmanuil et al., 2016) that showed no exclusive
+nodifference(Figure6C).Inlinewiththesedata,therewasno association with any genomic feature or category, be these
+significantdifferenceinthesensitivityofMito-highversus-low mutations,cytogenetics,ormRNAtranscripts.Incontrast,previ-
+cell lines to pharmacological inhibition of OXPHOS complexes ous transcriptomic studies found at least 16 AML subgroups
+II, III, and V (Figures S6E and S6F). In addition to complex I, that were associated with specific cytogenetic features (for
+genesinvolvedinDNArepair,histoneacetylation,andmamma- example, inv(16) and t(8; 21)) and specific mutations (for
+lian target of rapamycin (mTOR) signaling pathways were example,CEBPA)(Valketal.,2004).Thisindicatesthatspecific
+Threemajorproteinhubsemerge,correspondingtomitochondria,chromatinregulators,andnuclearenvelope,respectively.Nodecolorsmarkenrichedpathway
+terms(red=mitochondrialproteincomplexandcellularrespiration,yellow=chromatinremodeling,violet=nuclearenvelope).
+(B)Expressionofmitochondrialproteins(log2-intensity)stratifiedbyproteomiccluster.ProteomicclusterC-Mitohassignificantlyhigherexpressionofmito-
+chondrialproteins(GO:0,005,739)thanC3–6(Wilcoxonrank-sumtest,outliersnotshown).
+(C)ExpressionofOXPHOScomplexsubunitsintheproteome(log2-intensity)stratifiedbyC-Mito.PatientsinC-Mitohaveasignificantlyhigherexpressionof
+OXPHOScomplexsubunitsintheproteomethantheremainingpatients.
+(D)mRNAexpressionofmitochondrialgenes(GO:0,005,739),stratifiedbyproteomiccluster(Wilcoxonrank-sumtest,outliersnotshown).
+(E)mRNAexpressionofOXPHOScomplexsubunits,stratifiedbyC-Mito.Allboxplotsinthefigurearedefinedasfollows:middlelinecorrespondstothemedian;
+thelowerandupperhingescorrespondtofirstandthirdquartiles,respectively;theupperwhiskerextendsfromthehingetothelargestvaluenofartherthan1.53
+theinterquartilerange(orthedistancebetweenthefirstandthirdquartiles)fromthehinge,andthelowerwhiskerextendsfromthehingetothesmallestvalueat
+most1.53theinterquartilerangeofthehinge.Databeyondtheendofthewhiskersarecalled‘‘outlying’’pointsandareplottedindividuallyifnotstatedotherwise.
+ns,p>0.05,*p<0.05,**p<0.01,***p<0.001,****p<0.0001.
+SeealsoFigureS6.
+312 CancerCell40,301–317,March14,2022
+
+=== PAGE 14 ===
+Mito-high Mito-low
+5
+4
+3
+2
+1
+0
+-3 -1 1 3
+NormalizedEnrichmentScore(NES)
+11133515271115 211671724a 1 E O L M E S K O M CI A M L M ol m O 1 CI A M L M V 4 1 SI G M O CI A M H L E L 9 2 1 S D M M K G P L B 9 8 M L P L 2 K as u M m o i n o m ac U T R S 4 − 1 U 9 3 S E T N K B G 1 al p h T H P
+)1000.0+eulav-P(01gol-
+Complex I
+2
+1
+0
+-1
+-2
+CI CII CIII CIV CV
+ecnereffidnaeM
+ycnedneped
+dezilamronknar
+**** ns ns ns ns
+Celllines
+** 80
+70
+60
+Mito-low Mito-high
+notaripser
+tnedneped-IC
+)esaB
+fo
+%(
+Patients
+** 1000 70
+50
+100
+10 30
+Non-Mito C-Mito
+RCO
+)tnuoc
+llec/nim/lomp(
+DNA repair
+Histone acetylation
+mTOR signaling
+C
+Venetoclax Ven/Aza Mubritinib
+**** **** *
+10.00 ****
+1e+00 10.00
+1.00
+1.00
+1e−02
+0.10
+0.10
+1e−04
+0.01
+0.01
+Mito-low Mito-high Mito-low Mito-high Mito-low Mito-high
+Celllines
+ns ns
+**
+***
+Untreated Untreated Treated
+Treated
+Mito-low Mito-high
+]Mμ[
+CI
+05
+Rotenone
+1.00
+0.1
+0.01
+0.001
+Mito-low Mito-high
+G
+notaripser
+tnedneped-IC
+)esaB
+fo
+%(
+−DAA7/−VnixennA
+]lortnoc
+fo %[
+ll
+Article
+A B
+D
+E F H
+Patients
+***
+100
+75
+50
+25
+0
+Non−Mito C-Mito
+Figure6. MetabolicwiringandtherapeuticallyrelevantvulnerabilitiesofMito-AML
+(A)Hierarchicalclusteringofacuteleukemiacelllinesbasedonexpressionof45OXPHOS-relatedproteins.Columnscorrespondtocelllines;rowscorrespondto
+proteins.Theclusteringisusedtosplitacuteleukemiacelllinesintotwogroups(Mito-highandMito-low).
+(B)Volcanoplotdepictingthegenesetenrichmentforthegenome-widedifferentialCERESdependencyscoreinMito-highversusMito-lowcelllinesavailablein
+theCRISPR(Avana)21Q2data.Significance:abs(normalizedenrichmentscore(NES))>1.3andp<0.1.ComplexIgenesetsarehighlightedred.
+(C)Scattermean±SDdotplotdepictingmeandifferenceranknormalizedCERESdependencyscoresinMito-highversusMito-lowcelllinesacrossOXPHOS
+complexesI–V(one-samplet-test,CRISPR[Avana]21Q2dependencydata).
+(D)Thehalf-maximuminhibitoryconcentration(IC )ofMito-highAMLcelllines(n=9)andMito-lowAMLcelllines(n=10)isshown.Mito-highAMLcelllineshave
+50
+increasedsensitivitytowardOXPHOStargetingdrugs(Wilcoxonrank-sumtest).
+(E)RespiratorychaincomplexIdependencyisquantifiedinAMLcelllines(Mito-high,n=8;Mito-low,n=9)usingaSeahorse96extracellularfluxanalyzer.Mito-
+highcelllinesexhibitsignificantlystrongercomplexIdependency(p<0.01,Wilcoxonrank-sumtest).
+(F)Oxygenconsumptionrateincelllinesmeasuredafter24-htreatmentwith2mMvenetoclaxshowsamarkeddecreaseinMito-highAMLcelllines(n=8;
+p<0.001,Wilcoxonrank-sumtest),butnosignificantdecreaseisseeninMito-lowcelllines(n=8,p=0.13,Wilcoxonrank-sumtest).Thedecreaseissignificantly
+greaterinMito-highcomparedwithMito-lowcelllines(p<0.01,Wilcoxonrank-sumtest).
+(legendcontinuedonnextpage)
+CancerCell40,301–317,March14,2022 313
+
+=== PAGE 15 ===
+ll
+Article
+genomic aberrations more directly influence the transcriptome providinginsightintothepathogenesisofthediseaseandsug-
+compared with the proteome, and that post-transcriptional gestingtestabletherapeuticinterventions.
+mechanismshaveastrongimpactonthecellularproteome.
+Interestingly,wefoundthattheindividualproteomicAMLsub- STAR+METHODS
+groups were characterized by protein expression patterns that
+reflectfunctionallyrelatedproteinsandspecificpathwaysrather Detailedmethodsareprovidedintheonlineversionofthispaper
+thanrandomexpressionpatterns.RNAprocessingandsplicing andincludethefollowing:
+wasoneofthedominantproteomicthemesthatoccurredinspe-
+cificproteomicsubgroupssimilarlytowhathasbeendescribedin d KEYRESOURCESTABLE
+thegenomiccontext(Papaemmanuiletal.,2016).Incontrast,the d RESOURCEAVAILABILITY
+mitochondria-relatedpathways,thekeycharacteristicofC-Mito, B Leadcontact
+have not been described in previous genomic studies, and we B Materialsavailability
+foundthismolecularfeaturetobereflectedexclusivelyinthepro- B Dataandcodeavailability
+teome. Our proteogenomic resource furthermore allows the d EXPERIMENTALMODELANDSUBJECTDETAILS
+investigation of protein expression, most importantly of protein B Patientsamples
+drugtargets,inproteomicandgenomicAMLsubgroups. B Celllines
+Theclinicalrelevanceofourproteomicclassificationisfurther- B Primarycells
+moresupportedbythefactthattwoproteomicclustersdiffered d METHODDETAILS
+in their outcomes after intensive induction therapy; outcomes B Proteomics
+werefavorableinC5andpoorinC-Mito.Hencetheproteomic B Genomics
+classificationaddstothecurrentgenomicclassificationbythe B mRNA extraction and transcriptome sequencing of
+identification of independent proteomic risk groups that may LSCsubpopulations
+further help to resolve the clinical heterogeneity of AML and B TargetedDNApanelsequencing
+thustorefinethemolecularclassificationofthedisease.Notably, B Cytogenetics
+Mito-AML showed a reduced CR1 after standard induction B Mutationdataanalysis
+chemotherapy, which points to a certain degree of chemo- B Invitroassays
+therapy resistance of thissubgroup. This finding isin line with B Genesetenrichmentanalysis(GSEA)forAMLMitode-
+preclinical studies that showed an induction of OXPHOS in pendencies
+chemo-resistantAMLblastsinvitroandinAMLmousemodels d QUANTIFICATIONANDSTATISTICALANALYSIS
+(Baccelli et al., 2019; Farge et al., 2017). However, Mito-high B Clusteringandproteomicclustersignature
+celllineswerenotresistanttocytarabinetreatmentinvitro,indi- B Multi-omicsdataintegrationanalysisandPCA
+cating that the chemoresistance phenotype of AML patients B Statistical analysis of the proteome data from CD34-
+might be mediated by either microenvironmental factors or by positiveprogenitorcells
+blast-specific features that are not relevant to AML cell lines. B Survivalanalysis
+OurfunctionalanalysesinAMLcelllinesandprimaryAMLblasts B Transcriptionfactorplot
+revealed a specific metabolic wiring of Mito-AML, i.e., their B Kinaseplot
+enhancedcomplexI-dependentrespiration,alreadybeforeany B MitoCarta3.0heatmap
+therapeutic intervention. This may have implications for the B Machinelearning-basedpatientclassification
+responsetodrugs,suchasvenetoclax,thatinterferewithmito- B AMLcelllineclassification
+chondrialrespiration(Pollyeaetal.,2018;Sharonetal.,2019). B Datavisualization
+Henceitwouldbeveryinterestingtovalidateinfutureprospec-
+tivetrialstheclinicalutilityofproteomicsignaturesdefiningMito- SUPPLEMENTALINFORMATION
+AMLaspredictivebiomarkersforvenetoclax-basedtherapies.
+In conclusion, our proteogenomics approach led to the dis- Supplemental information can be found online at https://doi.org/10.1016/j.
+ccell.2022.02.006.
+coveryofproteomicAMLsubtypeswithclinicalrelevanceand
+thereby provides a proteomic nosology as a basis for an
+ACKNOWLEDGMENTS
+improvedmolecularunderstandingandclinicalclassificationof
+AML.Furthermore,ourintegratedanalysisrevealedtheinterrela- WethankH.Lang,S.Mohr,andD.YepesfromtheOellerichlaboratoryandM.
+tionship between the AML proteome and genetic aberrations, SohnfromtheTrumpplaboratoryfortheirtechnicalsupport.Wethankallthe
+(G)ComplexIdependencyisquantifiedinprimarypatientsamples(C-Mito,n=9;non-Mito,n=11,allfromthediscoverycohort)usingaSeahorse96extracellular
+fluxanalyzer.MitosamplesexhibitsignificantlystrongercomplexIdependency(p<0.01,Wilcoxonrank-sumtest).
+(H)Flow-cytometry-basedquantificationofAnnexinV(cid:1)/7AAD(cid:1)patient-derivedAMLblastsafterincubationwith100nMvenetoclaxexvivorevealsasignificant
+differencebetweenMitoandnon-Mitopatients(C-Mito,n=8,non-Mito,n=17;p<0.001,Wilcoxrank-sumtest).Allboxplotsinthefigurearedefinedasfollows:
+middlelinecorrespondstothemedian;thelowerandupperhingescorrespondtofirstandthirdquartiles,respectively;theupperwhiskerextendsfromthehinge
+tothelargestvaluenofartherthan1.53theinterquartilerange(orthedistancebetweenthefirstandthirdquartiles)fromthehinge,andthelowerwhiskerextends
+fromthehingetothesmallestvalueatmost1.53theinterquartilerangeofthehinge.Databeyondtheendofthewhiskersarecalled‘‘outlying’’pointsandare
+plottedindividuallyifnotstatedotherwise.ns,p>0.05,*p<0.05,**p<0.01,***p<0.001,****p<0.0001.
+SeealsoFigureS6.
+314 CancerCell40,301–317,March14,2022
+
+=== PAGE 16 ===
+ll
+Article
+members of Proteomics and Signal Transduction Department at the Max Landscape of OXPHOS Dependency in Acute Myeloid Leukemia. Cancer
+PlanckInstituteforBiochemistry,particularlyI.Paron,C.Deiml,J.Mu€ller,G. Cell36,84–99,e8.
+Sowa,N.Nagaraj,andF.Meierfortheirtechnicalassistance.Wethankthe Becht, E., McInnes, L., Healy, J., Dutertre, C.A., Kwok, I.W.H., Ng, L.G.,
+staffoftheUniversityCancerCenter(UCT)andtheStudyAllianceLeukemia Ginhoux,F.,andNewell,E.W.(2018).Dimensionalityreductionforvisualizing
+(SAL)biobanksfortheclosecollaboration,particularlyK.Go¨tze,S.Jordan, single-celldatausingUMAP.Nat.Biotechnol.2018,38–44.
+M.Berger,andH.Altmann.GenomicsequencingwasinpartsdonebyMLL
+Bernt,K.M.,andArmstrong,S.A.(2011).Targetingepigeneticprogramsin
+Dx,MunichandwethankparticularlyT.Haferlach,M.MeggendorferandN.
+MLL-rearrangedleukemias.HematologyAm.Soc.Hematol.Educ.Program
+Nadarajah for expert technical assistance. A.K.J., B.Splettstoesser, and
+2011,354–360.
+M.M.weresupportedbytheMaxPlanckSocietyfortheAdvancementofSci-
+enceandbytheGermanResearchFoundation(DFG/GottfriedWilhelmLeibniz Bhatt, S.,Pioso, M.S.,Olesinski,E.A., Yilma, B.,Ryan, J.A., Mashaka, T.,
+Prize).T.O.wassupportedbytheGermanResearchFoundation.S.Wolfwas Leutz, B., Adamia, S., Zhu, H., Kuang, Y., et al. (2020). Reduced
+supported by the Else Kro¨ner-Fresenius-Stiftung and the Mildred-Scheel- Mitochondrial Apoptotic Priming Drives Resistance to BH3 Mimetics in
+Nachwuchszentrum (MSNZ, German Cancer Aid). K.S. was supported by AcuteMyeloidLeukemia(CancerCell).
+NIHR35CA210030andNIHP50CA206963.Thisworkwassupportedby Blank,U.,andKarlsson,S.(2011).TheroleofSmadsignalinginhematopoiesis
+SPP2036, FOR2674, and SFB873 funded bythe Deutsche Forschungsge- andtranslationalhematology.Leuk25,1379–1388.
+meinschaft(DFG);theDKTKjointfundingproject‘‘RiskY-AML’’;andtheDie-
+Blank, U., Karlsson, G., Moody, J.L., Utsugisawa, T., Magnusson, M.,
+tmarHoppFoundation(alltoA.T.).ThegraphicalabstractwascreatedbyDor-
+Singbrant,S., Larsson,J., and Karlsson,S. (2006).Smad7 promotes self-
+oteaFracchiolla,Art&Science.
+renewalofhematopoieticstemcells.Blood108,4246–4254.
+Blomen,V.A.,Ma´jek,P.,Jae,L.T.,Bigenzahn,J.W.,Nieuwenhuis,J.,Staring,
+AUTHORCONTRIBUTIONS
+J.,Sacco,R.,VanDiemen,F.R.,Olk,N.,Stukalov,A.,etal.(2015).Geneessen-
+A.K.J.andS.Wolfperformedthemajorityofexperiments.A.K.J.,S.Wolf,M.M., tialityandsyntheticlethalityinhaploidhumancells.Science350,1092–1096.
+andT.O.conceivedanddesignedexperiments.A.K.J.,B.H.,B.Splettstoesser, Boddu, P.C., Kadia, T.M., Garcia-Manero, G., Cortes, J., Alfayez, M.,
+H.U.,J.C.,andT.O.performedmassspectrometryexperimentsanddataanal- Borthakur, G., Konopleva, M., Jabbour, E.J., Daver, N.G., DiNardo, C.D.,
+ysis.S.Wolf,C.S.,A.T.,J.L.,B.C.,E.D.,C.A.,D.H.,andC.D.performedexper- etal.(2019).Validationofthe2017EuropeanLeukemiaNetclassificationfor
+imentsanddataanalysis.F.B.performedMOFAanalysis.F.B.andS.Wolfper- acutemyeloidleukemiawithNPM1andFLT3-internaltandemduplicationge-
+formedbioinformaticdataanalysis.S.Wagner,G.A.andK.S.contributedto notypes.Cancer125,1091–1100.
+analysis of genomic data. D.C.F., S.Wolf, U.P., S.M., K.A.E., P.M., F.A., Bohnenberger,H.,Kaderali,L.,Stro¨bel,P.,Yepes,D.,Plessmann,U.,Dharia,
+J.C.E.,A.C.,F.S.,N.K.,B.C.,S.H.,P.J.W.,L.K.,B.B.,C.R.,C.T.,B.Steffen, N.V., Yao, S., Heydt, C., Merkelbach-Bruse, S., Emmert, A., et al. (2018).
+M.B.,H.S.,andT.O.collectedAMLsamplesandclinicalinformationandper- Comparativeproteomicsrevealsadiagnosticsignatureforpulmonaryhead-
+formedclinicaldataanalysis.H.S.andT.O.supervisedclinicaldataanalysis. -and-neckcancermetastasis.EMBOMol.Med.10.
+M.M.andT.O.directedandsupervisedthestudy.S.W.,F.B.,andT.O.wrote
+Brenner,A.K.,andBruserud,Ø.(2019).FunctionalToll-LikeReceptors(TLRs)
+themanuscript.Alltheauthorsread,edited,andapprovedthemanuscript.
+AreExpressedbyaMajorityofPrimaryHumanAcuteMyeloidLeukemiaCells
+and Inducibility of the TLR Signaling Pathway Is Associated with a More
+DECLARATIONOFINTERESTS FavorablePhenotype.Cancers11,11973.
+T.O.receivedresearchfundingfromGilead(relatedtothiswork)andMerck Buettner,F.,Natarajan,K.N.,Casale,F.P.,Proserpio,V.,Scialdone,A.,Theis,
+KGaA(notrelatedtothiswork).T.O.isaconsultantforRocheandMerck F.J., Teichmann, S.A., Marioni, J.C., and Stegle, O. (2015).Computational
+KGaA(bothnotrelatedtothiswork).K.S.receivesgrantfundingaspartof analysisofcell-to-cellheterogeneityinsingle-cellRNA-sequencingdatare-
+theDFCI/NovartisDrugDiscoveryProgram,consultsforandhasstockoptions vealshiddensubpopulationsofcells.Nat.Biotechnol.33,155–160.
+inAuronTherapeutics,andhasconsultedforKronosBioandAstraZenecaon Calvo,S.E.,Clauser,K.R.,andMootha,V.K.(2016).MitoCarta2.0:anupdated
+topicsnotdirectlyrelatedtothismanuscript.F.C.isaco-founderofenGene inventory of mammalian mitochondrial proteins. Nucleic Acids Res 44,
+StatisticsGmbH.TheMaxPlanckinstituteandtheGoetheUniversityFrankfurt D1251–D1257.
+arefilingapatentapplication,onwhichT.O.,A.K.J.,S.Wolf,F.B.,H.S.,M.M.,
+Capes-Davis,A.,Reid,Y.A.,Kline,M.C.,Storts,D.R.,Strauss,E.,Dirks,W.G.,
+andH.U.arelistedasinventors.
+Drexler,H.G.,MacLeod,R.A.F.,Sykes,G.,Kohara,A.,etal.(2013).Match
+criteriaforhumancelllineauthentication:Wheredowedrawtheline?Int.J.
+Received:April21,2021
+Cancer132,2510–2519.
+Revised:August30,2021
+Carbon,S.,Douglass,E.,Good,B.M.,Unni,D.R.,Harris,N.L.,Mungall,C.J.,
+Accepted:February7,2022
+Basu,S.,Chisholm,R.L.,Dodson,R.J.,Hartline,E.,etal.(2021).TheGene
+Published:March3,2022
+Ontologyresource:enrichingaGOldmine.NucleicAcidsRes49,D325–D334.
+Chen,T.,andGuestrin,C.(2016).XGBoost:AScalableTreeBoostingSystem.
+REFERENCES
+Proc.ACMSIGKDDInt.Conf.Knowl.Discov.DataMin.2016,785–794.
+Argelaguet, R., Velten, B., Arnol, D., Dietrich, S., Zenz, T., Marioni, J.C., Chen, G., Gharib, T.G., Huang, C.C., Taylor, J.M.G., Misek, D.E., Kardia,
+Buettner, F., Huber, W., and Stegle, O. (2018). Multi-Omics Factor S.L.R.,Giordano,T.J.,Iannettoni,M.D.,Orringer,M.B.,Hanash,S.M.,etal.
+Analysis—a framework for unsupervised integration of multi-omics data (2002).DiscordantproteinandmRNAexpressioninlungadenocarcinomas.
+sets.Mol.Syst.Biol.14. Mol.Cell.Proteomics1,304–313.
+Armstrong,S.A.,Staunton,J.E.,Silverman,L.B.,Pieters,R.,DenBoer,M.L., Chopra,S.,Ramkissoon,K.,andAnderson,D.C.(2013).Asystematicquanti-
+Minden,M.D.,Sallan,S.E.,Lander,E.S.,Golub,T.R.,andKorsmeyer,S.J. tativeproteomicexaminationofmultidrugresistanceinAcinetobacterbau-
+(2002).MLLtranslocationsspecifyadistinctgeneexpressionprofilethatdis- mannii.J.Proteomics84,17–39.
+tinguishesauniqueleukemia.Nat.Genet.30,41–47. Collod-Be´roud, G., Le Bourdelles, S., Ades, L., Ala-Kokko, L., Booms, P.,
+Ashburner,M.,Ball,C.A.,Blake,J.A.,Botstein,D.,Butler,H.,Cherry,J.M., Boxer,M.,Child,A.,Comeglio,P.,DePaepe,A.,Hyland,J.C.,etal.(2003).
+Davis, A.P., Dolinski, K., Dwight, S.S., Eppig, J.T., et al. (2000). Gene UpdateoftheUMD-FBN1mutationdatabaseandcreationofanFBN1poly-
+Ontology:toolfortheunificationofbiology.Nat.Genet.2000,25–29. morphismdatabase.Hum.Mutat.22,199–208.
+Baccelli,I.,Gareau,Y.,Lehnertz,B.,Gingras,S.,Spinella,J.F.,Corneau,S., Coscia,F.,Lengyel,E.,Duraiswamy,J.,Ashcroft,B.,Bassani-Sternberg,M.,
+Mayotte, N., Girard, S., Frechette, M., Blouin-Chagnon, V., et al. (2019). Wierer,M.,Johnson,A.,Wroblewski, K.,Montag, A.,Yamada,S.D.,etal.
+MubritinibTargetstheElectronTransportChainComplexIandRevealsthe (2018). Multi-level Proteomics Identifies CT45 as a Chemosensitivity
+CancerCell40,301–317,March14,2022 315
+
+=== PAGE 17 ===
+ll
+Article
+Mediator and Immunotherapy Target in Ovarian Cancer. Cell 175, Hart, T., Brown, K.R., Sircoulomb, F., Rottapel, R., and Moffat, J. (2014).
+159–170,e16. Measuringerrorratesingenomicperturbationscreens:goldstandardsforhu-
+manfunctionalgenomics.Mol.Syst.Biol.10,733.
+Cox,J.,andMann,M.(2008).MaxQuantenableshighpeptideidentification
+rates,individualizedp.p.b.-rangemassaccuraciesandproteome-widepro- Hart, T., Chandrashekhar, M., Aregger, M., Steinhart, Z., Brown, K.R.,
+teinquantification.Nat.Biotechnol.26,1367–1372. MacLeod,G.,Mis,M.,Zimmermann,M.,Fradet-Turcotte,A.,Sun,S.,etal.
+(2015). High-Resolution CRISPR Screens Reveal Fitness Genes and
+Cox,J.,Hein,M.Y.,Luber,C.A.,Paron,I.,Nagaraj,N.,andMann,M.(2014).
+Genotype-SpecificCancerLiabilities.Cell163,1515–1526.
+Accurateproteome-widelabel-free quantificationby delayed normalization
+and maximal peptide ratio extraction, termed MaxLFQ. Mol. Cell. Hartmann, S., Agostinelli, C., Klapper, W., Korkolopoulou, P., Koch, K.,
+Proteomics13,2513–2526. Marafioti,T.,Piccaluga,P.P.,Patsouris,E.,Pileri,S.,andHansmann,M.L.
+(2011).Revisingthehistoricalcollectionofepithelioidcell-richlymphomasof
+Dempster,J.M.,Rossen,J.,Kazachkova,M.,Pan,J.,Kugener,G.,Root,D.E.,
+the Kiel Lymph Node Registry: What is Lennert’s lymphoma nowadays?
+and Tsherniak, A. (2019). Extracting Biological Insights from the Project
+Histopathology59,1173–1182.
+Achilles Genome-Scale CRISPR Screens in Cancer Cell Lines, BioRxiv
+720243. Herold,T.,Rothenberg-Thurley,M.,Grunwald,V.V.,Janke,H.,Goerlich,D.,
+Sauerland,M.C.,Konstandin,N.P.,Dufour,A.,Schneider,S.,Neusser,M.,
+DiNardo,C.D.,Stein,E.M.,deBotton,S.,Roboz,G.J.,Altman,J.K.,Mims,
+et al. (2020). Validation and refinement of the revised 2017 European
+A.S., Swords, R., Collins, R.H., Mannis, G.N., Pollyea, D.A., et al. (2018).
+LeukemiaNetgeneticriskstratificationofacutemyeloidleukemia.Leuk34,
+DurableRemissionswithIvosidenibinIDH1-MutatedRelapsedorRefractory
+3161–3172.
+AML.N.Engl.J.Med.,NEJMoa1716984.
+Huang,Y.,Sitwala,K.,Bronstein,J.,Sanders,D.,Dandekar,M.,Collins,C.,
+DiNardo,C.D.,Jonas,B.A.,Pullarkat,V.,Thirman,M.J.,Garcia,J.S.,Wei, Robertson, G., MacDonald, J., Cezard, T., Bilenky, M., et al. (2012).
+A.H., Konopleva, M., Do¨hner, H., Letai, A., Fenaux, P., et al. (2020). Identification andcharacterizationofHoxa9bindingsites inhematopoietic
+Azacitidine and Venetoclax in Previously Untreated Acute Myeloid cells.Blood119,388–398.
+Leukemia.N.Engl.J.Med.383,617–629.
+Huber,W.,Carey,V.J.,Gentleman,R.,Anders,S.,Carlson,M.,Carvalho,B.S.,
+Dobin,A.,andGingeras,T.R.(2015).MappingRNA-seqReadswithSTAR. Bravo,H.C.,Davis,S.,Gatto,L.,Girke,T.,etal.(2015).Orchestratinghigh-
+Curr.Protoc.Bioinforma.51,11.14.1-11.14.19. throughputgenomicanalysiswithBioconductor.Nat.Methods12,115–121.
+Doench,J.G.,Fusi,N.,Sullender,M.,Hegde,M.,Vaimberg,E.W.,Donovan, Jassal, B., Matthews, L., Viteri, G., Gong, C., Lorente, P., Fabregat, A.,
+K.F.,Smith,I.,Tothova,Z.,Wilen,C.,Orchard,R.,etal.(2016).Optimized Sidiropoulos,K.,Cook,J.,Gillespie,M.,Haw,R.,etal.(2020).Thereactome
+sgRNA design to maximize activity and minimize off-target effects of pathwayknowledgebase.NucleicAcidsRes48,D498–D503.
+CRISPR-Cas9.Nat.Biotechnol.34,184–191. Jayavelu, A.K., Schno¨der, T.M., Perner, F., Herzog, C., Meiler, A.,
+Do¨hner,H.,Estey,E.,Grimwade,D.,Amadori,S.,Appelbaum,F.R.,Bu€chner, Krishnamoorthy,G.,Huber,N.,Mohr,J.,Edelmann-Stephan,B.,Austin,R.,
+T.,Dombret,H.,Ebert,B.L.,Fenaux,P.,Larson,R.A.,etal.(2017).Diagnosis etal.(2020).SplicingfactorYBX1mediatespersistenceofJAK2-mutatedneo-
+andmanagementofAMLinadults:2017ELNrecommendationsfromaninter- plasms.Nature588,157–163.
+nationalexpertpanel.Blood129,424–447. Kamga,P.T.,Collo,G.D.,Resci,F.,Bazzoni,R.,Mercuri,A.,Quaglia,F.M.,
+Dolgalev,I.(2020).msigdbr:MSigDBgenesetsformultipleorganismsinatidy Tanasi,I.,Delfino,P.,Visco,C.,Bonifacio,M.,etal.(2019).NotchSignaling
+dataformat. MoleculesasPrognosticBiomarkersforAcuteMyeloidLeukemia.Cancers
+11,1958.
+Eriksson,M.,Pen˜a-Martı´nez,P.,Ramakrishnan,R.,Chapellier,M.,Ho¨gberg,
+C., Glowacki, G., Orsmark-Pietras, C., Velasco-Hernan(cid:3)dez, T., Lazarevic(cid:3), Karczewski,K.J.,Francioli,L.C.,Tiao,G.,Cummings,B.B.,Alfo¨ldi,J.,Wang,
+V.L.J.,Juliusson,G.,etal.(2017).AgonistictargetingofTLR1/TLR2induces Q.,Collins, R.L.,Laricchia, K.M.,Ganna,A., Birnbaum, D.P.,etal. (2020).
+p38 MAPK-dependent apoptosis and NFkB-dependent differentiation of Themutationalconstraintspectrumquantifiedfromvariationin141,456hu-
+AMLcells.BloodAdv1,2046. mans,GenomeAggregationDatabaseConsortium.Nature581,19.
+Kassambara,A.,Kosinski,M.,Biecek,P.,andScheipl,F.(2021).survminer:
+Farge,T.,Saland,E.,deToni,F.,Aroua,N.,Hosseini,M.,Perry,R.,Bosc,C.,
+DrawingSurvivalCurvesusing‘‘ggplot2’’.Rpackageversion0.4.9.
+Sugita, M., Stuani, L., Fraisse, M., et al. (2017). Chemotherapy-Resistant
+HumanAcuteMyeloidLeukemiaCellsAreNotEnrichedforLeukemicStem Ko,M.,An,J.,Bandukwala,H.S.,Chavez,L.,A¨ijo¨,T.,Pastor,W.A.,Segal,
+CellsbutRequireOxidativeMetabolism.CancerDiscov7,716–735. M.F., Li, H., Koh, K.P., La€hdesma€ki, H., et al. (2013). Modulation of TET2
+expression and 5-methylcytosine oxidation by the CXXC domain protein
+Frankish,A.,Diekhans,M.,Ferreira,A.M.,Johnson,R.,Jungreis,I.,Loveland,
+IDAX.Nature497,122–126.
+J.,Mudge,J.M.,Sisu,C.,Wright,J.,Armstrong,J.,etal.(2019).GENCODE
+referenceannotationforthehumanandmousegenomes.NucleicAcidsRes Kulak,N.A.,Pichler,G.,Paron,I.,Nagaraj,N.,andMann,M.(2014).Minimal,
+47,D766–D773. encapsulatedproteomic-sampleprocessingappliedtocopy-numberestima-
+tionineukaryoticcells.Nat.Methods11,319–324.
+Frost, H.R., Li, Z., and Moore, J.H. (2015). Principal component gene set
+enrichment(PCGSE).BioDataMin8,25.
+Ku(cid:2)zelova´,K.,Brodska´,B.,Schetelig,J.,Ro¨llig,C.,Ra´c(cid:2)il,Z.,Walz,J.S.,Helbig,
+G.,Fuchs,O.,Vrana´,M.,Pecherkova´,P.,etal.(2018).AssociationofHLAclass
+Geiger,T.,Cox,J.,Ostasiewicz,P.,Wisniewski,J.R.,andMann,M.(2010).
+Itypewithprevalenceandoutcomeofpatientswithacutemyeloidleukemia
+Super-SILAC mix for quantitative proteomics of human tumor tissue. Nat.
+andmutatednucleophosmin.PLoSOne13.
+Methods7,383–385.
+Lachowiez, C.A., Loghavi, S., Kadia, T.M., Daver, N., Borthakur, G.,
+Ghazalpour,A.,Bennett,B.,Petyuk,V.A.,Orozco,L.,Hagopian,R.,Mungrue, Pemmaraju,N.,Naqvi,K.,Alvarado,Y.,Yilmaz,M.,Short,N.,etal.(2020).
+I.N., Farber, C.R., Sinsheimer, J., Kang, H.M., Furlotte, N., et al. (2011). Outcomes of older patients with NPM1-mutated AML: Current treatments
+Comparative Analysis ofProteome and Transcriptome Variation inMouse. andthepromiseofvenetoclax-basedregimens.BloodAdv4,1311–1320.
+PLoSGenet7,e1001393.
+Lambert,S.A.,Jolma,A.,Campitelli,L.F.,Das,P.K.,Yin,Y.,Albu,M.,Chen,X.,
+Gu,Z.,Eils,R.,andSchlesner,M.(2016).Complexheatmapsrevealpatterns Taipale,J.,Hughes,T.R.,andWeirauch,M.T.(2018).TheHumanTranscription
+andcorrelationsinmultidimensionalgenomicdata.Bioinformatics. Factors.Cell172,650–665.
+Guo,X.,Zhong,W.,Chen,Y.,Zhang,W.,Ren,J.,andGao,A.(2019).Benzene Landrum,M.J.,Lee,J.M.,Benson,M.,Brown,G.,Chao,C.,Chitipiralla,S.,Gu,
+metabolites trigger pyroptosis and contribute to haematotoxicity via TET2 B.,Hart,J.,Hoffman,D.,Hoover,J.,etal.(2016).ClinVar:publicarchiveofin-
+directlyregulatingtheAim2/Casp1pathway.EBioMedicine47,578–589. terpretationsofclinicallyrelevantvariants.NucleicAcidsRes44,D862–D868.
+Ha€nzelmann,S.,Castelo,R.,andGuinney,J.(2013).GSVA:Genesetvariation Leek, J.T., and Storey, J.D. (2007). Capturing Heterogeneity in Gene
+analysisformicroarrayandRNA-Seqdata.BMCBioinformatics14,1–15. ExpressionStudiesbySurrogateVariableAnalysis.PLOSGenet3,e161.
+316 CancerCell40,301–317,March14,2022
+
+=== PAGE 18 ===
+ll
+Article
+Leon, I.R., Schwammle, V., Jensen, O.N., and Sprenger, R.R. (2013). Ritchie,M.E.,Phipson,B.,Wu,D.,Hu,Y.,Law,C.W.,Shi,W.,andSmyth,G.K.
+Quantitativeassessmentofin-solutiondigestionefficiencyidentifiesoptimal (2015).{limma}powersdifferentialexpressionanalysesfor{RNA}-sequencing
+protocolsforunbiasedproteinanalysis.Mol.Cell.Proteomics12,2992–3005. andmicroarraystudies.NucleicAcidsRes43,e47.
+Ley, T.J., Miller, C., Ding, L., Raphael, B.J., Mungall, A.J., Robertson, G., Ritz, C., Baty, F., Streibig, J.C., and Gerhard, D. (2015). Dose-Response
+Hoadley,K.,Triche,T.J.,Laird,P.W.,Baty,J.D.,etal.(2013).Genomicandepi- AnalysisUsingR.PLoSOne10,e0146021.
+genomiclandscapesofadultdenovoacutemyeloidleukemia.N.Engl.J.Med.
+Sallman, D.A., Asch, A.S., Al Malki, M.M., Lee, D.J., Donnellan, W.B.,
+368,2059–2074.
+Marcucci,G.,Kambhampati,S.,Daver,N.G.,Garcia-Manero,G.,Komrokji,
+Liberzon,A.,Subramanian,A.,Pinchback,R.,Thorvaldsdo´ttir,H.,Tamayo,P., R.S.,etal.(2019).TheFirst-in-ClassAnti-CD47AntibodyMagrolimab(5F9)
+and Mesirov, J.P. (2011). Molecular signatures database (MSigDB) 3.0. in Combination with Azacitidine Is Effective in MDS and AML Patients:
+Bioinformatics27,1739–1740. OngoingPhase1bResults.Blood134,569.
+Liberzon,A.,Birger,C.,Thorvaldsdo´ttir,H.,Ghandi,M.,Mesirov,J.P.,and Sanjana, N.E., Shalem, O., and Zhang, F. (2014). Improved vectors and
+Tamayo,P.(2015).TheMolecularSignaturesDatabaseHallmarkGeneSet genome-widelibrariesforCRISPRscreening.Nat.Methods11,783–784.
+Collection.CellSyst1,417–425.
+Shafer,D.,andGrant,S.(2016).UpdateonrationaltargetedtherapyinAML.
+Liu,X.,Jian,X.,andBoerwinkle,E.(2013).dbNSFPv2.0:ADatabaseofHuman BloodRev30,275–283.
+Non-synonymousSNVs andTheirFunctional Predictions andAnnotations.
+Sharon,D.,Cathelin,S.,Mirali,S.,DiTrani,J.M.,Yanofsky,D.J.,Keon,K.A.,
+Hum.Mutat.34,E2393–E2402.
+Rubinstein, J.L., Schimmer, A.D., Ketela, T., and Chan, S.M. (2019).
+Liu,X.,Wu,C.,Li,C.,andBoerwinkle,E.(2016).dbNSFPv3.0:AOne-Stop
+Inhibition of mitochondrial translation overcomes venetoclax resistance in
+Database of Functional Predictions and Annotations for Human
+AMLthroughactivationoftheintegratedstressresponse.Sci.Transl.Med.11.
+NonsynonymousandSplice-SiteSNVs.Hum.Mutat.37,235–241.
+Sherry,S.T.,Ward,M.H.,Kholodov,M.,Baker,J.,Phan,L.,Smigielski,E.M.,
+Love,M.I.,Huber,W.,andAnders,S.(2014).Moderatedestimationoffold
+and Sirotkin, K. (2001). dbSNP: the NCBI database of genetic variation.
+changeanddispersionforRNA-seqdatawithDESeq2.GenomeBiol15.
+NucleicAcidsRes29,308–311.
+Manning,G.,Whyte,D.B.,Martinez,R.,Hunter,T.,andSudarsanam,S.(2002).
+Smyth,G.K.(2004).Linearmodelsandempiricalbayesmethodsforassessing
+The protein kinase complement of the human genome. Science 298,
+differentialexpressioninmicroarrayexperiments.Stat.Appl.Genet.Mol.Biol.
+1912–1934.
+3,Article3.
+Meier,J.A.,andLarner,A.C.(2014).TowardanewSTATe:TheroleofSTATsin
+Solh,M.,Yohe,S.,Weisdorf,D.,andUstun,C.(2014).Core-bindingfactor
+mitochondrialfunction.Semin.Immunol.26,20–28.
+acute myeloid leukemia: Heterogeneity, monitoring, and therapy. Am. J.
+Meyers,R.M.,Bryan,J.G.,Mcfarland,J.M.,Weir,B.A.,Sizemore,A.E.,Xu,H.,
+Hematol.89,1121–1131.
+Dharia, N.V., Montgomery, P.G., Cowley, G.S., Pantel, S., et al. (2017).
+Stone, R.M., Mandrekar, S.J., Sanford, B.L., Laumann, K., Geyer, S.,
+Computational correction of copy number effect improves specificity of
+Bloomfield, C.D., Thiede, C., Prior, T.W., Do¨hner, K., Marcucci, G., et al.
+CRISPR–Cas9essentialityscreensincancercells.Nat.Publ.Gr.
+(2017).MidostaurinplusChemotherapyforAcuteMyeloidLeukemiawitha
+Pabst,T.,andMueller,B.U.(2009).ComplexityofCEBPAdysregulationinhu-
+FLT3Mutation.N.Engl.J.Med.377,454–464.
+manacutemyeloidleukemia.Clin.CancerRes.15,5303–5307.
+Subramanian, A., Tamayo, P., Mootha, V.K., Mukherjee, S., Ebert, B.L.,
+Paczulla,A.M.,Rothfelder,K.,Raffel,S.,Konantz,M.,Steinbacher,J.,Wang,
+Gillette,M.A.,Paulovich,A.,Pomeroy,S.L.,Golub,T.R.,Lander,E.S.,etal.
+H.,Tandler,C.,Mbarga,M.,Schaefer,T.,Falcone,M.,etal.(2019).Absenceof
+(2005).Genesetenrichmentanalysis:Aknowledge-basedapproachforinter-
+NKG2D ligands defines leukaemia stem cells and mediates their immune
+pretinggenome-wideexpressionprofiles.Proc.Natl.Acad.Sci.U.S.A.102,
+evasion.Nature572,254–259.
+15545–15550.
+Papaemmanuil, E., Gerstung, M., Bullinger, L., Gaidzik, V.I., Paschka, P.,
+Tate, J.G., Bamford, S., Jubb, H.C., Sondka, Z., Beare, D.M., Bindal, N.,
+Roberts, N.D., Potter, N.E., Heuser, M., Thol, F., Bolli, N., et al. (2016).
+Boutselakis,H.,Cole,C.G.,Creatore,C.,Dawson,E.,etal.(2019).COSMIC:
+GenomicClassificationandPrognosisinAcuteMyeloidLeukemia.N.Engl.
+the Catalogue Of Somatic Mutations In Cancer. Nucleic Acids Res 47,
+J.Med.374,2209–2221.
+D941–D947.
+Pei,S.,Minhajuddin,M.,Adane,B.,Khan,N.,Stevens,B.M.,Mack,S.C.,Lai,
+Therneau,TerryM.,andGrambsch,PatriciaM.(2000).ModelingSurvivalData:
+S.,Rich,J.N.,Inguva,A.,Shannon,K.M.,etal.(2018).AMPK/FIS1-Mediated
+Extendingthe{C}oxModel(Springer).
+Mitophagy Is Required for Self-Renewal of Human AML Stem Cells. Cell
+StemCell23,86–100,e6. Thiede,C.,Koch,S.,Creutzig,E.,Steudel,C.,Illmer,T.,Schaich,M.,and
+Ehninger,G.(2006).PrevalenceandprognosticimpactofNPM1mutations
+Phipson,B.,Lee,S.,Majewski,I.J.,Alexander,W.S.,andSmyth,G.K.(2016).
+in 1485 adult patients with acute myeloid leukemia (AML). Blood 107,
+Robusthyperparameterestimationprotectsagainsthypervariablegenesand
+4011–4020.
+improvespowertodetectdifferentialexpression.Ann.Appl.Stat.10,946–963.
+Picelli, S., Faridani, O.R., Bjo¨rklund, A˚.K., Winberg, G., Sagasser, S., and Tyanova,S.,Temu,T.,andCox,J.(2016a).TheMaxQuantcomputationalplat-
+Sandberg, R. (2014). Full-length RNA-seq from single cells using Smart- form for mass spectrometry-based shotgun proteomics. Nat. Protoc. 11,
+seq2.Nat.Protoc.9,171–181. 2301–2319.
+Pollyea,D.A.,Stevens,B.M.,Jones,C.L.,Winters,A.,Pei,S.,Minhajuddin,M., Tyanova,S.,Temu,T.,Sinitcyn,P.,Carlson,A.,Hein,M.Y.,Geiger,T.,Mann,
+D’Alessandro, A., Culp-Hill, R., Riemondy, K.A., Gillen, A.E., et al. (2018). M.,andCox,J.(2016b).ThePerseuscomputationalplatformforcomprehen-
+Venetoclaxwithazacitidinedisruptsenergymetabolismandtargetsleukemia siveanalysisof(prote)omicsdata.Nat.Methods13,731–740.
+stemcellsinpatientswithacutemyeloidleukemia.Nat.Med.24,1859–1866. Utsugisawa, T., Moody, J.L., Aspling, M., Nilsson, E., Carlsson, L., and
+Ptasinska,A.,Pickin,A.,Assi,S.A.,Chin,P.S.,Ames,L.,Avellino,R.,Gro¨schel, Karlsson, S. (2006). A Road Map Toward Defining the Role of Smad
+S., Delwel, R., Cockerill, P.N., Osborne, C.S., et al. (2019). RUNX1-ETO SignalinginHematopoieticStemCells.StemCells24,1128–1136.
+Depletionint(8;21)AMLLeadstoC/EBPa-andAP-1-MediatedAlterations Valk, P.J.M., Verhaak, R.G.W., Beijen, M.A., Erpelinck, C.A.J., van Doorn-
+inEnhancer-PromoterInteraction.CellRep28,3022–3031,e7. Khosrovani,S.B.vanW.,Boer,J.M.,Beverloo,H.B.,Moorhouse,M.J.,van
+R Core Team (2020). R: A Language and Environment for Statistical der Spek, P.J., Lo¨wenberg, B., et al. (2004). Prognostically useful gene-
+Computing. expression profiles in acute myeloid leukemia. N. Engl. J. Med. 350,
+Rath,S.,Sharma,R.,Gupta,R.,Ast,T.,Chan,C.,Durham,T.J.,Goodman, 1617–1628.
+R.P.,Grabarek,Z.,Haas,M.E.,Hung,W.H.W.,etal.(2021).MitoCarta3.0: Yu,G.,Wang,L.-G.,Han,Y.,andHe,Q.-Y.(2012).clusterProfiler:anRpack-
+Anupdatedmitochondrialproteomenowwithsub-organellelocalizationand ageforcomparingbiologicalthemesamonggeneclusters.Omi.AJ.Integr.
+pathwayannotations.NucleicAcidsRes49,D1541–D1547. Biol.16,284–287.
+CancerCell40,301–317,March14,2022 317
+
+=== PAGE 19 ===
+ll
+Article
+STAR+METHODS
+KEYRESOURCESTABLE
+REAGENTorRESOURCE SOURCE IDENTIFIER
+Antibodies
+MonoclonalMouseAnti-HumanKi-67Antigen AgilentDAKO Cat#IR626;RRID:AB_2890068
+antibody(cloneMIB-1)
+BrilliantViolet510MonoclonalMouseAnti-Human BioLegend Cat#300447;RRID:AB_2563467
+CD3Antigenantibody(cloneUCHT1)
+BrilliantViolet510MonoclonalMouseAnti-Human BioLegend Cat#302339;RRID:AB_2561721
+CD20Antigenantibody(clone2H7)
+AlexaFluor700MonoclonalMouseAnti-Human BDBiosciences Cat#560566;RRID:AB_1645452
+CD45Antigenantibody(cloneHI30)
+7-AminoactinomycinD(7-AAD) BDBiosciences Cat#559925;RRID:AB_2869266
+FITCMonoclonalMouseAnti-HumanCD34 BioLegend Cat#343503;RRID:AB_1731923
+Antigenantibody(clone581)
+V500cMonoclonalMouseAnti-HumanCD45 BDBiosciences Cat#647450;RRID:AB_2814897
+Antigenantibody(clone2D1)
+PE-Cy7MonoclonalMouseAnti-HumanCD33 BDBiosciences Cat#333949;RRID:AB_399964
+Antigenantibody(cloneP67.6)
+BV510MonoclonalMouseAnti-HumanCD235a BDBiosciences Cat#740174;RRID:AB_2739927
+Antigenantibody(cloneGA-R2)
+BUV395MonoclonalMouseAnti-HumanCD34 BDBiosciences Cat#563778;RRID:AB_2738424
+Antigenantibody
+PE/Cyanine7MonoclonalMouseAnti-Human BioLegend Cat#358205;RRID:AB_2562089
+GPR56Antigenantibody(cloneCG4)
+FITCAnnexinV BioLegend Cat#640945
+BV421MonoclonalMouseAnti-HumanCD34 BDBiosciences Cat#562577;RRID:AB_2687922
+(clone581)
+BV570MonoclonalMouseAnti-HumanCD33 BioLegend Cat#303417;RRID:AB_10900071
+(cloneWM53)
+Biologicalsamples
+Purifiedmononuclearcellsof177AMLpatients UCTBiobankattheUniversity N/A
+(discoverycohort) HospitalFrankfurt,Germany
+Purifiedmononuclearcellsof75AMLpatients BiobankoftheStudyAlliance N/A
+(validationcohort) Leukemia(SAL)inDresden,
+Germany
+FACSsortedCD34+cellsof13healthyindividuals BiobankoftheStudyAlliance N/A
+Leukemia(SAL)inDresden,
+Germany
+Chemicals,peptides,andrecombinantproteins
+ABT-199/Venetoclax Selleckchem Cat#S8048;CAS:1257044-40-8
+TAK165/Mubritinib Selleckchem Cat#S2216;CAS:366017-09-6
+5-Azacytidine Selleckchem Cat#S1782;CAS:320-67-2
+Rotenone CaymanChemicals Cat#13995;CAS:83-79-4
+3-(4,5-dimethylthiazol-2-yl)- Sigma-Aldrich Cat#M2128;CAS:298-93-1
+2,5-diphenyltetrazoliumbromide(MTT)
+0.5MTCEP ThermoFisherScientific Cat#77720
+TrypsinfromporcinepancreasBioReagent, Sigma-Aldrich T6567-1MG
+ProteomicsGrade,Dimethylated
+LysylEndopeptidase(LysC) Wako 129-02541
+RecombinanthumanGMCSF Immunotools Cat#11343125
+RecombinanthumanTPO PeproTech Cat#300-18
+(Continuedonnextpage)
+e1 CancerCell40,301–317.e1–e12,March14,2022
+
+=== PAGE 20 ===
+ll
+Article
+Continued
+REAGENTorRESOURCE SOURCE IDENTIFIER
+RecombinanthumanFlt3-ligand PeproTech Cat#300-19
+RecombinanthumanSCF PeproTech Cat#300-07
+RecombinanthumanIL3 PeproTech Cat#200-03
+RecombinanthumanIL6 PeproTech Cat#200-06
+HumanInsulinsolution,1ml Sigma Cat#I0340
+FetalBovineSerum ThermoFisherScientific Cat#10500-064
+HyCloneFCS Perbio Cat#SH30071.03HI
+AdvancedRPMI ThermoFisherScientific Cat#12633012
+X-vivo10medium Lonza Cat#BE04-380Q
+SMARTScribe TakaraBioClonetech Cat#639538
+Oligomycin CaymanChemicals Cat#11342
+FCCP CaymanChemicals Cat#15218
+AntimycinA Sigma Cat#A8674
+MitoTrackerTMGreenFM ThermoFisherScientific Cat#M7514
+IMDM ThermoFisherScientific Cat#12440061
+DNaseI Roche Cat#10104159001
+MycoplasmDetectionKit Lonza Cat#LT07-710
+Criticalcommercialassays
+Envision-FlexKit AgilentDAKO Cat#GV800
+TruSeqTotalStrandedRNAkit Illumina Cat#20020597
+NexteraDNAFlexlibrarypreparationkit Illumina Cat#20018705
+QIAseqHumanMyeloidNeoplasmsPanel Qiagen Cat#DHS-003Z
+QIAseq96-UniqueDualIndexSetA Qiagen Cat#333725
+AgilentHighSensitivityDNAKit Agilent Cat#5067-4626
+NEBNextMultiplexOligosforIllumina(DualIndex NewEnglandBiolabs Cat#E7600S
+Set1)
+NEBNextUltraIIDNALibraryPrepKitforIllumina NewEnglandBiolabs Cat#E7645L
+KAPAHiFIHSRM Roche Cat#07958935001
+PicoPureRNAIsolationKit BDBiosciences Cat#KIT0204
+Depositeddata
+ProteomicdataofAMLcelllines Thispaper PRIDE:PXD022894
+Proteomicdataofthe177AMLpatientsdiscovery Thispaper PRIDE:PXD023201
+cohort
+Proteomicdataofthe75patientsvalidationcohort Thispaper PRIDE:PXD023090
+ProteomicdataofCD34cells Thispaper PRIDE:PXD028007
+Whole-transcriptomeRNA-sequencinganalysisof Thispaper EGA:EGAD00001008484
+136AMLpatientsfromthediscoverycohort
+TargetedDNApanel-sequencingof173AML Thispaper EGA:EGAD00001008501(DKFZ),
+patientsfromthediscoverycohort EGAD00001008485(MLL)
+RNA-sequencingofsortedLSCsfrom10AML Thispaper EGA:EGAD00001008488
+patientsfromthediscoverycohort
+TargetedDNApanel-sequencingof75AML Thispaper EGA:EGAD00001008506
+patientsfromthevalidationcohort
+TCGALAMLRNA-Seqdata TheCancerGenomeAtlas(TCGA) https://portal.gdc.cancer.gov/projects/TCGA-LAML
+Humanreferenceproteomedatabases Uniprot https://www.uniprot.org/
+COSMIC(v91) Tateetal.,2019 https://cancer.sanger.ac.uk/cosmic
+ClinVar(2020-03) Landrumetal.,2016 https://www.ncbi.nlm.nih.gov/clinvar/
+gnomAd(non-cancer,v2.1.1) Karczewskietal.,2020 https://gnomad.broadinstitute.org/
+dbNSFP(v3.5) Liuetal.,2013,2016 https://sites.google.com/site/jpopgen/dbNSFP
+UMDTP53(2017_R2) Collod-Be´roudetal.,2003 https://p53.fr/tp53-database
+(Continuedonnextpage)
+CancerCell40,301–317.e1–e12,March14,2022 e2
+
+=== PAGE 21 ===
+ll
+Article
+Continued
+REAGENTorRESOURCE SOURCE IDENTIFIER
+DbSNP Sherryetal.,2001 https://www.ncbi.nlm.nih.gov/snp/
+REACTOMEdatabase Jassaletal.,2020 https://reactome.org/
+GOCellularComponents Ashburneretal.,2000; http://geneontology.org/
+Carbonetal.,2021
+Gencodev31 Frankishetal.,2019 https://www.gencodegenes.org/human/release
+_31.html
+HumanMitoCarta2.0,3.0 Calvoetal.,2016; https://www.broadinstitute.org/mitocarta/
+Rathetal.,2021 mitocarta30-inventory-mammalian-mitochondrial-
+proteins-and-pathways
+Experimentalmodels:Celllines
+THP-1 DSMZ Cat#ACC16;RRID:CVCL_0006
+OCI-AML2 DSMZ Cat#ACC99;RRID:CVCL_1619
+OCI-AML3 DSMZ Cat#ACC582;RRID:CVCL_1844
+MOLM-13 DSMZ Cat#ACC554;RRID:CVCL_2119
+PL-21 DSMZ Cat#ACC536;RRID:CVCL_2161
+HL-60 DSMZ Cat#ACC3;RRID:CVCL_0002
+MV4-11 DSMZ Cat#ACC102;RRID:CVCL_0064
+SIG-M5 DSMZ Cat#ACC468;RRID:CVCL_1694
+ML-2 DSMZ Cat#ACC15;RRID:CVCL_1418
+NB4 DSMZ Cat#ACC207;RRID:CVCL_0005
+KG-1 DSMZ Cat#ACC14;RRID:CVCL_0374
+KG-1a DSMZ Cat#ACC421;RRID:CVCL_1824
+U-937 DSMZ Cat#ACC5;RRID:CVCL_0007
+Kasumi-1 DSMZ Cat#ACC220;RRID:CVCL_0589
+EOL-1 DSMZ Cat#ACC386;RRID:CVCL_0258
+OCI-AML5 DSMZ Cat#ACC247;RRID:CVCL_1620
+UT-7 DSMZ Cat#ACC137;RRID:CVCL_2233
+SET-2 DSMZ Cat#ACC608;RRID:CVCL_2187
+Mono-Mac6 DSMZ Cat#ACC124;RRID:CVCL_1426
+HEL DSMZ Cat#ACC11;RRID:CVCL_0001
+Softwareandalgorithms
+MaxQuant(version1.5.5.2) CoxandMann,2008 http://www.coxdocs.org/doku.php?id=maxquant:start
+MaxLFQ Coxetal.,2014 http://coxdocs.org/doku.php?id=maxquant:start
+Perseus(version1.5.2.11) Tyanovaetal.,2016a,2016b http://www.coxdocs.org/doku.php?id=maxquant:start
+SpectronautPulsar(version13.10.191212) Biognosys https://biognosys.com/new-spectronaut-pulsar-
+from-biognosys-enables-spectral-library-free-dia;
+Cat#Sw-3001
+Rframework(version4.0.2) RCoreTeam,2020 https://www.r-project.org/
+ComplexHeatmappackage Guetal.,2016 http://www.bioconductor.org/packages/devel/bioc/
+html/ComplexHeatmap.html
+RpackageMOFAv1.6.1 Argelaguetetal.,2018 https://www.bioconductor.org/packages/release/
+bioc/html/MOFA.html
+Rpackagepcgsev0.1. Frostetal.,2015 https://cran.r-project.org/web/packages/PCGSE/
+index.html
+Rsurvivalpackagev3.1-12 Therneauand https://cran.r-project.org/web/packages/survival/
+Grambsch,2000 index.html
+Rsurvminerv0.4.8package Kassambaraetal.,2021 https://cran.r-project.org/web/packages/survminer/
+index.html
+limmaRpackage(version3.44.3) Ritchieetal.,2015;Phipson http://bioinf.wehi.edu.au/limma/
+etal.,2016
+(Continuedonnextpage)
+e3 CancerCell40,301–317.e1–e12,March14,2022
+
+=== PAGE 22 ===
+ll
+Article
+Continued
+REAGENTorRESOURCE SOURCE IDENTIFIER
+RpackageDose-ResponseCurves(drc)v3.0-1 Ritzetal.,2015 https://cran.r-project.org/web/packages/drc/
+index.html
+STARv2.6.1 DobinandGingeras,2015 https://github.com/alexdobin/STAR/releases
+BioConductorv3.12 Huberetal.,2015 https://www.bioconductor.org/news/bioc_3_
+12_release/
+DESeq2v1.28.1 Loveetal.2014 https://bioconductor.org/packages/release/bioc/
+html/DESeq2.html
+FastQCv0.11.9 BabrahamBioinformatics https://www.bioinformatics.babraham.ac.uk/projects/
+fastqc/
+GraphpadPrism(version7.03) GraphPad https://www.graphpad.com/scientific-software/prism/
+CLCGenomicsWorkbench(version12) Qiagen https://digitalinsights.qiagen.com/
+XcaliburSoftware(version3.0.63) ThermoFisherScientific https://www.thermofisher.com/de/de/home/industrial/
+mass-spectrometry/liquid-chromatography-mass-
+spectrometry-lc-ms/lc-ms-software/lc-ms-data-
+acquisition-software/xcalibur-data-acquisition-
+interpretation-software.html
+PiscesVariantCaller Illumina https://emea.illumina.com/products/by-type/
+informatics-products/basespace-sequence-hub/
+apps/pisces-variant-caller.html
+PindelBaseSpaceLabs Illumina https://emea.illumina.com/products/by-type/
+informatics-products/basespace-sequence-hub/
+apps/pindel.html
+Python3.8.5 PythonSoftwareFoundation https://www.python.com
+xgBoost1.3.0 ChenandGuestrin,2016 https://github.com/dmlc/xgboost
+Msigdbr7.2.1 Dolgalev,2020 https://igordot.github.io/msigdbr/
+RpackageGSVA1.36.3 Ha€nzelmannetal.,2013 https://www.bioconductor.org/packages/release/
+bioc/html/GSVA.html
+RESOURCEAVAILABILITY
+Leadcontact
+FurtherinformationandrequestsforresourcesandreagentsshouldbedirectedtoandwillbefulfilledbytheLeadContact,Prof.
+ThomasOellerich(Thomas.oellerich@kgu.de).
+Materialsavailability
+Thisstudydidnotgeneratenewuniquereagents
+Dataandcodeavailability
+ProteomicdatasetsthatweregeneratedduringthisprojectareaccessibleviatheProteomicsIdentificationsDatabase(PRIDE)
+d AMLcelllinesproteome,accessionnumberPRIDE:PXD022894
+d Discoverycohortproteome(177AMLpatients),accessionnumberPRIDE:PXD023201
+d Validationcohortproteome(75patients),accessionnumberPRIDE:PXD023090
+d CD34-positiveprogenitorcellproteome,accessionnumberPRIDE:PXD028007
+RawgenomicdatawereuploadedtotheEuropeanGenome-PhenomeArchive(EGA)andareavailableundercontrolledaccess
+uponreasonablerequest.
+d StudyaccessionIDEGA:EGAS00001005950
+d WholetranscriptomeRNAsequencingdataEGA:EGAD00001008484
+d TargetedmyeloidpanelDNAsequencingdataEGA:EGAD00001008501(DKFZ)andEGA:EGAD00001008485(MLL)
+d LeukemicstemcellsRNAsequencingdataEGA:EGAD00001008488
+d ValidationcohorttargetedmyeloidpanelDNAsequencingdataEGA:EGAD00001008506
+Publiclyavailabledatasetsusedforthisproject
+d TheCancerGenomeAtlas(TCGA)LAMLRNAsequencingdata
+CancerCell40,301–317.e1–e12,March14,2022 e4
+
+=== PAGE 23 ===
+ll
+Article
+EXPERIMENTALMODELANDSUBJECTDETAILS
+Patientsamples
+BonemarrowbiopsiesfromAMLpatientswereobtainedandcollectedpre-andpost-treatment.Allpatientsgaveinformedconsent
+accordingtotheDeclarationofHelsinkitoparticipateinthecollectionofsamples.Theuseofbonemarrowaspirateswasapproved
+bytheEthicsCommitteeofUniversityHospitalFrankfurt(approvalNo.SHN-12-2016,amend012021and022022)andthestudy
+allianceleukemia(SAL,approvalNo.EK98032010).
+SeeTableS5‘‘StudyParticipants’’fordetailsonthecohort.
+Weobtainedpre-therapeuticbone-marrowsamplesandclinicaldatafrom252AMLpatientsagedfrom18to79years.Patientsof
+thediscoverycohort(n=177)wereadmittedtotheUniversityHospitalFrankfurtbetween2012and2019andtreatedfornewlydiag-
+nosedacutemyeloidleukemiawithatleastonecycleofintensiveinductiontherapy(Ara-C(100mg/m2)for7danddaunorubicin
+(60mg/m2)for3d(‘‘7+3regimen’’)).Bonemarrowbiopsiesandaspirateswereobtainedaccordingtothehospital’sstandardpro-
+cedure.MononuclearcellsfrompretherapeuticAMLbonemarrowwerepurifiedbyFicoll–Hypaquegradientcentrifugation(Pancoll
+human,PanBiotech)andcryopreservedattheinstitutionalbiobank(UCTFrankfurt,Germany).PatientsampleswithAMLblastpu-
+rity>75%(asassessedbyflowcytometry,CD45dim/SSClowblastgate)afterFicollpurificationwereincludedinthisstudy.Themedian
+blastcountafterFicollenrichmentwas84%.AttheUniversityHospitalFrankfurtpatientsareroutinelyadvisedtoundergoabone
+marrowbiopsyatdiagnosis,atday-15oftheinductiontherapyandaftercompletionofinductiontherapyforresponseassessment.
+Eligiblepatientswithday-15blasts>5%,nocompleteremissionafterinductiontherapy,adverseriskcytogeneticsandintermediate
+riskcytogeneticswithmatchingdonorundergoallogeneicstemcelltransplantation.Remissioncriteriaandcytogeneticriskgroups
+wereassessedaccordingtotheELNguidelines(Do¨hneretal.,2017).
+Purifiedmononuclearcells(purity>75%)andclinicaldatafrompatientsofthevalidationcohort(n=75)wereobtainedfromthe
+biobankoftheStudyAllianceLeukemia(SAL,Dresden,Germany).FollowedbyadensitygradientcentrifugationstepbasedonBio-
+coll(Biochrom),isolatedmononuclearcellswerewashedtwiceandresuspendedincryogenicmedium.Patientsincludedinthis
+cohortweretreatedfornewlydiagnosedAMLbetween1997and2009asexplainedabove.Allpatientsconsentedtothescientific
+analysisoftheirdataandbiomaterialthatwasobtainedfordiagnosticpurposes.Firstcompleteremission(CR1)wasdefinedasbone
+marrowblastcount<5%andabsenceofcirculatingblastsandblastswithAuerrods45daysafterthelastinductioncyclewithor
+withoutresidualneutropenia(<1.03109/L[1000/mL])orthrombocytopenia(<1003109/L[100000/mL]).Relapse-freesurvival(RFS)
+and remission duration were calculated only for patients that achieved complete remission (CR). Data availability is shown in
+FigureS1.
+DemographicanddiagnosticvariableswereascertainedatthetimeofdiagnosisbytheUniversityHospitalFrankfurtandadditional
+trialcentersoftheSAL.Thevariablescollectedincluded:Ageatdiagnosis,gender,karyotype,cytogeneticrisk,geneticriskaccord-
+ingtotheEuropeanLeukemiaNet(ELN)recommendationsandAMLtype(AML:denovoAML,sAML:secondaryAML,tAML:therapy-
+relatedAMLforpatientswithpriorchemotherapy).Peripheralbloodcountsincludedwhitebloodcell(WBC)counts,plateletcounts,
+hemoglobinlevels(Hb)andbonemarrowandperipheralbloodblasts.
+Celllines
+HumanAMLcelllinesincludingTHP-1(DSMZno.ACC16;FABM6,sexmale),OCI-AML2(DSMZNo.ACC99;FABM4,sexmale),
+OCI-AML3(DSMZNo.ACC582;FABM4,sexmale),Molm13(DSMZNo.ACC554;FABM5a,sexmale),PL-21(DSMZNo.ACC536;
+FABM3,sexmale),HL-60(DSMZNo.ACC3;FABM2,sexfemale),MV4-11(DSMZNo.ACC102;FABM5,sexmale),SIG-M5(DSMZ
+No.ACC468;FABM5a,sexmale),ML2(DSMZNo.ACC15;FABM4,sexmale),NB4(DSMZNo.ACC207;FABM3,sexfemale),KG1
+(DSMZNo.ACC14;FABnotindicated,sexmale),KG-1a(DSMZNo.ACC421;FABnotindicated,sexmale),U-937(DSMZNo.ACC
+5,FABnotindicated,sexmale),Kasumi-1(DSMZNo.ACC220,FABM2,sexmale),EOL-1(DSMZNo.ACC386,FABnotindicated,
+sexmale),OCI-AML5(DSMZNo.ACC247,FABM4,sexmale),UT-7(DSMZNo.ACC137,FABM7,sexmale),SET-2(DSMZNo.
+ACC608,FABnoindicated,sexfemale),MonoMac6(DSMZNo.ACC124;FABM5,sexmale)andHEL(DSMZNo.ACC11;FABM6,
+sexmale)wereobtainedfromDSMZ(DeutscheSammlungvonMikroorganismenundZellkulturenGmbH).THP-1,OCI-AML2,OCI-
+AML3,Molm13,PL-21,HL-60,MV4-11,SIG-M5,ML2,NB4,KG1,KG-1a,U-937,EOL-1,SET-2,MonoMac6andHELwerecultured
+inRPMI1640(ThermoFisher,Cat.No.11875093),supplementedwith20%FBS,4mML-glutamine,100IU/mlpenicillinand100mg/
+mlstreptomycin.Kasumi-1andOCI-AML5wereculturedinAdvancedRPMI(ThermoFisher,Cat.No.12633012)supplementedwith
+5%FBS,4mML-glutamine,100IU/mlpenicillinand100mg/mlstreptomycin.UT-7wereculturedinIMDM(ThermoFisher,Cat.No.
+12440061)supplementedwith10%FBS,4mML-glutamine,100IU/mlpenicillin,100mg/mlstreptomycinand5ng/mlGM-CSF(Pe-
+brotech,Cat.No.300-03).Allcelllineswerekeptat37(cid:3)Cinahumidified5%CO incubator.Cellswereroutinelytestedformyco-
+2
+plasmacontamination(LT07-710,Lonza)andauthenticatedbyshort-tandem-repeatprofilingasreported(Capes-Davisetal.,2013).
+Primarycells
+Patient-derivedAMLblastswereculturedexvivoforSeahorseandtoxicityassays(Figures6Gand6H).Cryovialswerethawedand
+incubatedinprewarmedIMDMwith20%FCSand100mg/mlDNAseIfor10minutes.Cellswerethenwashedtwicewithprewarmed
+IMDM,countedandviablecellswasseededaccordingtotheassayspecifications.CellswereculturedinIMDMsupplementedwith
+20%FCS,100ng/mlrecombinanthumanSCF(300-07),100ng/mlrecombinanthumanFLT3-ligand(300-19),20ng/mlrecombinant
+humanIL3(200-03)and20ng/mlrecombinanthumanIL6(200-06,allfromPeprotech).
+e5 CancerCell40,301–317.e1–e12,March14,2022
+
+=== PAGE 24 ===
+ll
+Article
+METHODDETAILS
+Proteomics
+Samplepreparationforthediscoverycohort
+EnrichedAMLblasts(5x106viablecellspersample)weredirectlylysed(withoutanypriorexvivoculture)in1%SDCbuffer(1%SDC,
+100mMTrispH8.0,10mMCAA,40mMTCEPpH7.0),boiledat95(cid:3)Cfor5minutesandcooledonicefor20mins,followedby10cycles
+ofsonicationfor10minutes(Bransonprobesonifieroutput3-4,50%dutycycle,10x30sec)andfinallyheatedagainat95(cid:3)Cfor
+5minutes.Notably,celllysisusingthisbufferandimmediateheatingat95(cid:3) for5minutesachievesinactivationofallproteasesin
+thesample,includingneutralserineproteasesastheyareheat-labileproteases(Leonetal.,2013).Furthermore,thepresenceof
+TCEP(proteindisulfidebondreducingagent)andchloro-acetamide(proteinthiolgroupsalkylation)leadstoproteinunfoldingand
+irreversibleenzymeinactivation.ProteinconcentrationwasestimatedbyBCAassayand20mgfromeachsampleweredigested
+withLysC(1:100)andTrypsin(1:100)overnightusingathermoshaker(1200rpmat37(cid:3)C).Tostopthedigestion,5xvolumeisopro-
+panol/1%TFAwasaddedandvortexedvigorously.ThepeptidesweredesaltedonSDB-RPSStageTips,washedoncewithisopro-
+panol/1%TFAandoncewith0.2%TFA.Thepeptideswereelutedwith60mlofelutionbuffer(80%,1.25%NH4OH).Thedriedeluates
+wereresuspendedinMSloadingbuffer(3%ACN,0.3%TFA)andstoredat-20(cid:3)CuntilMSmeasurement.Thisprocedureyielded90%
+intacttrypticpeptideswhichisintherangeofpreviouslypublishedstudies(Jayaveluetal.,2020).
+Nano-flowLC-MS/MSproteomemeasurements
+AllthesampleswereanalyzedonnanoflowHPLCcoupledtoahigh-resolutionmassspectrometer.Briefly,peptideswereloaded
+onto 50 cm reversed phase columns, packed in-house (75 mm inner diameter, ReproSil-Pur C18-AQ 1.9 mm resin Dr. Maisch
+GmbH).Thecolumntemperaturewascontrolledat60(cid:3)Cusingahomemadecolumnoven.AnEasy-nLC1200systemwasconnected
+tothemassspectrometer(QExactiveHF-X,ThermoFisherScientific)withananosprayionsource,andbinarybuffersystem,con-
+sistingofbufferA(0.1%formicacid)andbufferB(0.1%FAin80%ACN),wasutilizedforlowpHpeptideseparationataflowrateof
+300nl/min.Forindividualmeasurements,400ngofpeptidematerialwasloadedandelutedover120minforpatientsamplesor
+140minforcelllines.Fora120minsamplerun,thegradientwasstepwiseincreasedfrom5%to30%bufferBover105minand
+steppedupto60%over5minfollowedbywashin95%over10minbeforere-equilibrationinbufferA.
+Label-freeLC-MS/MSdataacquisition
+Forexperimentsinvolvingdata-dependentdataacquisition(DDA),theThermoXcalibur(3.0.63)softwarewasusedfortheQExactive
+HF-X instrument. The Q Exactive HF-X was operated in Top15 mode with a full scan range of 300-1650 m/z at a resolution of
+R=60,000at200m/z.Theautomaticgaincontrol(AGC)wassetto3e6atamaximuminjectiontimeof20s.Precursorionselection
+widthwaskeptat1.4m/zandfragmentationwasachievedbyhigher-energycollisionaldissociation(HCD)(target1e5ions,maximum
+fillingtime120ms,isolationwindow1.6m/z,andnormalizedcollisionenergy27%).Fragmentionscanswererecordedataresolution
+of15,000,anAGCof1e5andamaximumfilltimeof60ms.Dynamicexclusionwasenabledandsetto30s.Chargeexclusion(unas-
+signed,1,6,-8&>8)wasenabled.
+Forexperimentsinvolvingdata-independentdataacquisition(DIA),theThermoXcalibur(3.0.63)softwarewasusedfortheQEx-
+activeHF-Xinstrument.TheQExactiveHF-Xwasoperatedwithscanrangesetto350-1450m/zataresolutionof60,000.TheAGC
+wassetto3e6atamaximuminjectiontimeof54ms.HCD(NCD27%)wasusedforprecursorfragmentationandfragmentionswere
+analyzedin32DIAwindowsataresolutionof30,000,whiletheAGCwaskeptat3e6.
+Super-SILAC-basedLC-MS/MS
+PrimaryAMLsamplesofthevalidationcohortwerewashedtwicewithPBSfollowedbycellnumbercounting.Onemillioncellswere
+lysedin30mlofNP-40buffer(50mMTRIS-HCl,pH7.5,150mMNaCl,0.5%NP-40,5mMNaF,1mMNa VO ,proteaseinhibitor
+3 4
+cocktail)andproteinconcentrationwasdeterminedusingaBCAassay.Subsequently,40mgofproteinfromeachsampleweremixed
+with40mgofproteinfromaSILACreferencestandard.TheSILACstandardconsistedofequalproteinamountsfrom3differentAML
+celllines(KG1,NB4,MV4-11),whichhadbeensubjectedtoSILACwith13C 15N L-arginineand13C 15N L-lysinebeforeprotein
+6 4 6 2
+extractionwithNP-40buffer.ThemixedsamplewasincubatedwithLDSsamplebufferandreducingagent(NuPAGE,ThermoFisher
+Scientific)accordingtotheinstructionsofthemanufacturerandsubjectedtopolyacrylamidegelelectrophoresis.Theseparatedpro-
+teinswerestainedwithCoomassieBrilliantBlueandthewholegellanewasexcisedas23individualbands,followedbyin-gelprotein
+digestionwithtrypsin.
+ThepeptidemixtureswereanalyzedonaQExactiveOrbitrapmassspectrometer(ThermoFisherScientifc)coupledtoanEASY-
+nLC1200HPLCsystem(ThermoFisherScientific)viaanano-ESIsource(NanosprayFlex,ThermoFisherScientific).Thepeptides
+werefirsttrappedonaprecolumnandthenseparatedonananalyticalcolumn(ReproSil-Pur120C18-AQ,3;Dr.MaischGmbH;200
+x0.075mm;self-packed)witha90minlineargradientof2-40%solventB(80%ACN,0.08%FA)versussolventA(0.1%FA).Eluting
+peptideswereanalyzedbydata-dependentacquisitionusingatop15MS/MSmethodwithasurveyscanresolutionsettingof70,000
+FWHMandanMS/MSresolutionsettingof17,500FWHMatm/z200,respectively.The15mostabundantionswithinthem/z350-
+1600rangewereselectedforHCDwithanNCEsettingof28%andanisolationwidthofm/z2.0,excludingsinglychargedionsand
+chargestates>4.AGCtargetvaluesandmaximumioninjectiontimesforMSandMS/MSweresetto1x106in60msand2x105in
+60ms,respectively.Selectedprecursormass-to-chargeratiovaluesweredynamicallyexcludedfromfragmentationfor15s.
+DDAdataanalysis
+MSrawfileswereprocessedinMaxQuant(Tyanovaetal.,2016a)(version1.5.5.2)opensoftwareenvironmentutilizingAndromeda
+searchengineagainstthehumanUniProtreferenceproteomedatabase(version2014containing88993entries)includingvariable
+CancerCell40,301–317.e1–e12,March14,2022 e6
+
+=== PAGE 25 ===
+ll
+Article
+modificationsoxidation&acetylationatN-terminusandCarbamidomethylcysteineasfixedmodification.Enzymedigestionspec-
+ificitywassettoTrypsinandmaximumtwomissedcleavageswereallowed.Parentpeptidemasstoleranceandfragmentpeptide
+masstoleranceupto4.5-20ppmwereallowed.Acut-off1%FRDwasappliedfirstatthepeptidelevelandsecondattheproteinlevel.
+Aminimumof7aminoacidswasrequiredforpeptideidentification.EachSuper-SILAC-labeledAMLsamplewasmeasuredin23
+fractionsresultingin23rawfilesandthesewerecombinedforeachindividualpatientsample.Whensequencespectrawereabsent
+inspecificsamples,peptideidentificationandquantificationintheremainingsampleswasfacilitatedthroughenablingthe‘match
+betweenruns’optioninMaxQuant.Ifproteinscouldnotbedistinguishedonthebasisofuniquepeptides,theyweremergedbyMax-
+Quantintooneproteingroup.FortherelativequantificationofSILACpairstheminimumratiocountinMaxQuantwassetto1as
+default setting. Label-free protein quantification was performed using the MaxLFQ (Cox et al., 2014) algorithm and ‘match-be-
+tween-runs’wasenabled.Forstringentfilteringaminimumpeptideratiocountof2andatleast1razorpeptideforproteinidentifi-
+cation were enabled. Further protein groups identified as common contaminants, reverse hits and site-modifications were
+filteredout.
+DIAdataanalysis
+DIArawfileswereanalyzedusingSpectronautPulsar(Biognosys,Cat.No.Sw-3001,version13.10.191212)usingthedefaultsettings
+fortargetedDIAanalysis.Aproject-specificspectrallibraryfromcelllinesencompassing170,667precursors,correspondingto8198
+proteingroupsorpatientsamplesencompassing65,914precursors,correspondingto6551proteingroupswasgeneratedutilizing
+pulseragainstthehumanUniprotreferenceproteomedatabase(versionAugust2018,containing21,039entries)andused.Data
+exportwasfilteredby‘NoDecoy’and‘QuantificationDataFiltering’forpeptideandproteinquantifications.
+Proteomedataimputation
+Weperformedthemajorityofbioinformaticanalysesonunimputeddata–thisincludesclustering,PCAanalyses,correlationanalyses
+andMOFA.ForPCAandMOFAprobabilisticimplementationswereused.Whereimputeddataisrequired,theexpressiondatawas
+first filtered to 80% valid values. We then performed data imputation using the in house open source Perseus environment
+(version1.5.2.11) (Tyanova et al., 2016b) with default parameters (Gaussian imputation with parameters width=0.5 and down-
+shift=1.5)-anapproachthatiswidelyusedforproteomicsdataimputation.Inbrief,Perseususesanormaldistributiontomodelsig-
+nalsforlowabundantproteinsundertheassumptionthatthelowsignalsareduetothedetectionlimitoftheMSmeasurement
+(missingnotatrandom,MNAR).Atransformednormaldistributionwithmeanandstandarddeviationestimatedfromthesamples
+fromthedatasetisusedtorepresentMNARvalues.
+Genomics
+mRNAextractionandwholetranscriptomesequencing
+FortranscriptomeanalysistheTruSeqTotalStrandedRNAkitwasused,startingwith250ngoftotalRNA,togenerateRNAlibraries
+followingthemanufacturer’srecommendations(Illumina,SanDiego,CA,USA).100bppaired-endreadsweresequencedontheNo-
+vaSeq6000(Illumina)withamedianof57mio.readspersample.
+RNAdataanalysis
+DataqualitycontrolwasperformedwithFastQCv0.11.9.Readswerealignedtothehumanreferencegenome(EnsemblGRCh38
+release82)usingSTARv2.6.1.Genecounttablesweregeneratedwhilemapping,usingGencodev31annotations.Alldownstream
+analyseswerecarriedoutusingRv4.0andBioConductorv3.12(Huberetal.,2015;RCoreTeam,2020).Size-factorbasednormal-
+izationwasperformedusingDESeq2v1.28.1(Loveetal.,2014).
+mRNAextractionandtranscriptomesequencingofLSCsubpopulations
+Flowcytometry
+ForRNAseqexperimentsprimarysampleswereFACSsortedusingBDFACSAriaFusion(BDBiosciences).Fluorescenceconju-
+gatedantibodiestargetinghumanCD3,CD20(Biolegend)andCD235a(BDBiosciences)wereusedforlineagepositivecellsexclu-
+sion.AntibodiestargetinghumanCD45,CD38,CD34(BDBiosciences),GPR56(Biolegend)wereusedtogetherwithsimultaneous
+stainingofallNKG2DligandsusingarecombinantbiotinylatedNKG2D-Fcchimeraasdescribedin(Paczullaetal.,2019),toenrichfor
+stemcells.DetailedgatingstrategywillbedescribedinDonato,Correia,AndresenandTrumppetal.,(manuscriptinpreparation).
+7-AAD(BDBiosciences)wasusedfordeadcellexclusion.
+RNAextraction
+Between1x103to50x103cellsfromeachsubpopulationweredirectlysortedintoRNAlysisbuffer(ArcturusPicoPureRNAIsolation
+Kit,LifeTechnologies,Invitrogen)andRNAwasisolatedaccordingtotheinstructions.
+RNAseqlibrarypreparation
+cDNAwasgeneratedasin(Picellietal.,2014)withminorchanges.Briefly,cDNAwasproducedusingSMARTScribe(Takara)and
+amplifiedusingKAPAMix(Roche).AmplifiedDNAwassonicatedusingCovarisE220andlibrariesweregeneratedusingNEBNext
+UltraIIDNALibraryPrepKitforIllumina(NewEnglandBiolabs).Librariesweresequencedpair-endwithreadlengthof75bpusinga
+NextSeq550HighOutput(Illumina).
+TargetedDNApanelsequencing
+TargetedDNApanelsequencingwasperformedattheGenomicscorefacility,DKTK/DKFZ,Frankfurt,Germany,theLaboratoryfor
+MolecularHematologyattheUniversityHospitalCarlGustavCarus,Dresden,GermanyandatMLLDxGmbH,Munich,Germany.
+e7 CancerCell40,301–317.e1–e12,March14,2022
+
+=== PAGE 26 ===
+ll
+Article
+WorkflowatMLLlaboratory,Munich,Germany
+Targeted sequencing was performed using the Nextera DNA Flex library preparation kit, starting with 100ng of genomic DNA
+(Illumina,SanDiego,CA,USA).ThetargetregionswereenrichedbyacustomxGenLockdownpanelusingahybridizationcapture
+workflow(IDTIntegratedDNATechnologies,Coralville,IA,USA).Alllibrariesweresequencedwith100bppaired-endreadsonaNo-
+vaSeq6000(Illumina)withameancoverageof3206x.SomaticvariantcallingwasperformedwithPiscesandasensitivitycutoffof
+2%.Largedeletionsandmedium-sizedinsertions,astheyareforexamplefoundinCALRandFLT3,werecalledwithPindel.Variant
+annotationconsideredthepubliclyavailabledatabasesCosmic(v91),ClinVar(2020-03),gnomAd(non-cancer,v2.1.1),dbNSFP
+(v3.5)andUMDTP53(2017_R2).Variantsthataredescribedassomatic,proteintruncatingoraffectingsplicesiteswereconsidered
+asmutationswhilevariantswithnoordiscrepantdatabaseinformationwereconsideredasvariantofuncertainsignificance.
+WorkflowatDKFZgenomicscoreFacility,Heidelberg/Frankfurt,Frankfurt,Germany
+Librarieswerepreparedfrom40ngDNAusingtheQIASeqHumanMyeloidNeoplasmsPanel(Qiagen)accordingtothemanufac-
+turer’sprotocol.SamplesweretaggedwiththeQIAseq96-UniqueDualIndexSetAforIlluminaplatforms(Qiagen)toyieldunique
+combinations of i5 and i7 barcodes for each sample. Sample fragment size distribution and concentration was estimated using
+the Agilent High Sensitivity DNA kit on a 2100 Bioanalyzer (Agilent). Samples were pooled in an equimolar fashion, denatured,
+anddilutedto1.5pMaccordingtoIllumina’srecommendations.ThedilutedlibrarywassequencedonaNextSeq500benchtop
+sequencer(Illumina)usingNextSeqHighOutputcartridges.DemultiplexingwasperformedusingtheBaseSpacecloudplatform
+(Illumina).
+WorkflowattheLaboratoryforMolecularHematology,UniversityHospitalCarlGustavCarus,Dresden,Germany
+Profilingofco-mutationswasdonebytargetedresequencingusingtheTruSightMyeloidassay(Illumina,Chesterford,UK)covering
+54genesrecurrentlymutatedinAML:BCOR,BCORL1,CDKN2A,CEBPA,CUX1,DNMT3A,ETV6,EZH2,IKZF1,KDM6A,PHF6,
+RAD21, RUNX1, STAG2, ZRSR2, ABL1, ASXL1, ATRX, BRAF, CALR, CBL, CBLB, CBLC, CDKN2A, CSF3R, FBXW7, FLT3,
+GATA1, GATA2, GNAS, HRAS, IDH1, IDH2, JAK2, JAK3, KIT, KRAS, MLL, MPL, MYD88, NOTCH1, NPM1, NRAS, PDGFRA,
+PTEN, PTPN11, SETBP1, SF3B1, SMC1A, SMC3, SRSF2, TET2, TP53, U2AF1 and WT1. For each reaction, 50 ng of genomic
+DNAwasused.Librarypreparationwasdoneasrecommendedbythemanufacturer(TruSightMyeloidSequencingPanelReference
+Guide15054779v02,Illumina).Samplesweresequencedpaired-end(150bpPE)onNextSeq-(Illumina)or(300bpPE)MiSeq-NGS
+platforms,withamediancoverageof3076reads(range824–30565).SequencedataalignmentofdemultiplexedFastQfiles,variant
+callingandfilteringwasdoneusingtheSequencePilotsoftwarepackage(JSImedicalsystemsGmbH,Ettenheim,Germany)with
+defaultsettingsanda5%variantallelefrequency(VAF)mutationcallingcut-off.HumangenomebuildHG19wasusedasreference
+genomeformappingalgorithms.
+Cytogenetics
+KaryotypeswereascertainedinaccordancewiththeInternationalSystemforHumanCytogeneticNomenclaturefromdiagnostic
+assessment.
+Mutationdataanalysis
+Rawreads(FASTQ)fileswereimportedintotheCLCGenomicsWorkbench(version12,Qiagen)andanalyzedusingamodified
+Myeloid Neoplasms Panel (DHS-003Z) workflow. In brief, the raw reads were mapped to the hg19 draft of the human genome
+andduplicatereadsweremergedbasedonthesimilarityoftheincorporateduniquemolecularidentifiers(UMIs),whichallowed
+foraccurateidentificationofvariantsatlowallelefrequencies.Variantswerecalledusingtheproprietaryvariantcallerincludedin
+theCLCGenomicsWorkbench.Calledvariantswereannotated(dbSNP,COSMIC,ClinVar,andgnomAD).Allvariantsappearing
+inmorethan50%oftheanalyzedsampleswereconsideredastechnicalartefactsandfilteredout.Additionally,variantswithamutant
+allelefrequencybelow5%orapopulationfrequencyabout0.1%wereremovefromthedataset.Variantspreviouslyreportedin
+COSMICassomaticandvariantsannotatedasproteintruncating,frameshiftoraffectingasplicesitewereconsideredasclinically
+relevant.
+Invitroassays
+Cellviabilityassay
+TheviabilityofAMLcelllinesthatweretreatedwithvariousdrugconcentrationswasdeterminedbythe3-(4,5-dimethylthiazol-2-yl)-
+2,5-diphenyltetrazoliumbromide(MTT)dyereductionassayafter96hofincubation,asdescribedpreviously.IC valuesweredeter-
+50
+minedusingtheRpackage‘‘drc’’v3.0-1(Ritzetal.,2015).Forvenetoclax,astartingconcentrationof10mManda1:4dilutionwas
+used.Forvenetoclax+azacitidine,astartingconcentrationof1mMazacitidineand1mMvenetoclaxwasusedwitha1:4dilutionfor
+venetoclax.Formubritinib,astartingconcentrationof40mMwasusedwitha1:4dilution.Forrotenone,astartingconcentrationof
+2.5mMwasusedwitha1:4dilution.ForTTFA,astartingconcentrationof500mMwasusedwitha1:4dilution.ForantimycinA,a
+startingconcentrationof10mMwasusedwitha1:4dilution.
+Immunohistochemistry
+Immunohistochemicalstainingswereperformedaspreviouslydescribed(Hartmannetal.,2011).Inbrief,slidesweredeparaffinized
+andafterheatinducedantigenretrievalatpH9,slideswerestainedwiththeanti-Ki67antibody(cloneMIB-1,Agilent-DAKO)onan
+CancerCell40,301–317.e1–e12,March14,2022 e8
+
+=== PAGE 27 ===
+ll
+Article
+Autostainer(Agilent-DAKO).TheEnvision-FlexKit(Agilent-DAKO)wasusedfordetection.Slideswereassessedforthenumberof
+positivelystainedAMLblastsbyanexperiencedhematopathologistwhowasblindedtotheclinicalhistoryofthepatientsandtheir
+therapeuticresponse.
+Quantificationofmitochondrialmass
+BothAMLcelllinesinsuspensioncultureandprimarypatientsampleswereanalyzed.Forpatientsamples,cryovialswerethawed
+andincubatedinprewarmedIMDMwith20%FCSand100mg/mlDNAseIfor10minutes.Cellswerethenwashedtwicewithpre-
+warmedIMDMand0.5-1x106wereseededin24wellplates.AMLcelllineskeptinsuspensionculturewerewashedtwiceinPBSand
+0.5-1x106cellswereseededin24wellplates.SampleswerestainedwithMitoTrackerTMgreen(50nM)for30minutesaccordingto
+manufacturers’protocol.CellswerewashedonceinprewarmedPBS(celllines)orIMDM(patientsamples)andresuspendedinFCS-
+supplementedPBScontaininghumanFcR-blockingreagentandfluorescenceconjugatedantibodiestargetinghumanCD45.Cells
+werestainedfor15minutesinthedark.CellswerewashedwithprewarmedFCS-supplementedPBSandanalyzedviaflowcytom-
+etry.DataacquisitionwasdoneinBDDiva(v8.0.1),dataanalysiswasdoneinFlowJo(v10.7.0)andR(v.4.1.2).Myeloblastswere
+identifiedintheSSClow/CD45dimcompartment.
+Seahorseanalysis
+25.000AMLcells(celllinesorpatientsamples)wereseededonSeahorse96-wellcellcultureplatesinRPMI(+P/S,+L-Glut,+20%
+FCS)andtheoxygenconsumptionrate(OCR)wasmeasuredusingaSeahorse96extracellularfluxanalyzer(Agilent,Waldborn,Ger-
+many).ToanalyzethedependencyofmitochondrialrespirationoncomplexI,500nMrotenone(CaymanChemicals,Michigan,US)
+wasinjectedaftermeasuringbasalrespiration.TocalculatethecomplexIdependency,thebasalrespirationwassetto100%.After-
+wardsthedifferencebetweenbasalOCRandOCRafterRotenonewascalculated.Similarly,complexVdependencywascalculated
+aspercentofbaseOCRafterinjectionof2.5mMoligomycinandsparerespiratorycapacityaspercentageofbaseOCRafterinjection
+of3mMFCCP.EffectsofvenetoclaxonmitochondrialrespirationwasperformedbyincubatingAMLcelllinesfor24hwith1mMven-
+etoclaxandmeasuringrespirationof25.000cells.Forvenetoclaxincubation,cellswereculturedincytokine-supplementedmedia.
+Patientmyeloblastexvivotoxicityassay
+CryovialswerethawedandincubatedinprewarmedIMDMwith20%FCSand100mg/mlDNAseIfor10minutes.Cellswerethen
+washedtwicewithprewarmedIMDMand1.5-2x106cellswereseededon48wellplates.Cellsweretreatedwitheither100nMven-
+etoclaxorDMSO(untreatedcontrol)for24hours.Cellswerethenharvested,washedtwicewithFCS-supplementedPBSandresus-
+pendedinFCS-supplementedPBSforstaining.AfterpreincubationwithhumanFcR-blockingreagent,fluorescenceconjugatedan-
+tibodiestargetinghumanCD45andCD33wereaddedandcellswerestainedfor15minutesinthedark.Cellswerewashedtwiceand
+resuspendedin1xAnnexinbindingbuffer.CellswerestainedwithAnnexinV-FITCfor15minutesinthedark.Cellswerewashedwith
+andresuspendedin1xAnnexinbindingbuffer.Priortoanalysis,7AADwasaddedtoeachsample.ABDLSRFortessaCellAnalyzer
+was used for flow cytometry. Data acquisition was done in BD Diva (v8.0.1), data analysis was done in FlowJo (v10.7.0) and R
+(v. 4.1.2). Myeloblasts were identified in the SSClow/CD45dim/CD33+ compartment. Live cells were identified in the Annexin
+V-/7AAD-quadrantandthefractionoflivecellsnormalizedtotheuntreatedDMSOcontrolisreported.
+CRISPR-Cas9screening
+Theanalysiswasperformedonthe21Q2versionoftheCRISPR-Cas9geneeffectleveldatafor859cancercelllinesincluding23
+AML,processedontheAvanalibrary(Doenchetal.,2016;Sanjanaetal.,2014)withtheCERESalgorithm(Meyersetal.,2017).
+TheAvanalibrarycontains73,372guidesfor18,119genes,withanaverageof4guidespergene.Outofthe23AMLcelllinesavail-
+ableintheCRISPR(Avana)21Q2data,tencelllineswereexperimentallyannotatedinthisstudyforthe‘‘Mito’’status:sixcelllinesas
+‘‘Mito-high’’(EOL1,HEL9217,MOLM13,MV411,OCIAML2,OCIAML3)andfourcelllines as‘‘Mito-low’’(KASUMI1,NB4,THP1,
+U937).TheCRISPR(Avana)dependencydataarepubliclyavailableattheDepMapportal(https://depmap.org/portal/download/).
+Initially,cancercelllinesweretransducedwithCas9usingalentiviralsystem.Celllinesthatmetcriteria,includingacceptableCas9
+activitymeasuringabilitytoknockouttransducedGFP,appropriategrowthpropertiesandotherparameters,werethenscreened
+withtheAvanalibrary.Apoolofguideswastransducedintoapopulationofcells.Thecellswereculturedfor21daysinvitro,and
+attheendoftheassay,barcodesforeachguideweresequencedforeachcelllineinreplicate.ThesgRNAreadcountdatawere
+deconvolutedfromsequencereadsbyusingthePoolQtoolavailablefromtheGeneticPerturbationPlatformattheBroadInstitute
+https://portals.broadinstitute.org/gpp/public/software/poolq.
+Severalqualitycontrolpre-processingstepswereperformedtoremovesampleswithpoorreplicatereproducibility,aswellas
+guidesthathavelowrepresentationintheinitialplasmidpool,asdescribedin(Dempsteretal.,2019).
+Therawreadcountsweresummedupbyreplicateandguideandthelog2-fold-changefrompDNAcountsforeachreplicatewas
+computed.ThesgRNAswithsuspectedoff-targetactivityandtheguideswithpDNAcountslessthanonemillionthofthepDNApool
+wereremoved.Thereplicatesthatfailedfingerprintingandthereplicateswithlessthan15millionreadswereremovedandthenthe
+replicate read counts were scaled to 1 million total reads per replicate. The replicates with the null-normalized mean difference
+(NNMD)greaterthan-1.0werefilteredout.ThereplicatesthatdidnothaveaPearsoncoefficient>0.61withatleastoneotherrepli-
+cateforthelinewhenlookingatgeneswiththehighestvariance(top3%)ingeneeffectacrosscelllineswereremoved.ThenNNMD
+wascomputedagainforeachcelllineafteraveragingremainingreplicates,andthecelllineswithNNMD>-1.0werefilteredout.
+Forqualitycontrolandnormalization,exogenouslydefinednonessentialgenes(Hartetal.,2014)wereusedasnegativecontrols
+andcommonessentialgenes(Blomenetal.,2015;Hartetal.,2015)wereusedaspositivecontrols.
+ThegeneleveldependencyscoreswereinferredbyrunningthecomputationaltoolCERES(Meyersetal.,2017).CERESwas
+developedtocomputationallycorrectthecopy-numbereffectandtoinfertrueunderlyingeffectofgeneknockoutasdescribedin
+e9 CancerCell40,301–317.e1–e12,March14,2022
+
+=== PAGE 28 ===
+ll
+Article
+(Meyersetal.,2017).TheCERESalgorithmmodelstheobservednormalizedlog-foldchangeforeachsgRNAandcelllineasthe
+linearcombinationofgene-knockoutandcopy-numbereffectswithcoefficientsgivingtheguideactivities.Copy-numbereffects
+arefitwithalinearpiece-wisemodelineachcellline.Onceallparametershavebeenfit,theinferredgenescoresandguideactivity
+scoresareextractedandreported.
+TheCERESgenedependencydatawasfurtherscaledtothe-1valueofthemedianofcommonessentialgenesineachcellline,
+andthentransformedintoz-scoressoeachgenehadmean0andvariance1.Nextthefirstfiveprincipalcomponentsoftheresulting
+datawereremoved,thepriormeansofgeneswererestored,andthedatawerescaledagainsothemedianofcommonessentialsin
+eachcelllineswas-1.
+Thepan-dependentgeneswereidentifiedasthosegenesforwhom90%ofcelllinesrankthegeneaboveadependencycutoff
+determinedfromthecentralminimuminahistogramofgeneranksintheir90thpercentileleastdependentline.ForeachCERES
+genescore,theprobabilitythatthescorerepresentsatruedependencyornotwasinferredbasedontheexpectation-maximization
+algorithm.
+ThedifferentialdependencygenelevelscoresfortheMito-highvs.Mitolow-celllineswerequantifiedbasedontheEmpirical
+Bayes(eBayes)statisticsavailablefromthelimmapackage(Phipsonetal.,2016)(Bioconductorv3.12repository)withthesignifi-
+cancecutoffs:abs(sizeeffect)R0.3,P-value%0.05,adjustedP-value%0.10.
+Genesetenrichmentanalysis(GSEA)forAMLMitodependencies
+TheGSEAv4.1.0software(Subramanianetal.,2005)wasutilizedtoidentifytheGeneOntologygenesetsthathaveasignificant
+overlap with the genes showing a differential dependency for the Mito-high vs. Mito-low AML cell lines in the CRISPR (Avana)
+21Q2dependencydata.GSEAwasperformedacrossthecollectionofmorethan7,300GOBPgenesetsavailableintheMSigDB
+v7.2(Liberzonetal.,2011,2015)database.
+QUANTIFICATIONANDSTATISTICALANALYSIS
+Clusteringandproteomicclustersignature
+ClusteringofpatientsbasedontheproteomewasperformedbycomputingthepairwiseEuclideandistancebetweenpatients.To
+avoidbiasesduetoimputationstrategies,weperformedapairwisedeletionofmissingobservationswhencomputingdissimilarities.
+Proteomicpatientsubgroupswereidentifiedbyhierarchicallyclusteringpatientsusingcompletelinkage.Clusterswerethenchar-
+acterizedbyperformingacomparativepathwayenrichmentbasedonsignificantlyupregulatedproteins.Tothisend,wecomputed
+differentiallyregulatedproteinsbetweeneachclusterandtheremainingpatientsusinganempiricalBayesianapproach,regularizing
+theprotein-wiseresidualvariancestowardsacommonvalue(Phipsonetal.,2016;Ritchieetal.,2015;Smyth,2004).Thisdifferential
+expressionanalysiswasimplementedusingtheeBayesmethodinthelimmaRpackage(version3.44.3)andwefilteredforupregu-
+latedproteins(i.e.proteinswithapositivefoldchange)atanFDRof5%.Wethenjointlycharacterizedtheindividualclustersina
+comparativeanalysisbyprofilingthetopfivesignificantterms(FDR<5%)enrichedinthesetofdifferentiallyupregulatedproteins
+(Yuetal.,2012).Togenerateamorein-depthprofilingofeachcluster,wealsoperformedacombinedgenesetenrichmentanalysis
+(GSEA)andgenesetvariationanalysis(GSVA).First,aGSEAwasperformedbasedontheempiricalBayesmoderatedt-statistics
+computedwitheBayesandforeachclusterthetopfivesignificantlyup-regulatedandtopfivesignificantlydown-regulatedterms
+(FDR<0.05)wereretrieved.AfterGSEAanalysis,weperformedapost-hocpathwayredundancyanalysisandfirstrankedenriched
+pathwaysbyeffectsize.Wetheniterativelyassessedwhetherapathwayhadsignificantoverlapwithapathwaythathadalarger
+effectsize(i.e.whetheritwasredundant;significanceviaFisherTest,FDRcorrectionformultipletesting);weremovedredundant
+pathwaysifnormalizedenrichmentscoresbetweentheredundantpathwayanditssupersedingpathwaywereconsistentandbroad-
+castsupersedingpathwaysdowntherankedlist,againensuringconsistencyinnormalizedenrichmentscores.
+Thissetofsignificantlyenrichednon-redundantpathwayswasthenusedtogenerateapathway-by-patientrepresentationofthe
+datainformofgenesetvariationscoresusingGSVA.Toderiveaproteomicclustersignature,wecomputedtheup-anddown-regu-
+lationofsignificantlyvariablepathways(FDR<5%,Kruskall-Wallistest).Thisup-anddown-regulationwascomputedinfromofa
+meanshiftrelativetotheentirecohortusingmultipleregressionanalysiswithGSVAscoresasresponsesandone-hot-encodedclus-
+termembershipsasregressor.
+AllpathwayanalyseswerebasedonperformedbasedonGeneOntologyannotations(C5,retrievedusingmsigdbr(Liberzonetal.,
+2015)).Heatmapsweregeneratedusingthe‘‘ComplexHeatmap’’packagev2.4.3.(Guetal.,2016).
+Multi-omicsdataintegrationanalysisandPCA
+Wefirstassessedassociationsbetweentranscriptomeandproteomeviaacorrelationanalysis.Tothisend,wecomputedSpearman
+rankcorrelationacrosspatientsfor5,702gene-proteinthatwereprofiledintheproteomeaswellasthetranscriptome.P-valueswere
+adjustedformultiplehypothesistestingusingBenjamini-Hochbergandvisualizedwithcorrelationcoefficientsinavolcanoplot.Toiden-
+tifypathwaysenrichedingene-proteinpairswithahighcorrelation,aGSEAwasperformedontheabsolutecorrelationcoefficient.
+Weranamulti-omicsfactoranalysis(MOFA)tojointlydecomposevariationintheproteome,transcriptome,cytogeneticdataas
+wellasmutationdata.Werefertoeachdata-layerasaview.MOFAisagroup-factor-analysis-basedstatisticalmodelthatgenerates
+ajointrepresentationofalldataviewsviaaweightedsumoflatentfactors.Latentfactorsaresharedacrossdatalayersandeach
+latentfactorhasadata-layer-specificsetofweights.LetY1,..,YMbedatamatricesofdimensionsN3D representingMdataviews
+m
+CancerCell40,301–317.e1–e12,March14,2022 e10
+
+=== PAGE 29 ===
+ll
+Article
+andwhereNisthenumberofpatientsandD thenumberoffeatures(e.gproteinsorgenes)indataviewm.MOFAthendecomposes
+m
+thesematricesasaweightedsum:
+Ym =ZWmT+εm m=1;.;M: (Equation1)
+Zrepresentsthefactormatrix,sharedamongalldataviewsandWmdenotethedata-viewspecificweightmatrices.εmistheview-
+specificresidualnoiseterm,withitsformdependingonthedata-type.Factors,weightsandnoiseparametersareinferredusing
+approximateBayesianinference(Argelaguetetal.,2018).
+SinceMOFAisabletoaccountformissingvaluesinthemodellingprocess,weusedtheunimputedproteinexpressiondataas
+modelinputfortheproteomeview.ThemRNAviewconsistedofthelog-transfromed,DESeq2size-factornormalizedexpression
+ofthe10,000mostvariablegenes(sortedbyvariance).Themutationviewcontainedatotalof45mutations(FigureS3)andthecy-
+togeneticviewatotalof7features,namelyRUNX1-RUNX1T1,inv(16),CBF,KMT2Atranslocation,BCR/ABL,del(5)andinv(3).We
+performedaone-hot-encodingofmutationsandcytogeneticfeaturesandmodelledbothviewswithaBernoullinoisemodel.Pro-
+teome view and mRNA view were modelled using a Gaussian noise model. More specifically, for the Gaussian noise model,
+MOFAassumesi.i.d.heteroscedasticresidualsforthem-thdataviewandd-thfeature,i.e. εm(cid:4)Nð0;1=tmÞ;withGammaprior
+d d
+ontheprecisionparameterstm.MOFAmodelsbinarydatausingaBernoullilikelihoodforbinaryobservationsym forthen-thpatient,
+d nd
+d-thfeatureandm-thview.Wefitted10MOFAmodelsusingtheRpackageMOFAv1.6.1withdifferentinitializationsuntilconver-
+genceandselectedthemodelwiththebestevidencelowerbound(measuringmodelfit).Forallhyperparameters,standardvaluesas
+implementedintheMOFApackagewereused.
+Fordownstreamanalysiswedirectlyinspectedfactors(viabeeswarmplots)andfactorweights.Inaddition,weperformedpathway
+analysesusingatwo-stagecompetitivetestbasedonfactorweightsasimplementedintheRpackagepcgsev0.1(Frostetal.,2015).
+Wevisualizedfactor-specificpathwaysbycomputingpatient-wisenormalizedenrichmentscoresviaaweightedsumofgenesan-
+notatedtoapathway.
+WeassessedassociationsbetweengeneticclassesandallproteomicclassesusinganexactFishertestforallmutationsandcy-
+togeneticfeaturesdescribedabove.Inaddition,wequantifiedassociationtothechromatin/splicingclassidentifiedbyPapaemma-
+nuiletal.aswellastoELNrisk(Papaemmanuiletal.,2016).WecorrectedformultipletestingusingtheBenjamini&Hochbergmethod
+andperformedpost-hocFishertestsforsignificantoverallassociationsatanFDRof5%.
+WeperformedPCAontheunimputedproteomeusingtheRpackagepcaMethods1.82.0viatheppcafunction;forRNA-seqdata
+weusedtheprcompfunction(Rpackagestats4.0.4).Weperformedpathwayanalysesoftheloadingsusingatwo-stagecompetitive
+testbasedonPCloadingsasimplementedintheRpackagepcgsev0.1(Frostetal.,2015).
+StatisticalanalysisoftheproteomedatafromCD34-positiveprogenitorcells
+TofacilitatetheintegrationanddirectcomparisonwiththeAMLsamples,wefirstmodelledthebatcheffectthatisinherenttoDIA.To
+thisend,wecapturedtechnicalvariationviaasurrogatevariablebasedonaprincipalcomponentanalysis(asdescribedin(Buettner
+etal.,2015)and(LeekandStorey,2007))andsubsequentlygeneratedanintegrateddatasetbyregressingoutthebatcheffectusing
+theRpackagelimma(version3.44.3).WevisualizedtheintegrateddatasetusingaprobabilisticPCA(FigureS2E).Toquantifyinter-
+samplevariability,forboththeCD34+samplesandtheAMLsamples,wefirstperformedasingle-sampleGSVA.Next,toidentify
+pathways that are differentially regulated between both groups, we used an empirical Bayesian approach, regularizing the
+pathway-wiseresidualvariancestowardsacommonvaluewiththeeBayesmethodinthelimmaRpackage.Afterfilteringthediffer-
+entiallyregulatedpathwaysusingaredundancyanalysisasdescribedabove,wevisualizedthesingle-sampleGSVAscoresofthe
+top10significantpathways(filteredbyFDR)inaheatmap.
+Survivalanalysis
+Overallsurvivalwasmeasuredfromthedateofdiagnosistothedateoflastfollow-upordeath.Kaplan-Meierunivariatesurvivalanal-
+ysiswasperformedusingthe‘‘survival’’packagev3.1-12withRv4.0.2aspreviouslydescribed(TherneauandGrambsch,2000).For
+theCoxproportionalhazardregressionmodel,thesamepackagewasusedaftertestingfortheproportionalhazardassumption.The
+‘‘survminer’’v0.4.8packagewasusedforvisualizationoftheKaplan-MeierandCoxproportionalhazardmodels.
+Transcriptionfactorplot
+A list of human transcription factors with DBD annotation was retrieved from http://humantfs.ccbr.utoronto.ca/download.php
+(Lambertetal.,2018).
+Kinaseplot
+Alistofhumankinaseswasretrievedfromthehumankinomeprojectathttps://kinase.com/human/kinome(Manningetal.,2002).
+MitoCarta3.0heatmap
+Version 3.0 of the human MitoCarta was retrieved from https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-
+mammalian-mitochondrial-proteins-and-pathways.Gene-setvariationanalysiswasusedtotransformthep-proteinbyn-sample
+log2intensitymatrixintoag-genesetbyn-samplepathwayenrichmentmatrix.Method=‘‘gsva’’withagaussiankernelwasused.
+e11 CancerCell40,301–317.e1–e12,March14,2022
+
+=== PAGE 30 ===
+ll
+Article
+Machinelearning-basedpatientclassification
+WederivedapredictivemodelclassifyingpatientsintoMitoorNon-Mitousingsupervisedmachinelearning.Tothisend,abinary
+classifierwastrainedbasedontheproteomeofthediscoverycohort.Inordertogenerateaclassifierthatisrobusttotechnicalbiases
+inthegenerationofproteomicexpressiondataandcangeneralizeacrosspatientcohorts,wenormalizedtheproteinexpressiondata
+ofthediscoverycohortusingaglobalmin-maxnormalization.Wetrainedanensembleofgradientboosteddecisiontrees(xgboost
+v1.2.0)asinterpretableclassifierwithhighpredictivepower.Inordertoderiveasmallproteomicsignature,weperformedanested
+10-foldcross-validationwithrecursivefeatureselectioninstepsof10features,optimizingthef1-scoreoftheinnerfoldsofthenested
+cross-validation.Thefinalsignatureconsistedof31proteinsthatwereselectedinatleast3outof10outerfolds.Weappliedthe
+classifiertothevalidationcohort,where28ofthe31proteinswerequantifiedwith1protein(O75694)havingafeaturecontribution
+of0inthevalidationcohort.Min-maxnormalizationwasperformedbasedontheproteinsinthesignatureonlyandclassifierperfor-
+mancewasevaluatedusingreceiver-operatorcharacteristicsandprecision-recallanalysis.
+Toexplainpredictions,wecomputedthecontributionofeachproteininthesignaturetowardsaclassificationbyfollowingthede-
+cisionpathsinalltreesoftheensembleandcomputingtheoutputscoresintheleavesofeachtreeaswellasexpectedscoresofthe
+leaves’parentnodes;thecontributionofaproteinwasthenquantifiedashowmuchtheexpectedscorechangesfromparenttochild
+usingtheeli5v0.10.1pythonpackage.
+AMLcelllineclassification
+ToidentifyMito-highAMLcelllines,theunimputedproteomeof25acuteleukemiacelllinesmeasuredintriplicateswasfilteredbased
+ontheREACTOMEtermR-HSA-611105whichincludes101genemembers(RpackageReactomeDb,SOURCEDATE:2019-10-24).
+Ofthose,45proteinswerequantifiedinallcelllines.HierarchicalclusteringbasedonEuclideandistanceandcompletelinkagewas
+usedtosplitbetweenMito-high(n=14)and-low(n=11)acuteleukemiacelllines.
+Datavisualization
+Plotsweregeneratedusingtheggplot2(v3.3.5)package.Boxplotsaredefinedasfollows:themiddlelinecorrespondstothemedian;
+thelowerandupperhingescorrespondtofirstandthirdquartiles,respectively;theupperwhiskerextendsfromthehingetothe
+largestvaluenofurtherthan1.53theinterquartilerange(orthedistancebetweenthefirstandthirdquartiles)fromthehingeand
+thelowerwhiskerextendsfromthehingetothesmallestvalueatmost1.53theinterquartilerangeofthehinge.Databeyondthe
+endofthewhiskersarecalled‘outlying’pointsandareplottedindividually.
+CancerCell40,301–317.e1–e12,March14,2022 e12

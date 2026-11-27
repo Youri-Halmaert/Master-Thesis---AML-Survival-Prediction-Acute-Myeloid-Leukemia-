@@ -1,0 +1,231 @@
+﻿cohorte,modele,repeat,fold,probability_max_difference,mode,n_train,n_test
+Allemagne,pca_linear,1,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,therapeutic_forest,1,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pathways_forest,1,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,mito_forest,1,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_forest,1,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_linear,1,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pca_linear,1,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,therapeutic_forest,1,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pathways_forest,1,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,mito_forest,1,2,5.551115123125783e-17,Modèle sauvegardé,201,51
+Allemagne,clinical_forest,1,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_linear,1,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pca_linear,1,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,1,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,1,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,mito_forest,1,3,5.551115123125783e-17,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,1,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,1,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pca_linear,1,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,1,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,1,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,mito_forest,1,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,1,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,1,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pca_linear,1,5,5.551115123125783e-17,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,1,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,1,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,mito_forest,1,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,1,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,1,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pca_linear,2,1,5.551115123125783e-17,Modèle sauvegardé,201,51
+Allemagne,therapeutic_forest,2,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pathways_forest,2,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,mito_forest,2,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_forest,2,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_linear,2,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pca_linear,2,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,therapeutic_forest,2,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pathways_forest,2,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,mito_forest,2,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_forest,2,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_linear,2,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pca_linear,2,3,5.551115123125783e-17,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,2,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,2,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,mito_forest,2,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,2,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,2,3,5.551115123125783e-17,Modèle sauvegardé,202,50
+Allemagne,pca_linear,2,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,2,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,2,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,mito_forest,2,4,5.551115123125783e-17,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,2,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,2,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pca_linear,2,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,2,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,2,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,mito_forest,2,5,5.551115123125783e-17,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,2,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,2,5,5.551115123125783e-17,Modèle sauvegardé,202,50
+Allemagne,pca_linear,3,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,therapeutic_forest,3,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pathways_forest,3,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,mito_forest,3,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_forest,3,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_linear,3,1,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pca_linear,3,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,therapeutic_forest,3,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pathways_forest,3,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,mito_forest,3,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_forest,3,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,clinical_linear,3,2,1.1102230246251565e-16,Modèle sauvegardé,201,51
+Allemagne,pca_linear,3,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,3,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,3,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,mito_forest,3,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,3,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,3,3,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pca_linear,3,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,3,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,3,4,5.551115123125783e-17,Modèle sauvegardé,202,50
+Allemagne,mito_forest,3,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,3,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,3,4,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pca_linear,3,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,therapeutic_forest,3,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,pathways_forest,3,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,mito_forest,3,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_forest,3,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+Allemagne,clinical_linear,3,5,1.1102230246251565e-16,Modèle sauvegardé,202,50
+BeatAML,pca_combined,1,1,1.1102230246251565e-16,Modèle sauvegardé,101,26
+BeatAML,linear_combined,1,1,9.020562075079397e-17,Modèle sauvegardé,101,26
+BeatAML,pca_proteomic,1,1,1.1102230246251565e-16,Modèle sauvegardé,101,26
+BeatAML,linear_proteomic,1,1,8.326672684688674e-17,Modèle sauvegardé,101,26
+BeatAML,clinical,1,1,1.1102230246251565e-16,Modèle sauvegardé,101,26
+BeatAML,pca_combined,1,2,1.1102230246251565e-16,Modèle sauvegardé,101,26
+BeatAML,linear_combined,1,2,1.1102230246251565e-16,Modèle sauvegardé,101,26
+BeatAML,pca_proteomic,1,2,1.1102230246251565e-16,Modèle sauvegardé,101,26
+BeatAML,linear_proteomic,1,2,1.1102230246251565e-16,Modèle sauvegardé,101,26
+BeatAML,clinical,1,2,1.1102230246251565e-16,Modèle sauvegardé,101,26
+BeatAML,pca_combined,1,3,1.1102230246251565e-16,Modèle sauvegardé,102,25
+BeatAML,linear_combined,1,3,5.551115123125783e-17,Modèle sauvegardé,102,25
+BeatAML,pca_proteomic,1,3,6.938893903907228e-17,Modèle sauvegardé,102,25
+BeatAML,linear_proteomic,1,3,5.551115123125783e-17,Modèle sauvegardé,102,25
+BeatAML,clinical,1,3,8.326672684688674e-17,Modèle sauvegardé,102,25
+BeatAML,pca_combined,1,4,1.1102230246251565e-16,Modèle sauvegardé,102,25
+BeatAML,linear_combined,1,4,1.1102230246251565e-16,Modèle sauvegardé,102,25
+BeatAML,pca_proteomic,1,4,1.1102230246251565e-16,Modèle sauvegardé,102,25
+BeatAML,linear_proteomic,1,4,5.551115123125783e-17,Modèle sauvegardé,102,25
+BeatAML,clinical,1,4,8.326672684688674e-17,Modèle sauvegardé,102,25
+BeatAML,pca_combined,1,5,1.1102230246251565e-16,Modèle sauvegardé,102,25
+BeatAML,linear_combined,1,5,9.042246118529107e-17,Modèle sauvegardé,102,25
+BeatAML,pca_proteomic,1,5,1.1102230246251565e-16,Modèle sauvegardé,102,25
+BeatAML,linear_proteomic,1,5,1.1102230246251565e-16,Modèle sauvegardé,102,25
+BeatAML,clinical,1,5,8.326672684688674e-17,Modèle sauvegardé,102,25
+CPTAC,pca_combined,1,1,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,forest_proteomic,1,1,1.6653345369377348e-16,Modèle sauvegardé,127,32
+CPTAC,pca_proteomic,1,1,9.71445146547012e-17,Modèle sauvegardé,127,32
+CPTAC,linear_combined,1,1,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,clinical,1,1,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,pca_combined,1,2,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,forest_proteomic,1,2,1.1102230246251565e-16,Modèle sauvegardé,127,32
+CPTAC,pca_proteomic,1,2,9.71445146547012e-17,Modèle sauvegardé,127,32
+CPTAC,linear_combined,1,2,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,clinical,1,2,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,pca_combined,1,3,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,forest_proteomic,1,3,2.220446049250313e-16,Modèle sauvegardé,127,32
+CPTAC,pca_proteomic,1,3,8.933825901280557e-17,Modèle sauvegardé,127,32
+CPTAC,linear_combined,1,3,5.551115123125783e-17,Modèle sauvegardé,127,32
+CPTAC,clinical,1,3,6.938893903907228e-17,Modèle sauvegardé,127,32
+CPTAC,pca_combined,1,4,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,forest_proteomic,1,4,1.1102230246251565e-16,Modèle sauvegardé,127,32
+CPTAC,pca_proteomic,1,4,8.326672684688674e-17,Modèle sauvegardé,127,32
+CPTAC,linear_combined,1,4,9.71445146547012e-17,Modèle sauvegardé,127,32
+CPTAC,clinical,1,4,9.71445146547012e-17,Modèle sauvegardé,127,32
+CPTAC,pca_combined,1,5,1.1102230246251565e-16,Modèle sauvegardé,128,31
+CPTAC,forest_proteomic,1,5,2.220446049250313e-16,Modèle sauvegardé,128,31
+CPTAC,pca_proteomic,1,5,8.326672684688674e-17,Modèle sauvegardé,128,31
+CPTAC,linear_combined,1,5,1.1102230246251565e-16,Modèle sauvegardé,128,31
+CPTAC,clinical,1,5,8.326672684688674e-17,Modèle sauvegardé,128,31
+Chine,therapeutic_linear,1,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,1,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,1,1,3.3306690738754696e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,1,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,1,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,1,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,1,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,1,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,1,2,3.3306690738754696e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,1,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,1,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,1,2,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,1,3,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,1,3,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,1,3,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,1,3,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,1,3,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,1,3,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,1,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,1,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,1,4,7.771561172376096e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,1,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,1,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,1,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,1,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,mito_linear,1,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,pca_linear,1,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,pathways_linear,1,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,clinical_linear,1,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,clinical_forest,1,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,therapeutic_linear,2,1,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,2,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,2,1,2.220446049250313e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,2,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,2,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,2,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,2,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,2,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,2,2,9.992007221626409e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,2,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,2,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,2,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,2,3,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,2,3,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,2,3,1.3322676295501878e-15,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,2,3,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,2,3,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,2,3,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,2,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,2,4,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,2,4,2.220446049250313e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,2,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,2,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,2,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,2,5,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,300,74
+Chine,mito_linear,2,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,pca_linear,2,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,pathways_linear,2,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,clinical_linear,2,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,clinical_forest,2,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,therapeutic_linear,3,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,3,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,3,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,3,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,3,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,3,1,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,3,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,3,2,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,3,2,1.6653345369377348e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,3,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,3,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,3,2,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,3,3,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,3,3,5.724587470723463e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,3,3,1.6653345369377348e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,3,3,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,3,3,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,3,3,8.326672684688674e-17,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,3,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,mito_linear,3,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pca_linear,3,4,2.220446049250313e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,pathways_linear,3,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_linear,3,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,clinical_forest,3,4,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,299,75
+Chine,therapeutic_linear,3,5,5.551115123125783e-17,Réentraînement à paramètres et partitions figés,300,74
+Chine,mito_linear,3,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,pca_linear,3,5,3.885780586188048e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,pathways_linear,3,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,clinical_linear,3,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74
+Chine,clinical_forest,3,5,1.1102230246251565e-16,Réentraînement à paramètres et partitions figés,300,74

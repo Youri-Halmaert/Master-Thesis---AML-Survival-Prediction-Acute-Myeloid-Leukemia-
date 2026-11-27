@@ -1,0 +1,961 @@
+{
+  "patients": 374,
+  "proteins": 10016,
+  "panels": {
+    "mito_panel_5": [
+      "Q9NUQ9",
+      "P41240",
+      "Q99567",
+      "P12270",
+      "P49406"
+    ],
+    "therapeutic_targets_2": [
+      "P10415",
+      "Q08722"
+    ]
+  },
+  "pathways": {
+    "R-HSA-611105": [
+      "Q9H845",
+      "Q9Y276",
+      "Q7Z7K0",
+      "Q9GZY4",
+      "Q9Y2R0",
+      "Q86WW8",
+      "Q9H8M1",
+      "Q9Y6N1",
+      "Q96I36",
+      "Q7KZN9",
+      "Q9P0S2",
+      "Q14061",
+      "Q8N8Q8",
+      "Q49B96",
+      "Q5RI15",
+      "P13073",
+      "P20674",
+      "P10606",
+      "P12074",
+      "P14854",
+      "P09669",
+      "P14406",
+      "O14548",
+      "P24311",
+      "P15954",
+      "P10176",
+      "P08574",
+      "P99999",
+      "Q96GE9",
+      "Q9NW81",
+      "Q9BQ95",
+      "P13804",
+      "P38117",
+      "Q16134",
+      "Q96CU9",
+      "Q16595",
+      "P17174",
+      "P00505",
+      "P53701",
+      "Q9Y241",
+      "Q9BW72",
+      "Q8IWL3",
+      "P38646",
+      "Q9H1K1",
+      "O95202",
+      "Q9NU23",
+      "Q9HD34",
+      "Q5U5X0",
+      "P40925",
+      "P40926",
+      "P00395",
+      "P00403",
+      "P00414",
+      "P00156",
+      "P03886",
+      "P03891",
+      "P03897",
+      "P03905",
+      "P03915",
+      "P03923",
+      "O15239",
+      "O95299",
+      "Q86Y39",
+      "Q9UI09",
+      "Q9P0J0",
+      "O43678",
+      "O95167",
+      "Q16718",
+      "P56556",
+      "O95182",
+      "P51970",
+      "Q16795",
+      "O14561",
+      "Q9Y375",
+      "Q8N183",
+      "Q9BU61",
+      "Q9P032",
+      "Q5TEU4",
+      "Q330K2",
+      "Q7L592",
+      "A1L188",
+      "O75438",
+      "O96000",
+      "Q9NX14",
+      "O95178",
+      "O43676",
+      "O95168",
+      "O43674",
+      "O95139",
+      "P17568",
+      "O95169",
+      "Q9Y6M9",
+      "O43677",
+      "O95298",
+      "P28331",
+      "O75306",
+      "O75489",
+      "O43181",
+      "O43920",
+      "O75380",
+      "O75251",
+      "O00217",
+      "P49821",
+      "P19404",
+      "P56181",
+      "Q9Y697",
+      "Q8TB37",
+      "Q15070",
+      "P0DJ07",
+      "Q8N490",
+      "Q96I23",
+      "O75880",
+      "O43819",
+      "P31040",
+      "P21912",
+      "Q99643",
+      "O14521",
+      "Q6P4A7",
+      "Q02978",
+      "O75746",
+      "Q9UJS0",
+      "Q9H936",
+      "Q8N5G0",
+      "Q15526",
+      "Q9BSH4",
+      "Q9BVV7",
+      "Q9NPL8",
+      "Q9H061",
+      "Q8IUX1",
+      "Q53S58",
+      "Q96B77",
+      "A0PJW6",
+      "Q12931",
+      "Q6DKK2",
+      "Q9NVA1",
+      "Q9BRT2",
+      "Q6UW78",
+      "Q9UDW1",
+      "P14927",
+      "P31930",
+      "P22695",
+      "P47985",
+      "P07919",
+      "O14949"
+    ],
+    "R-HSA-109581": [
+      "Q9UKV3",
+      "P35611",
+      "Q16186",
+      "P31749",
+      "P31751",
+      "Q9Y243",
+      "O14727",
+      "P25054",
+      "Q96GX9",
+      "Q9UKG1",
+      "A1A4S6",
+      "Q9NQS1",
+      "Q92934",
+      "Q16611",
+      "Q07812",
+      "Q9BXH1",
+      "P51572",
+      "P10415",
+      "Q07817",
+      "O43521",
+      "P55957",
+      "Q13490",
+      "P51813",
+      "Q07021",
+      "Q9Y2G2",
+      "P42574",
+      "P55212",
+      "P55210",
+      "Q14790",
+      "P55211",
+      "P08571",
+      "P12830",
+      "P42771",
+      "O15519",
+      "Q9HAW4",
+      "P35222",
+      "P99999",
+      "P53355",
+      "Q9UIK4",
+      "O43293",
+      "Q9UJU6",
+      "O00273",
+      "O76075",
+      "Q9NR28",
+      "O00429",
+      "Q02413",
+      "Q14126",
+      "P32926",
+      "P15924",
+      "P63167",
+      "Q96FJ2",
+      "Q13158",
+      "P25445",
+      "P49354",
+      "O43903",
+      "P57764",
+      "O60443",
+      "P06396",
+      "P10144",
+      "P07305",
+      "Q02539",
+      "P16403",
+      "P16402",
+      "P10412",
+      "P16401",
+      "P09429",
+      "P26583",
+      "P52294",
+      "Q14974",
+      "P02545",
+      "P20700",
+      "Q9Y6Y9",
+      "Q9Y5V3",
+      "P28482",
+      "P27361",
+      "P45983",
+      "P10636",
+      "P30419",
+      "Q16625",
+      "Q96E52",
+      "O60313",
+      "Q13177",
+      "Q15149",
+      "Q13794",
+      "Q96KQ4",
+      "P48454",
+      "P63098",
+      "Q05655",
+      "Q04759",
+      "P25786",
+      "P25787",
+      "P25788",
+      "P25789",
+      "P28066",
+      "P60900",
+      "O14818",
+      "P20618",
+      "P49721",
+      "P49720",
+      "P28070",
+      "P28074",
+      "P28072",
+      "Q99436",
+      "P62191",
+      "P35998",
+      "P17980",
+      "P43686",
+      "P62195",
+      "P62333",
+      "Q99460",
+      "O00231",
+      "O00232",
+      "Q9UNM6",
+      "O00487",
+      "Q13200",
+      "O43242",
+      "Q15008",
+      "P51665",
+      "P48556",
+      "Q05397",
+      "Q13546",
+      "Q13464",
+      "P62979",
+      "Q01826",
+      "O43236",
+      "P31947",
+      "Q13813",
+      "P40763",
+      "Q9Y6E0",
+      "Q9P289",
+      "Q14186",
+      "Q14188",
+      "Q07157",
+      "Q9UDY2",
+      "O00206",
+      "O00220",
+      "O14763",
+      "P50591",
+      "P04637",
+      "Q13625",
+      "Q15628",
+      "Q12933",
+      "Q9BZF9",
+      "P08670",
+      "P98170",
+      "P31946",
+      "P62258",
+      "P61981",
+      "Q04917",
+      "P27348",
+      "P63104"
+    ],
+    "R-HSA-9615933": [
+      "Q8WYP5",
+      "Q14974",
+      "Q9BTX1",
+      "P57740",
+      "Q8WUM0",
+      "O75694",
+      "Q12769",
+      "Q5SRE5",
+      "Q92621",
+      "Q8NFH5",
+      "Q8NFH4",
+      "Q8NFH3",
+      "Q7Z3B4",
+      "Q9BVL2",
+      "P37198",
+      "Q9BW27",
+      "Q8N1F7",
+      "P52948",
+      "Q96HA1",
+      "P62826",
+      "P46060",
+      "P18754",
+      "P55735",
+      "Q96EE3",
+      "P63165",
+      "Q92973",
+      "P63279"
+    ]
+  },
+  "seed": 20261104,
+  "sha256": {
+    "src/aml_china_models.py": "ccdccde8aa0f5eec1421c2e7369ba1ab607cacb1c6bb0b2cb85c6f57ec8b2485",
+    "src/aml_pool.py": "f6e18ae0c9bc618f6e425647a737016c8fdad39ab9b706ae892e90c4554a04ba",
+    "src/aml_targets.py": "6c471123a38dbf17d1f98d3270665985264541e5d28ccdc0b8ce61bdebd8660c",
+    "src/aml_optimisation.py": "9ca22a24451a45290d4e0d0be097f34801da42896f5d9a58142c5d71c7eda347",
+    "src/aml_imputed_validation.py": "cbc71153e29561a4f9b886e957641257455ce9ea97f0a27b5415a1cd977750d7",
+    "src/aml_associations.py": "166109e0a2125c3e3440bf97df09d3b1179eebba3d8ebe93614f8ca5b5a83668",
+    "PROTOCOLE_09_CHINE_MODELES.md": "bf72af31aa2c37b6be69da421d723b1080a2938aa7179870016252930fd240e7",
+    "données chinoises/blood_bld-2024-027692-mmc2.xlsx": "96e7f43e2da068abf3b6665f0a9c3a7ce347cb678b5dbe3c0af5b43b1660d4ce",
+    "données chinoises/Protein_abundance_of_374_AML_patients_after_adjusting_batch_effects.csv": "7b8f49a905bf458813f68864000786bfffa71bee39c6ea3455dd3999a142dbb2",
+    "data/references/ReactomePathways.gmt.zip": "8c1dbc8578431da5d2d5118262718c60b553a9be3398e93658daa069e4a9afd4"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scikit-survival": "0.28.0"
+  },
+  "grids": {
+    "06": {
+      "null": [
+        {}
+      ],
+      "clinical": [
+        {}
+      ],
+      "linear_proteomic": [
+        {
+          "fraction": 1.0
+        },
+        {
+          "fraction": 0.5
+        },
+        {
+          "fraction": 0.2
+        },
+        {
+          "fraction": 0.1
+        },
+        {
+          "fraction": 0.05
+        }
+      ],
+      "linear_combined": [
+        {
+          "fraction": 1.0
+        },
+        {
+          "fraction": 0.5
+        },
+        {
+          "fraction": 0.2
+        },
+        {
+          "fraction": 0.1
+        },
+        {
+          "fraction": 0.05
+        }
+      ],
+      "pca_proteomic": [
+        {
+          "components": 5,
+          "alpha": 10.0
+        },
+        {
+          "components": 5,
+          "alpha": 1.0
+        },
+        {
+          "components": 15,
+          "alpha": 10.0
+        },
+        {
+          "components": 15,
+          "alpha": 1.0
+        }
+      ],
+      "pca_combined": [
+        {
+          "components": 5,
+          "alpha": 10.0
+        },
+        {
+          "components": 5,
+          "alpha": 1.0
+        },
+        {
+          "components": 15,
+          "alpha": 10.0
+        },
+        {
+          "components": 15,
+          "alpha": 1.0
+        }
+      ],
+      "forest_proteomic": [
+        {
+          "leaf": 15
+        },
+        {
+          "leaf": 5
+        }
+      ],
+      "forest_combined": [
+        {
+          "leaf": 15
+        },
+        {
+          "leaf": 5
+        }
+      ]
+    },
+    "07": {
+      "target_mito_panel_5_linear": [
+        {
+          "fraction": 1.0
+        },
+        {
+          "fraction": 0.5
+        },
+        {
+          "fraction": 0.2
+        },
+        {
+          "fraction": 0.1
+        },
+        {
+          "fraction": 0.05
+        }
+      ],
+      "target_mito_panel_5_pca": [
+        {
+          "components": 1,
+          "alpha": 10.0
+        },
+        {
+          "components": 1,
+          "alpha": 1.0
+        },
+        {
+          "components": 2,
+          "alpha": 10.0
+        },
+        {
+          "components": 2,
+          "alpha": 1.0
+        },
+        {
+          "components": 3,
+          "alpha": 10.0
+        },
+        {
+          "components": 3,
+          "alpha": 1.0
+        },
+        {
+          "components": 5,
+          "alpha": 10.0
+        },
+        {
+          "components": 5,
+          "alpha": 1.0
+        }
+      ],
+      "target_mito_panel_5_forest": [
+        {
+          "leaf": 15
+        },
+        {
+          "leaf": 5
+        }
+      ],
+      "target_therapeutic_targets_2_linear": [
+        {
+          "fraction": 1.0
+        },
+        {
+          "fraction": 0.5
+        },
+        {
+          "fraction": 0.2
+        },
+        {
+          "fraction": 0.1
+        },
+        {
+          "fraction": 0.05
+        }
+      ],
+      "target_therapeutic_targets_2_pca": [
+        {
+          "components": 1,
+          "alpha": 10.0
+        },
+        {
+          "components": 1,
+          "alpha": 1.0
+        },
+        {
+          "components": 2,
+          "alpha": 10.0
+        },
+        {
+          "components": 2,
+          "alpha": 1.0
+        }
+      ],
+      "target_therapeutic_targets_2_forest": [
+        {
+          "leaf": 15
+        },
+        {
+          "leaf": 5
+        }
+      ]
+    },
+    "08": {
+      "previous_clinical": [
+        {
+          "alpha": 0.0001
+        }
+      ],
+      "clinical_linear": [
+        {
+          "alpha": 100.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 0.01
+        }
+      ],
+      "clinical_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0
+        }
+      ],
+      "mito_linear": [
+        {
+          "alpha": 100.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 0.01
+        }
+      ],
+      "mito_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0
+        }
+      ],
+      "therapeutic_linear": [
+        {
+          "alpha": 100.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 0.01
+        }
+      ],
+      "therapeutic_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0
+        }
+      ],
+      "pathways_linear": [
+        {
+          "alpha": 100.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 0.01
+        }
+      ],
+      "pathways_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0
+        }
+      ],
+      "pca_linear": [
+        {
+          "alpha": 100.0,
+          "components": 2
+        },
+        {
+          "alpha": 10.0,
+          "components": 2
+        },
+        {
+          "alpha": 1.0,
+          "components": 2
+        },
+        {
+          "alpha": 0.1,
+          "components": 2
+        },
+        {
+          "alpha": 0.01,
+          "components": 2
+        },
+        {
+          "alpha": 100.0,
+          "components": 5
+        },
+        {
+          "alpha": 10.0,
+          "components": 5
+        },
+        {
+          "alpha": 1.0,
+          "components": 5
+        },
+        {
+          "alpha": 0.1,
+          "components": 5
+        },
+        {
+          "alpha": 0.01,
+          "components": 5
+        },
+        {
+          "alpha": 100.0,
+          "components": 10
+        },
+        {
+          "alpha": 10.0,
+          "components": 10
+        },
+        {
+          "alpha": 1.0,
+          "components": 10
+        },
+        {
+          "alpha": 0.1,
+          "components": 10
+        },
+        {
+          "alpha": 0.01,
+          "components": 10
+        },
+        {
+          "alpha": 100.0,
+          "components": 15
+        },
+        {
+          "alpha": 10.0,
+          "components": 15
+        },
+        {
+          "alpha": 1.0,
+          "components": 15
+        },
+        {
+          "alpha": 0.1,
+          "components": 15
+        },
+        {
+          "alpha": 0.01,
+          "components": 15
+        },
+        {
+          "alpha": 100.0,
+          "components": 25
+        },
+        {
+          "alpha": 10.0,
+          "components": 25
+        },
+        {
+          "alpha": 1.0,
+          "components": 25
+        },
+        {
+          "alpha": 0.1,
+          "components": 25
+        },
+        {
+          "alpha": 0.01,
+          "components": 25
+        }
+      ],
+      "pca_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "components": 2
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "components": 5
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "components": 10
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "components": 15
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "components": 25
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "components": 5
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "components": 10
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "components": 15
+        }
+      ]
+    }
+  }
+}

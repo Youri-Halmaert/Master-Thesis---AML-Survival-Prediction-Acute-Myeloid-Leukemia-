@@ -1,0 +1,7 @@
+﻿cohorte,source,feuille,lignes_proteiques,mesures,identifiants_dupliques,identifiants_manquants,cellules_manquantes,cellules_total,pct_manquant,valeurs_non_numeriques,valeurs_infinies,lignes_entierement_manquantes
+Allemagne découverte,données allemandes\Data S1 Discovery Cohort.xlsx,Unimputed Proteome,6536,177,0,0,173387,1156872,14.987569929949036,0,0,6
+Allemagne découverte,données allemandes\Data S1 Discovery Cohort.xlsx,Imputed Proteome,5207,177,0,0,0,921639,0.0,0,0,0
+Allemagne validation,données allemandes\Data S3 Validation Cohort.xlsx,Imputed Proteome,5023,75,0,0,0,376725,0.0,0,0,0
+Chine,données chinoises\Protein_abundance_of_374_AML_patients_after_adjusting_batch_effects.csv,CSV,10016,374,0,0,0,3745984,0.0,0,0,0
+BeatAML,nouvelles données\BeatAML\BeatAML\global_beataml_batch_corrected(1).csv,CSV,8059,192,0,0,38495,1547328,2.48783709724118,0,0,0
+CPTAC hors POOL et lignes statistiques,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\CPTAC3_AML_Discovery_Proteome.tmt18.tsv,TSV / Log Ratio,9329,217,0,0,81143,2024393,4.00826321766574,0,0,0

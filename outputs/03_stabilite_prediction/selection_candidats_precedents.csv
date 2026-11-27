@@ -1,0 +1,15 @@
+﻿model,protein_group,PG.Genes,eligible_folds,selected_folds,selection_fraction_all_folds,positive_fraction_when_selected,previous_candidate
+combined,Q9BVG9,PTDSS2,15,14,0.9333333333333333,1.0,True
+combined,P48449,LSS,15,1,0.06666666666666667,1.0,True
+combined,Q8IWA0,WDR75,15,1,0.06666666666666667,1.0,True
+combined,Q9BU23,LMF2,15,1,0.06666666666666667,1.0,True
+combined,Q9P0L0,VAPA,15,1,0.06666666666666667,1.0,True
+combined,P53634,CTSC,15,0,0.0,,True
+combined,Q969Z0,TBRG4,15,0,0.0,,True
+proteomic,Q9BVG9,PTDSS2,15,14,0.9333333333333333,1.0,True
+proteomic,P53634,CTSC,15,4,0.26666666666666666,1.0,True
+proteomic,P48449,LSS,15,0,0.0,,True
+proteomic,Q8IWA0,WDR75,15,0,0.0,,True
+proteomic,Q969Z0,TBRG4,15,0,0.0,,True
+proteomic,Q9BU23,LMF2,15,0,0.0,,True
+proteomic,Q9P0L0,VAPA,15,0,0.0,,True

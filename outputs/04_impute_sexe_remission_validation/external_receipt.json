@@ -1,0 +1,20 @@
+{
+  "predictions_frozen_utc": "2026-10-31T20:18:57.776729+00:00",
+  "model_sha256": "08f41f028d8ecdffa07fd02603926c591ae1cd331c76a5ffab4b988b511c2a4a",
+  "survival_predictions_sha256": "bb8a5266a3a26b5906de19c7eeb36b7b6d5b3a6e7d819adb81fef03c594e6b02",
+  "remission_predictions_sha256": "af19ab896365cc5b5f1aa1db4fbadc9fd940a668425c298ade17af4341e61bc0",
+  "external_ELN_missing": 1,
+  "ELN_fill_from_discovery": "Intermediate",
+  "target_constant_proteins": 0,
+  "outcomes_read_after_prediction_freeze": true,
+  "completed_utc": "2026-10-31T20:53:43.631053+00:00",
+  "n": 75,
+  "deaths": 31,
+  "CR1": 70,
+  "n_at_risk_12": 56,
+  "n_at_risk_24": 47,
+  "n_censored_before_12": 3,
+  "n_censored_before_24": 3,
+  "recovery": "Scoring-only resume after ID index name lost during export. Frozen predictions loaded, not recomputed. Previously saved metrics matched to 1e-12.",
+  "recovery_script_sha256": "ba40a515c41cff41b34a5068aebf6027b47eafd9ba248298f97303db468566c9"
+}

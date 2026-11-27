@@ -1,0 +1,3 @@
+﻿fold,stage,model,candidate,inner,error
+3,inner,clinical,1,1,Optimization did not converge: Maximum number of iterations has been exceeded.
+3,inner,pca_combined,1,1,Optimization did not converge: Maximum number of iterations has been exceeded.

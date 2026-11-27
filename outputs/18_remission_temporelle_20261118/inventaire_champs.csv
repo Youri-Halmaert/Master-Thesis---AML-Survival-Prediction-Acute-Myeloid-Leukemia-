@@ -1,0 +1,167 @@
+﻿cohorte,fichier,feuille,champ,n_lignes,n_renseignes,candidat_semantique
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,ID,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Sex,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Age at Diagnosis [Years],177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Peripheral Blasts [%],177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Bone marrow Blasts [%],177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Precursor,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Karyotype,177,173,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,NPM1,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,FLT3,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,FLT3ITD VAF,177,37,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,ELN2017,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,FAB,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Induction cycles [n],177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Day 15 bone marrow blasts,177,174,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,CR1,177,177,True
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Allogeneic HSCT,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Death Event,177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,OS [months],177,177,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Relapse Event,177,172,False
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,Relapse Date,177,70,True
+Allemagne découverte,données allemandes/Data S1 Discovery Cohort.xlsx,Clinical Characteristics,RFS [months],177,124,True
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,ID,75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Sex,75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Age at Diagnosis [Years],75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Peripheral Blasts [%],75,73,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Bone marrow Blasts [%],75,73,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Precursor,75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Karyotype,75,66,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,NPM1,75,74,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,FLT3,75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,FLT3ITD VAF,75,14,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,ELN,75,74,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,FAB,75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Induction cycles [n],75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Day 15 bone marrow blasts,75,57,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,CR1,75,75,True
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Allogeneic HSCT,75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Death Event,75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,OS [months],75,75,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,Relapse Event,75,70,False
+Allemagne validation,données allemandes/Data S3 Validation Cohort.xlsx,Clinical Characteristics,RFS [months],75,70,True
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Sample_ID,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Proteomics,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Phosphoproteomics,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,RNA_seq,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,TES_WES,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Proteomic_subtype,374,362,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Sample_date,374,374,True
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Sex,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Age,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,FAB,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,BM_blasts,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,WBC,374,373,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,HGB,374,373,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,PLT,374,373,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,ELN_risk_2017,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,WHO_classification_2022,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Normal_karyotype,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Complex_karyotype,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Monokaryotype,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Trisomy8,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Minus5_5q,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Minus7_7q,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Minus17_abn17p,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Gene_fusions,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Induction_treatment,374,372,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,Induction_group,374,372,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,HSCT,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,EFS,374,374,True
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,EFS_status,374,374,True
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,OS,374,374,False
+Chine,données chinoises/blood_bld-2024-027692-mmc2.xlsx,Sheet1,OS_status,374,374,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,patientId,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,labId,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,sampleID,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,gender,210,207,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,ageAtDiagnosis,210,206,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMalignancyNonMyeloid,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMalignancyType,210,33,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,cumulativeChemo,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMalignancyRadiationTx,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMDS,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMDSMoreThanTwoMths,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMDSMPN,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMDSMPNMoreThanTwoMths,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMPN,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorMPNMoreThanTwoMths,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,performanceStatus,210,2,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,dxAtInclusion,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,specificDxAtInclusion,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,fabBlastMorphology,210,106,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,ELN2017,210,138,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,karyotype,210,180,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,otherCytogenetics,210,161,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,CLIAvariantSummary,210,146,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,FLT3_ITDCall,210,209,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,NPM1Call,210,201,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,dxAtSpecimenAcquisition,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,specificDxAtAcquisition,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,ageAtSpecimenAcquisition,210,207,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,timeOfSampleCollectionRelativeToInclusion,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,specimenGroups,210,207,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,initialDiagnosisSpecimen,210,142,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,relapseOrRefractorySpecimen,210,58,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,remissionSpecimen,210,4,True
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,specimenType,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,dataTypesAvailable,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,ic50,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorTreatmentTypeCount,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorTreatmentTypes,210,185,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorTreatmentRegimenCount,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorTreatmentRegimens,210,185,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorTreatmentStageCount,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,priorTreatmentStages,210,185,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,responseToInductionTx,210,163,True
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,typeInductionTx,210,163,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,responseDurationToInductionTx,210,163,True
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,currentTreatmentType,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,currentRegimen,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,currentStage,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,currentTreatmentDuration,210,185,True
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,vitalStatus,210,210,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,overallSurvival,210,208,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,causeOfDeath,210,191,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentBlastsBM,210,156,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentBlastsPB,210,136,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentAbnormalPlasmaBM,210,1,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentBandsPB,210,5,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentBasophilsPB,210,113,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentEosinophilsPB,210,123,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentImmatureGranulocytesPB,210,54,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentLymphocytesPB,210,135,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentMetamyelocytesPB,210,10,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentMonocytesPB,210,135,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentMyelocytesPB,210,13,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentNeutrophilsPB,210,132,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentNucleatedRBCsPB,210,70,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentPromyelocytes,210,10,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentPromyelocytesPB,210,5,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,percentReactiveLymphocytesPB,210,7,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,wbcCount,210,173,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,plateletCount,210,149,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,albumin,210,134,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,bilirubin,210,20,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,creatinine,210,128,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,hemoglobin,210,140,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,surfaceAntigensImmunohistochemicalStains,210,151,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,tCellReceptorGene,210,2,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,ALT,210,134,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,AST,210,132,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,LDH,210,89,False
+BeatAML,nouvelles données\BeatAML\BeatAML\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx,Summary,MCV,210,117,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Case_ID,173,173,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Age,173,173,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Sex,173,173,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Race,173,24,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Ethnicity,173,24,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Country,173,173,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Blast_Percent,173,173,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,FAB,173,173,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,ELN_classification,173,162,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,WHO_classification,173,173,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,AML-8,173,162,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Days to last contact or death,173,173,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Death,173,117,False
+CPTAC,nouvelles données\Nature Cancer 2026 OneDrive_2026-07-15\Nature Cancer 2026\43018_2026_1175_MOESM3_ESM.xlsx,Table1,Status,173,173,False

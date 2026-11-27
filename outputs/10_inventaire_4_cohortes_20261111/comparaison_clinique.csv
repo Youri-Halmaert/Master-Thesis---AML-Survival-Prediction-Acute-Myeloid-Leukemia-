@@ -1,0 +1,6 @@
+﻿cohorte,n_patients,identifiants_uniques,deces,censure_statut_connu,statut_autre_ou_manquant,duree_manquante,duree_nulle,duree_negative,os_positive_statut_connu,unite,age_manquant,age_min,age_median,age_max,moins_18_ans,sexe,eln
+Allemagne découverte,177,177,67,110,0,0,0,0,177,mois,0,18.63835616438356,58.39178082191781,79.23013698630137,0,"{'m': 105, 'f': 72}","{'Intermediate': 84, 'Favorable': 57, 'Adverse': 36}"
+Allemagne validation,75,75,31,44,0,0,0,0,75,mois,0,17.0,46.0,78.0,1,"{'m': 41, 'f': 34}","{'Favorable': 49, 'Intermediate': 25, 'Manquant': 1}"
+Chine,374,374,131,243,0,0,0,0,374,jours (protocole local),0,15.0,49.0,80.0,10,"{'M': 207, 'F': 167}","{'Favorable': 186, 'Adverse': 119, 'Intermediate': 69}"
+BeatAML avec protéome,192,192,119,59,14,0,2,0,177,jours,1,2.0,60.0,88.0,4,"{'Male': 97, 'Female': 95}","{'Manquant': 64, 'Favorable': 54, 'Adverse': 46, 'Intermediate': 26, 'IntermediateOrAdverse': 1, 'FavorableOrIntermediate': 1}"
+CPTAC avec protéome,163,163,108,55,0,0,2,0,161,jours,0,18.0,61.0,87.0,0,"{'Female': 97, 'Male': 66}","{'Adverse': 63, 'Intermediate': 48, 'Favorable': 41, 'Manquant': 11}"

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "patients": 252,
+  "prediction_rows": 3024,
+  "identical_step06_splits": true,
+  "shap_max_error": 1.4210854715202004e-14
+}

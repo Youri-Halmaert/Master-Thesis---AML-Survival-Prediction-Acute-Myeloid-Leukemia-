@@ -1,0 +1,21 @@
+﻿repeat,fold,phase,model,message,inner_fold,l1_ratio,alpha_fraction
+1,1,preserved_inner_choice,both,Completed nested inner settings reused; outer predictions recomputed using a warm penalty path.,,,
+1,2,preserved_inner_choice,both,Completed nested inner settings reused; outer predictions recomputed using a warm penalty path.,,,
+1,3,preserved_inner_choice,both,Completed nested inner settings reused; outer predictions recomputed using a warm penalty path.,,,
+1,4,preserved_inner_choice,both,Completed nested inner settings reused; outer predictions recomputed using a warm penalty path.,,,
+1,4,outer,proteomic,"UserWarning: all coefficients are zero, consider decreasing alpha.",,,
+1,5,inner_failure,proteomic,"ArithmeticError: Numerical error, because weights are too large. Consider increasing alpha.",2.0,0.9,
+1,5,inner_recovered,proteomic,"UserWarning: all coefficients are zero, consider decreasing alpha.",2.0,0.9,1.0
+1,5,single_penalty_failure,proteomic,"ArithmeticError: Numerical error, because weights are too large. Consider increasing alpha.",2.0,0.9,0.05
+1,5,inner_failure,combined,"RuntimeError: Numerical warning during Coxnet fitting: ConvergenceWarning: Optimization terminated early, you might want to increase the number of iterations (max_iter=1000000).",2.0,0.5,
+1,5,single_penalty_failure,combined,"ArithmeticError: Numerical error, because weights are too large. Consider increasing alpha.",2.0,0.5,0.05
+1,5,inner_failure,combined,"RuntimeError: Numerical warning during Coxnet fitting: ConvergenceWarning: Optimization terminated early, you might want to increase the number of iterations (max_iter=1000000).",2.0,0.9,
+1,5,single_penalty_failure,combined,"ArithmeticError: Numerical error, because weights are too large. Consider increasing alpha.",2.0,0.9,0.05
+2,1,preserved_inner_choice,both,Completed nested inner settings reused; outer predictions recomputed using a warm penalty path.,,,
+2,2,preserved_inner_choice,both,Completed nested inner settings reused; outer predictions recomputed using a warm penalty path.,,,
+2,3,preserved_inner_choice,both,Completed nested inner settings reused; outer predictions recomputed using a warm penalty path.,,,
+2,4,preserved_inner_choice,both,Completed nested inner settings reused; outer predictions recomputed using a warm penalty path.,,,
+3,5,inner_failure,combined,"RuntimeError: Numerical warning during Coxnet fitting: ConvergenceWarning: Optimization terminated early, you might want to increase the number of iterations (max_iter=1000000).",3.0,0.5,
+3,5,single_penalty_failure,combined,"ArithmeticError: Numerical error, because weights are too large. Consider increasing alpha.",3.0,0.5,0.1
+3,5,inner_failure,combined,"RuntimeError: Numerical warning during Coxnet fitting: ConvergenceWarning: Optimization terminated early, you might want to increase the number of iterations (max_iter=1000000).",3.0,0.9,
+3,5,single_penalty_failure,combined,"ArithmeticError: Numerical error, because weights are too large. Consider increasing alpha.",3.0,0.9,0.1

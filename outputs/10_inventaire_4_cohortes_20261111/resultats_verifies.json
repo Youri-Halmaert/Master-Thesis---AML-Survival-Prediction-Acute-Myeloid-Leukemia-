@@ -1,0 +1,527 @@
+{
+  "clinique": [
+    {
+      "cohorte": "Allemagne découverte",
+      "n_patients": 177,
+      "identifiants_uniques": 177,
+      "deces": 67,
+      "censure_statut_connu": 110,
+      "statut_autre_ou_manquant": 0,
+      "duree_manquante": 0,
+      "duree_nulle": 0,
+      "duree_negative": 0,
+      "os_positive_statut_connu": 177,
+      "unite": "mois",
+      "age_manquant": 0,
+      "age_min": 18.63835616438356,
+      "age_median": 58.39178082191781,
+      "age_max": 79.23013698630137,
+      "moins_18_ans": 0,
+      "sexe": {
+        "m": 105,
+        "f": 72
+      },
+      "eln": {
+        "Intermediate": 84,
+        "Favorable": 57,
+        "Adverse": 36
+      }
+    },
+    {
+      "cohorte": "Allemagne validation",
+      "n_patients": 75,
+      "identifiants_uniques": 75,
+      "deces": 31,
+      "censure_statut_connu": 44,
+      "statut_autre_ou_manquant": 0,
+      "duree_manquante": 0,
+      "duree_nulle": 0,
+      "duree_negative": 0,
+      "os_positive_statut_connu": 75,
+      "unite": "mois",
+      "age_manquant": 0,
+      "age_min": 17.0,
+      "age_median": 46.0,
+      "age_max": 78.0,
+      "moins_18_ans": 1,
+      "sexe": {
+        "m": 41,
+        "f": 34
+      },
+      "eln": {
+        "Favorable": 49,
+        "Intermediate": 25,
+        "Manquant": 1
+      }
+    },
+    {
+      "cohorte": "Chine",
+      "n_patients": 374,
+      "identifiants_uniques": 374,
+      "deces": 131,
+      "censure_statut_connu": 243,
+      "statut_autre_ou_manquant": 0,
+      "duree_manquante": 0,
+      "duree_nulle": 0,
+      "duree_negative": 0,
+      "os_positive_statut_connu": 374,
+      "unite": "jours (protocole local)",
+      "age_manquant": 0,
+      "age_min": 15.0,
+      "age_median": 49.0,
+      "age_max": 80.0,
+      "moins_18_ans": 10,
+      "sexe": {
+        "M": 207,
+        "F": 167
+      },
+      "eln": {
+        "Favorable": 186,
+        "Adverse": 119,
+        "Intermediate": 69
+      }
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "n_patients": 192,
+      "identifiants_uniques": 192,
+      "deces": 119,
+      "censure_statut_connu": 59,
+      "statut_autre_ou_manquant": 14,
+      "duree_manquante": 0,
+      "duree_nulle": 2,
+      "duree_negative": 0,
+      "os_positive_statut_connu": 177,
+      "unite": "jours",
+      "age_manquant": 1,
+      "age_min": 2.0,
+      "age_median": 60.0,
+      "age_max": 88.0,
+      "moins_18_ans": 4,
+      "sexe": {
+        "Male": 97,
+        "Female": 95
+      },
+      "eln": {
+        "Manquant": 64,
+        "Favorable": 54,
+        "Adverse": 46,
+        "Intermediate": 26,
+        "IntermediateOrAdverse": 1,
+        "FavorableOrIntermediate": 1
+      }
+    },
+    {
+      "cohorte": "CPTAC avec protéome",
+      "n_patients": 163,
+      "identifiants_uniques": 163,
+      "deces": 108,
+      "censure_statut_connu": 55,
+      "statut_autre_ou_manquant": 0,
+      "duree_manquante": 0,
+      "duree_nulle": 2,
+      "duree_negative": 0,
+      "os_positive_statut_connu": 161,
+      "unite": "jours",
+      "age_manquant": 0,
+      "age_min": 18.0,
+      "age_median": 61.0,
+      "age_max": 87.0,
+      "moins_18_ans": 0,
+      "sexe": {
+        "Female": 97,
+        "Male": 66
+      },
+      "eln": {
+        "Adverse": 63,
+        "Intermediate": 48,
+        "Favorable": 41,
+        "Manquant": 11
+      }
+    }
+  ],
+  "proteomes": [
+    {
+      "cohorte": "Allemagne découverte",
+      "source": "données allemandes\\Data S1 Discovery Cohort.xlsx",
+      "feuille": "Unimputed Proteome",
+      "lignes_proteiques": 6536,
+      "mesures": 177,
+      "identifiants_dupliques": 0,
+      "identifiants_manquants": 0,
+      "cellules_manquantes": 173387,
+      "cellules_total": 1156872,
+      "pct_manquant": 14.987569929949036,
+      "valeurs_non_numeriques": 0,
+      "valeurs_infinies": 0,
+      "lignes_entierement_manquantes": 6
+    },
+    {
+      "cohorte": "Allemagne découverte",
+      "source": "données allemandes\\Data S1 Discovery Cohort.xlsx",
+      "feuille": "Imputed Proteome",
+      "lignes_proteiques": 5207,
+      "mesures": 177,
+      "identifiants_dupliques": 0,
+      "identifiants_manquants": 0,
+      "cellules_manquantes": 0,
+      "cellules_total": 921639,
+      "pct_manquant": 0.0,
+      "valeurs_non_numeriques": 0,
+      "valeurs_infinies": 0,
+      "lignes_entierement_manquantes": 0
+    },
+    {
+      "cohorte": "Allemagne validation",
+      "source": "données allemandes\\Data S3 Validation Cohort.xlsx",
+      "feuille": "Imputed Proteome",
+      "lignes_proteiques": 5023,
+      "mesures": 75,
+      "identifiants_dupliques": 0,
+      "identifiants_manquants": 0,
+      "cellules_manquantes": 0,
+      "cellules_total": 376725,
+      "pct_manquant": 0.0,
+      "valeurs_non_numeriques": 0,
+      "valeurs_infinies": 0,
+      "lignes_entierement_manquantes": 0
+    },
+    {
+      "cohorte": "Chine",
+      "source": "données chinoises\\Protein_abundance_of_374_AML_patients_after_adjusting_batch_effects.csv",
+      "feuille": "CSV",
+      "lignes_proteiques": 10016,
+      "mesures": 374,
+      "identifiants_dupliques": 0,
+      "identifiants_manquants": 0,
+      "cellules_manquantes": 0,
+      "cellules_total": 3745984,
+      "pct_manquant": 0.0,
+      "valeurs_non_numeriques": 0,
+      "valeurs_infinies": 0,
+      "lignes_entierement_manquantes": 0
+    },
+    {
+      "cohorte": "BeatAML",
+      "source": "nouvelles données\\BeatAML\\BeatAML\\global_beataml_batch_corrected(1).csv",
+      "feuille": "CSV",
+      "lignes_proteiques": 8059,
+      "mesures": 192,
+      "identifiants_dupliques": 0,
+      "identifiants_manquants": 0,
+      "cellules_manquantes": 38495,
+      "cellules_total": 1547328,
+      "pct_manquant": 2.48783709724118,
+      "valeurs_non_numeriques": 0,
+      "valeurs_infinies": 0,
+      "lignes_entierement_manquantes": 0
+    },
+    {
+      "cohorte": "CPTAC hors POOL et lignes statistiques",
+      "source": "nouvelles données\\Nature Cancer 2026 OneDrive_2026-07-15\\Nature Cancer 2026\\CPTAC3_AML_Discovery_Proteome.tmt18.tsv",
+      "feuille": "TSV / Log Ratio",
+      "lignes_proteiques": 9329,
+      "mesures": 217,
+      "identifiants_dupliques": 0,
+      "identifiants_manquants": 0,
+      "cellules_manquantes": 81143,
+      "cellules_total": 2024393,
+      "pct_manquant": 4.00826321766574,
+      "valeurs_non_numeriques": 0,
+      "valeurs_infinies": 0,
+      "lignes_entierement_manquantes": 0
+    }
+  ],
+  "sous_groupes": [
+    {
+      "cohorte": "Allemagne découverte",
+      "variable": "ELN",
+      "groupe": "Intermediate",
+      "n": 84,
+      "deces": 33,
+      "censure_statut_connu": 51,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 84
+    },
+    {
+      "cohorte": "Allemagne découverte",
+      "variable": "ELN",
+      "groupe": "Adverse",
+      "n": 36,
+      "deces": 22,
+      "censure_statut_connu": 14,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 36
+    },
+    {
+      "cohorte": "Allemagne découverte",
+      "variable": "ELN",
+      "groupe": "Favorable",
+      "n": 57,
+      "deces": 12,
+      "censure_statut_connu": 45,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 57
+    },
+    {
+      "cohorte": "Allemagne découverte",
+      "variable": "Sexe",
+      "groupe": "f",
+      "n": 72,
+      "deces": 25,
+      "censure_statut_connu": 47,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 72
+    },
+    {
+      "cohorte": "Allemagne découverte",
+      "variable": "Sexe",
+      "groupe": "m",
+      "n": 105,
+      "deces": 42,
+      "censure_statut_connu": 63,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 105
+    },
+    {
+      "cohorte": "Allemagne validation",
+      "variable": "ELN",
+      "groupe": "Favorable",
+      "n": 49,
+      "deces": 17,
+      "censure_statut_connu": 32,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 49
+    },
+    {
+      "cohorte": "Allemagne validation",
+      "variable": "ELN",
+      "groupe": "Intermediate",
+      "n": 25,
+      "deces": 14,
+      "censure_statut_connu": 11,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 25
+    },
+    {
+      "cohorte": "Allemagne validation",
+      "variable": "ELN",
+      "groupe": "Manquant",
+      "n": 1,
+      "deces": 0,
+      "censure_statut_connu": 1,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 1
+    },
+    {
+      "cohorte": "Allemagne validation",
+      "variable": "Sexe",
+      "groupe": "m",
+      "n": 41,
+      "deces": 20,
+      "censure_statut_connu": 21,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 41
+    },
+    {
+      "cohorte": "Allemagne validation",
+      "variable": "Sexe",
+      "groupe": "f",
+      "n": 34,
+      "deces": 11,
+      "censure_statut_connu": 23,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 34
+    },
+    {
+      "cohorte": "Chine",
+      "variable": "ELN",
+      "groupe": "Favorable",
+      "n": 186,
+      "deces": 37,
+      "censure_statut_connu": 149,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 186
+    },
+    {
+      "cohorte": "Chine",
+      "variable": "ELN",
+      "groupe": "Intermediate",
+      "n": 69,
+      "deces": 28,
+      "censure_statut_connu": 41,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 69
+    },
+    {
+      "cohorte": "Chine",
+      "variable": "ELN",
+      "groupe": "Adverse",
+      "n": 119,
+      "deces": 66,
+      "censure_statut_connu": 53,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 119
+    },
+    {
+      "cohorte": "Chine",
+      "variable": "Sexe",
+      "groupe": "F",
+      "n": 167,
+      "deces": 48,
+      "censure_statut_connu": 119,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 167
+    },
+    {
+      "cohorte": "Chine",
+      "variable": "Sexe",
+      "groupe": "M",
+      "n": 207,
+      "deces": 83,
+      "censure_statut_connu": 124,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 207
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "variable": "ELN",
+      "groupe": "Manquant",
+      "n": 64,
+      "deces": 49,
+      "censure_statut_connu": 11,
+      "statut_autre_ou_manquant": 4,
+      "os_positive_statut_connu": 59
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "variable": "ELN",
+      "groupe": "Intermediate",
+      "n": 26,
+      "deces": 20,
+      "censure_statut_connu": 5,
+      "statut_autre_ou_manquant": 1,
+      "os_positive_statut_connu": 25
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "variable": "ELN",
+      "groupe": "Favorable",
+      "n": 54,
+      "deces": 19,
+      "censure_statut_connu": 28,
+      "statut_autre_ou_manquant": 7,
+      "os_positive_statut_connu": 47
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "variable": "ELN",
+      "groupe": "Adverse",
+      "n": 46,
+      "deces": 30,
+      "censure_statut_connu": 14,
+      "statut_autre_ou_manquant": 2,
+      "os_positive_statut_connu": 44
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "variable": "ELN",
+      "groupe": "IntermediateOrAdverse",
+      "n": 1,
+      "deces": 1,
+      "censure_statut_connu": 0,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 1
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "variable": "ELN",
+      "groupe": "FavorableOrIntermediate",
+      "n": 1,
+      "deces": 0,
+      "censure_statut_connu": 1,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 1
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "variable": "Sexe",
+      "groupe": "Male",
+      "n": 97,
+      "deces": 64,
+      "censure_statut_connu": 27,
+      "statut_autre_ou_manquant": 6,
+      "os_positive_statut_connu": 90
+    },
+    {
+      "cohorte": "BeatAML avec protéome",
+      "variable": "Sexe",
+      "groupe": "Female",
+      "n": 95,
+      "deces": 55,
+      "censure_statut_connu": 32,
+      "statut_autre_ou_manquant": 8,
+      "os_positive_statut_connu": 87
+    },
+    {
+      "cohorte": "CPTAC avec protéome",
+      "variable": "ELN",
+      "groupe": "Adverse",
+      "n": 63,
+      "deces": 38,
+      "censure_statut_connu": 25,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 62
+    },
+    {
+      "cohorte": "CPTAC avec protéome",
+      "variable": "ELN",
+      "groupe": "Favorable",
+      "n": 41,
+      "deces": 28,
+      "censure_statut_connu": 13,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 40
+    },
+    {
+      "cohorte": "CPTAC avec protéome",
+      "variable": "ELN",
+      "groupe": "Intermediate",
+      "n": 48,
+      "deces": 35,
+      "censure_statut_connu": 13,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 48
+    },
+    {
+      "cohorte": "CPTAC avec protéome",
+      "variable": "ELN",
+      "groupe": "Manquant",
+      "n": 11,
+      "deces": 7,
+      "censure_statut_connu": 4,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 11
+    },
+    {
+      "cohorte": "CPTAC avec protéome",
+      "variable": "Sexe",
+      "groupe": "Male",
+      "n": 66,
+      "deces": 41,
+      "censure_statut_connu": 25,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 66
+    },
+    {
+      "cohorte": "CPTAC avec protéome",
+      "variable": "Sexe",
+      "groupe": "Female",
+      "n": 97,
+      "deces": 67,
+      "censure_statut_connu": 30,
+      "statut_autre_ou_manquant": 0,
+      "os_positive_statut_connu": 95
+    }
+  ]
+}

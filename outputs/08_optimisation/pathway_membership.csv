@@ -1,0 +1,355 @@
+﻿pathway,name,gene,available
+R-HSA-611105,Respiratory electron transport,ACAD9,True
+R-HSA-611105,Respiratory electron transport,BCS1L,False
+R-HSA-611105,Respiratory electron transport,CMC1,False
+R-HSA-611105,Respiratory electron transport,COA1,False
+R-HSA-611105,Respiratory electron transport,COA3,False
+R-HSA-611105,Respiratory electron transport,COA5,False
+R-HSA-611105,Respiratory electron transport,COQ10A,False
+R-HSA-611105,Respiratory electron transport,COQ10B,False
+R-HSA-611105,Respiratory electron transport,COX11,False
+R-HSA-611105,Respiratory electron transport,COX14,False
+R-HSA-611105,Respiratory electron transport,COX15,True
+R-HSA-611105,Respiratory electron transport,COX16,False
+R-HSA-611105,Respiratory electron transport,COX17,True
+R-HSA-611105,Respiratory electron transport,COX18,False
+R-HSA-611105,Respiratory electron transport,COX19,False
+R-HSA-611105,Respiratory electron transport,COX20,True
+R-HSA-611105,Respiratory electron transport,COX4I1,True
+R-HSA-611105,Respiratory electron transport,COX4I2,False
+R-HSA-611105,Respiratory electron transport,COX5A,True
+R-HSA-611105,Respiratory electron transport,COX5B,True
+R-HSA-611105,Respiratory electron transport,COX6A1,False
+R-HSA-611105,Respiratory electron transport,COX6A2,False
+R-HSA-611105,Respiratory electron transport,COX6B1,True
+R-HSA-611105,Respiratory electron transport,COX6B2,False
+R-HSA-611105,Respiratory electron transport,COX6C,True
+R-HSA-611105,Respiratory electron transport,COX7A1,False
+R-HSA-611105,Respiratory electron transport,COX7A2,True
+R-HSA-611105,Respiratory electron transport,COX7A2L,True
+R-HSA-611105,Respiratory electron transport,COX7B,True
+R-HSA-611105,Respiratory electron transport,COX7C,True
+R-HSA-611105,Respiratory electron transport,COX8A,False
+R-HSA-611105,Respiratory electron transport,COX8C,False
+R-HSA-611105,Respiratory electron transport,COXFA4,False
+R-HSA-611105,Respiratory electron transport,CYC1,True
+R-HSA-611105,Respiratory electron transport,CYCS,True
+R-HSA-611105,Respiratory electron transport,DMAC1,False
+R-HSA-611105,Respiratory electron transport,DMAC2,False
+R-HSA-611105,Respiratory electron transport,ECSIT,True
+R-HSA-611105,Respiratory electron transport,ETFA,True
+R-HSA-611105,Respiratory electron transport,ETFB,True
+R-HSA-611105,Respiratory electron transport,ETFDH,True
+R-HSA-611105,Respiratory electron transport,FOXRED1,True
+R-HSA-611105,Respiratory electron transport,FXN,True
+R-HSA-611105,Respiratory electron transport,GOT1,True
+R-HSA-611105,Respiratory electron transport,GOT2,True
+R-HSA-611105,Respiratory electron transport,HCCS,True
+R-HSA-611105,Respiratory electron transport,HIGD1A,False
+R-HSA-611105,Respiratory electron transport,HIGD1C,False
+R-HSA-611105,Respiratory electron transport,HIGD2A,False
+R-HSA-611105,Respiratory electron transport,HSCB,True
+R-HSA-611105,Respiratory electron transport,HSPA9,True
+R-HSA-611105,Respiratory electron transport,ISCU,True
+R-HSA-611105,Respiratory electron transport,LETM1,True
+R-HSA-611105,Respiratory electron transport,LYRM2,False
+R-HSA-611105,Respiratory electron transport,LYRM4,True
+R-HSA-611105,Respiratory electron transport,LYRM7,True
+R-HSA-611105,Respiratory electron transport,MDH1,True
+R-HSA-611105,Respiratory electron transport,MDH2,True
+R-HSA-611105,Respiratory electron transport,MT-CO1,False
+R-HSA-611105,Respiratory electron transport,MT-CO2,True
+R-HSA-611105,Respiratory electron transport,MT-CO3,True
+R-HSA-611105,Respiratory electron transport,MT-CYB,True
+R-HSA-611105,Respiratory electron transport,MT-ND1,True
+R-HSA-611105,Respiratory electron transport,MT-ND2,True
+R-HSA-611105,Respiratory electron transport,MT-ND3,False
+R-HSA-611105,Respiratory electron transport,MT-ND4,True
+R-HSA-611105,Respiratory electron transport,MT-ND5,True
+R-HSA-611105,Respiratory electron transport,MT-ND6,False
+R-HSA-611105,Respiratory electron transport,NDUFA1,False
+R-HSA-611105,Respiratory electron transport,NDUFA10,True
+R-HSA-611105,Respiratory electron transport,NDUFA11,False
+R-HSA-611105,Respiratory electron transport,NDUFA12,False
+R-HSA-611105,Respiratory electron transport,NDUFA13,True
+R-HSA-611105,Respiratory electron transport,NDUFA2,True
+R-HSA-611105,Respiratory electron transport,NDUFA3,True
+R-HSA-611105,Respiratory electron transport,NDUFA5,True
+R-HSA-611105,Respiratory electron transport,NDUFA6,True
+R-HSA-611105,Respiratory electron transport,NDUFA7,True
+R-HSA-611105,Respiratory electron transport,NDUFA8,True
+R-HSA-611105,Respiratory electron transport,NDUFA9,True
+R-HSA-611105,Respiratory electron transport,NDUFAB1,True
+R-HSA-611105,Respiratory electron transport,NDUFAF1,False
+R-HSA-611105,Respiratory electron transport,NDUFAF2,True
+R-HSA-611105,Respiratory electron transport,NDUFAF3,True
+R-HSA-611105,Respiratory electron transport,NDUFAF4,False
+R-HSA-611105,Respiratory electron transport,NDUFAF5,False
+R-HSA-611105,Respiratory electron transport,NDUFAF6,True
+R-HSA-611105,Respiratory electron transport,NDUFAF7,True
+R-HSA-611105,Respiratory electron transport,NDUFAF8,False
+R-HSA-611105,Respiratory electron transport,NDUFB1,True
+R-HSA-611105,Respiratory electron transport,NDUFB10,True
+R-HSA-611105,Respiratory electron transport,NDUFB11,False
+R-HSA-611105,Respiratory electron transport,NDUFB2,False
+R-HSA-611105,Respiratory electron transport,NDUFB3,True
+R-HSA-611105,Respiratory electron transport,NDUFB4,True
+R-HSA-611105,Respiratory electron transport,NDUFB5,True
+R-HSA-611105,Respiratory electron transport,NDUFB6,False
+R-HSA-611105,Respiratory electron transport,NDUFB7,True
+R-HSA-611105,Respiratory electron transport,NDUFB8,True
+R-HSA-611105,Respiratory electron transport,NDUFB9,False
+R-HSA-611105,Respiratory electron transport,NDUFC1,False
+R-HSA-611105,Respiratory electron transport,NDUFC2,False
+R-HSA-611105,Respiratory electron transport,NDUFS1,True
+R-HSA-611105,Respiratory electron transport,NDUFS2,True
+R-HSA-611105,Respiratory electron transport,NDUFS3,True
+R-HSA-611105,Respiratory electron transport,NDUFS4,True
+R-HSA-611105,Respiratory electron transport,NDUFS5,True
+R-HSA-611105,Respiratory electron transport,NDUFS6,True
+R-HSA-611105,Respiratory electron transport,NDUFS7,True
+R-HSA-611105,Respiratory electron transport,NDUFS8,True
+R-HSA-611105,Respiratory electron transport,NDUFV1,True
+R-HSA-611105,Respiratory electron transport,NDUFV2,True
+R-HSA-611105,Respiratory electron transport,NDUFV3,True
+R-HSA-611105,Respiratory electron transport,NFS1,False
+R-HSA-611105,Respiratory electron transport,NUBPL,True
+R-HSA-611105,Respiratory electron transport,OXA1L,True
+R-HSA-611105,Respiratory electron transport,PET100,False
+R-HSA-611105,Respiratory electron transport,PET117,False
+R-HSA-611105,Respiratory electron transport,PNKD,False
+R-HSA-611105,Respiratory electron transport,PYURF,False
+R-HSA-611105,Respiratory electron transport,RAB5IF,False
+R-HSA-611105,Respiratory electron transport,SCO1,True
+R-HSA-611105,Respiratory electron transport,SCO2,True
+R-HSA-611105,Respiratory electron transport,SDHA,True
+R-HSA-611105,Respiratory electron transport,SDHB,True
+R-HSA-611105,Respiratory electron transport,SDHC,False
+R-HSA-611105,Respiratory electron transport,SDHD,False
+R-HSA-611105,Respiratory electron transport,SFXN4,True
+R-HSA-611105,Respiratory electron transport,SLC25A11,True
+R-HSA-611105,Respiratory electron transport,SLC25A12,True
+R-HSA-611105,Respiratory electron transport,SLC25A13,False
+R-HSA-611105,Respiratory electron transport,SLC25A18,False
+R-HSA-611105,Respiratory electron transport,SLC25A22,True
+R-HSA-611105,Respiratory electron transport,SMIM20,True
+R-HSA-611105,Respiratory electron transport,SURF1,True
+R-HSA-611105,Respiratory electron transport,TACO1,True
+R-HSA-611105,Respiratory electron transport,TIMM21,True
+R-HSA-611105,Respiratory electron transport,TIMMDC1,True
+R-HSA-611105,Respiratory electron transport,TMEM126A,True
+R-HSA-611105,Respiratory electron transport,TMEM126B,False
+R-HSA-611105,Respiratory electron transport,TMEM177,False
+R-HSA-611105,Respiratory electron transport,TMEM186,False
+R-HSA-611105,Respiratory electron transport,TMEM223,False
+R-HSA-611105,Respiratory electron transport,TRAP1,True
+R-HSA-611105,Respiratory electron transport,TTC19,True
+R-HSA-611105,Respiratory electron transport,UQCC1,True
+R-HSA-611105,Respiratory electron transport,UQCC2,True
+R-HSA-611105,Respiratory electron transport,UQCC3,False
+R-HSA-611105,Respiratory electron transport,UQCC5,False
+R-HSA-611105,Respiratory electron transport,UQCC6,False
+R-HSA-611105,Respiratory electron transport,UQCR10,False
+R-HSA-611105,Respiratory electron transport,UQCR11,False
+R-HSA-611105,Respiratory electron transport,UQCRB,True
+R-HSA-611105,Respiratory electron transport,UQCRC1,True
+R-HSA-611105,Respiratory electron transport,UQCRC2,True
+R-HSA-611105,Respiratory electron transport,UQCRFS1,True
+R-HSA-611105,Respiratory electron transport,UQCRH,False
+R-HSA-611105,Respiratory electron transport,UQCRHL,False
+R-HSA-611105,Respiratory electron transport,UQCRQ,True
+R-HSA-109581,Apoptosis,ACIN1,True
+R-HSA-109581,Apoptosis,ADD1,True
+R-HSA-109581,Apoptosis,ADRM1,True
+R-HSA-109581,Apoptosis,AKT1,True
+R-HSA-109581,Apoptosis,AKT2,True
+R-HSA-109581,Apoptosis,AKT3,False
+R-HSA-109581,Apoptosis,APAF1,True
+R-HSA-109581,Apoptosis,APC,False
+R-HSA-109581,Apoptosis,APIP,True
+R-HSA-109581,Apoptosis,APPL1,False
+R-HSA-109581,Apoptosis,ARHGAP10,False
+R-HSA-109581,Apoptosis,AVEN,False
+R-HSA-109581,Apoptosis,BAD,False
+R-HSA-109581,Apoptosis,BAK1,True
+R-HSA-109581,Apoptosis,BAX,False
+R-HSA-109581,Apoptosis,BBC3,False
+R-HSA-109581,Apoptosis,BCAP31,True
+R-HSA-109581,Apoptosis,BCL2,True
+R-HSA-109581,Apoptosis,BCL2L1,False
+R-HSA-109581,Apoptosis,BCL2L11,False
+R-HSA-109581,Apoptosis,BID,True
+R-HSA-109581,Apoptosis,BIRC2,False
+R-HSA-109581,Apoptosis,BMF,False
+R-HSA-109581,Apoptosis,BMX,False
+R-HSA-109581,Apoptosis,C1QBP,True
+R-HSA-109581,Apoptosis,CARD8,False
+R-HSA-109581,Apoptosis,CASP3,True
+R-HSA-109581,Apoptosis,CASP6,True
+R-HSA-109581,Apoptosis,CASP7,True
+R-HSA-109581,Apoptosis,CASP8,True
+R-HSA-109581,Apoptosis,CASP9,False
+R-HSA-109581,Apoptosis,CD14,True
+R-HSA-109581,Apoptosis,CDH1,False
+R-HSA-109581,Apoptosis,CDKN2A,False
+R-HSA-109581,Apoptosis,CFLAR,False
+R-HSA-109581,Apoptosis,CLSPN,False
+R-HSA-109581,Apoptosis,CTNNB1,False
+R-HSA-109581,Apoptosis,CYCS,True
+R-HSA-109581,Apoptosis,DAPK1,False
+R-HSA-109581,Apoptosis,DAPK2,False
+R-HSA-109581,Apoptosis,DAPK3,False
+R-HSA-109581,Apoptosis,DBNL,False
+R-HSA-109581,Apoptosis,DCC,False
+R-HSA-109581,Apoptosis,DFFA,True
+R-HSA-109581,Apoptosis,DFFB,False
+R-HSA-109581,Apoptosis,DIABLO,True
+R-HSA-109581,Apoptosis,DNM1L,False
+R-HSA-109581,Apoptosis,DSG1,False
+R-HSA-109581,Apoptosis,DSG2,False
+R-HSA-109581,Apoptosis,DSG3,False
+R-HSA-109581,Apoptosis,DSP,False
+R-HSA-109581,Apoptosis,DYNLL1,True
+R-HSA-109581,Apoptosis,DYNLL2,False
+R-HSA-109581,Apoptosis,E2F1,False
+R-HSA-109581,Apoptosis,FADD,True
+R-HSA-109581,Apoptosis,FAS,False
+R-HSA-109581,Apoptosis,FASLG,False
+R-HSA-109581,Apoptosis,FNTA,True
+R-HSA-109581,Apoptosis,GAS2,False
+R-HSA-109581,Apoptosis,GSDMD,True
+R-HSA-109581,Apoptosis,GSDME,False
+R-HSA-109581,Apoptosis,GSN,True
+R-HSA-109581,Apoptosis,GZMB,False
+R-HSA-109581,Apoptosis,H1-0,False
+R-HSA-109581,Apoptosis,H1-1,False
+R-HSA-109581,Apoptosis,H1-2,False
+R-HSA-109581,Apoptosis,H1-3,False
+R-HSA-109581,Apoptosis,H1-4,False
+R-HSA-109581,Apoptosis,H1-5,False
+R-HSA-109581,Apoptosis,HMGB1,True
+R-HSA-109581,Apoptosis,HMGB2,True
+R-HSA-109581,Apoptosis,KPNA1,True
+R-HSA-109581,Apoptosis,KPNB1,True
+R-HSA-109581,Apoptosis,LMNA,False
+R-HSA-109581,Apoptosis,LMNB1,True
+R-HSA-109581,Apoptosis,LY96,False
+R-HSA-109581,Apoptosis,MAGED1,False
+R-HSA-109581,Apoptosis,MAPK1,True
+R-HSA-109581,Apoptosis,MAPK3,True
+R-HSA-109581,Apoptosis,MAPK8,True
+R-HSA-109581,Apoptosis,MAPT,False
+R-HSA-109581,Apoptosis,MC159L,False
+R-HSA-109581,Apoptosis,NMT1,True
+R-HSA-109581,Apoptosis,OCLN,False
+R-HSA-109581,Apoptosis,OMA1,True
+R-HSA-109581,Apoptosis,OPA1,True
+R-HSA-109581,Apoptosis,ORF71,False
+R-HSA-109581,Apoptosis,PAK2,True
+R-HSA-109581,Apoptosis,PKP1,False
+R-HSA-109581,Apoptosis,PLEC,False
+R-HSA-109581,Apoptosis,PMAIP1,False
+R-HSA-109581,Apoptosis,PPP1R13B,False
+R-HSA-109581,Apoptosis,PPP3CC,False
+R-HSA-109581,Apoptosis,PPP3R1,False
+R-HSA-109581,Apoptosis,PRKCD,True
+R-HSA-109581,Apoptosis,PRKCQ,False
+R-HSA-109581,Apoptosis,PSMA1,True
+R-HSA-109581,Apoptosis,PSMA2,True
+R-HSA-109581,Apoptosis,PSMA3,True
+R-HSA-109581,Apoptosis,PSMA4,True
+R-HSA-109581,Apoptosis,PSMA5,True
+R-HSA-109581,Apoptosis,PSMA6,True
+R-HSA-109581,Apoptosis,PSMA7,True
+R-HSA-109581,Apoptosis,PSMB1,True
+R-HSA-109581,Apoptosis,PSMB2,True
+R-HSA-109581,Apoptosis,PSMB3,True
+R-HSA-109581,Apoptosis,PSMB4,True
+R-HSA-109581,Apoptosis,PSMB5,True
+R-HSA-109581,Apoptosis,PSMB6,True
+R-HSA-109581,Apoptosis,PSMB7,True
+R-HSA-109581,Apoptosis,PSMC1,True
+R-HSA-109581,Apoptosis,PSMC2,True
+R-HSA-109581,Apoptosis,PSMC3,True
+R-HSA-109581,Apoptosis,PSMC4,True
+R-HSA-109581,Apoptosis,PSMC5,True
+R-HSA-109581,Apoptosis,PSMC6,True
+R-HSA-109581,Apoptosis,PSMD1,True
+R-HSA-109581,Apoptosis,PSMD11,True
+R-HSA-109581,Apoptosis,PSMD12,True
+R-HSA-109581,Apoptosis,PSMD13,False
+R-HSA-109581,Apoptosis,PSMD14,True
+R-HSA-109581,Apoptosis,PSMD2,True
+R-HSA-109581,Apoptosis,PSMD3,True
+R-HSA-109581,Apoptosis,PSMD6,True
+R-HSA-109581,Apoptosis,PSMD7,True
+R-HSA-109581,Apoptosis,PSMD8,True
+R-HSA-109581,Apoptosis,PTK2,False
+R-HSA-109581,Apoptosis,RIPK1,True
+R-HSA-109581,Apoptosis,ROCK1,True
+R-HSA-109581,Apoptosis,RPS27A,False
+R-HSA-109581,Apoptosis,SATB1,True
+R-HSA-109581,Apoptosis,SEM1,False
+R-HSA-109581,Apoptosis,SEPTIN4,False
+R-HSA-109581,Apoptosis,SFN,False
+R-HSA-109581,Apoptosis,SPTAN1,False
+R-HSA-109581,Apoptosis,STAT3,True
+R-HSA-109581,Apoptosis,STK24,True
+R-HSA-109581,Apoptosis,STK26,True
+R-HSA-109581,Apoptosis,TFDP1,False
+R-HSA-109581,Apoptosis,TFDP2,False
+R-HSA-109581,Apoptosis,TICAM1,False
+R-HSA-109581,Apoptosis,TICAM2,False
+R-HSA-109581,Apoptosis,TJP1,False
+R-HSA-109581,Apoptosis,TJP2,False
+R-HSA-109581,Apoptosis,TLR4,False
+R-HSA-109581,Apoptosis,TNFRSF10A,False
+R-HSA-109581,Apoptosis,TNFRSF10B,False
+R-HSA-109581,Apoptosis,TNFSF10,False
+R-HSA-109581,Apoptosis,TP53,False
+R-HSA-109581,Apoptosis,TP53BP2,False
+R-HSA-109581,Apoptosis,TP63,False
+R-HSA-109581,Apoptosis,TP73,False
+R-HSA-109581,Apoptosis,TRADD,False
+R-HSA-109581,Apoptosis,TRAF2,True
+R-HSA-109581,Apoptosis,UACA,False
+R-HSA-109581,Apoptosis,UBA52,False
+R-HSA-109581,Apoptosis,UBB,False
+R-HSA-109581,Apoptosis,UBC,False
+R-HSA-109581,Apoptosis,UNC5A,False
+R-HSA-109581,Apoptosis,UNC5B,False
+R-HSA-109581,Apoptosis,VIM,True
+R-HSA-109581,Apoptosis,XIAP,False
+R-HSA-109581,Apoptosis,YWHAB,True
+R-HSA-109581,Apoptosis,YWHAE,True
+R-HSA-109581,Apoptosis,YWHAG,True
+R-HSA-109581,Apoptosis,YWHAH,True
+R-HSA-109581,Apoptosis,YWHAQ,True
+R-HSA-109581,Apoptosis,YWHAZ,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,AHCTF1,False
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,KPNB1,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NDC1,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP107,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP133,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP155,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP160,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP188,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP205,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP35,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP37,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP43,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP54,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP58,False
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP62,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP85,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP93,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,NUP98,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,POM121,False
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,RAN,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,RANGAP1,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,RCC1,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,SEC13,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,SEH1L,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,SUMO1,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,TNPO1,True
+R-HSA-9615933,Postmitotic nuclear pore complex (NPC) reformation,UBE2I,True

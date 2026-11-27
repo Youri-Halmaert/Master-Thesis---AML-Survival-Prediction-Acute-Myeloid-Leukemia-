@@ -1,0 +1,79 @@
+[
+  {
+    "experience": "separe_Allemagne",
+    "patients_testes": 252,
+    "folds": 5,
+    "modeles_plis_valides": 20,
+    "echecs_explicites": [],
+    "verification": "OK"
+  },
+  {
+    "experience": "separe_Chine",
+    "patients_testes": 374,
+    "folds": 5,
+    "modeles_plis_valides": 20,
+    "echecs_explicites": [],
+    "verification": "OK"
+  },
+  {
+    "experience": "separe_BeatAML",
+    "patients_testes": 127,
+    "folds": 5,
+    "modeles_plis_valides": 20,
+    "echecs_explicites": [],
+    "verification": "OK"
+  },
+  {
+    "experience": "separe_CPTAC",
+    "patients_testes": 159,
+    "folds": 5,
+    "modeles_plis_valides": 20,
+    "echecs_explicites": [],
+    "verification": "OK"
+  },
+  {
+    "experience": "regroupe",
+    "patients_testes": 912,
+    "folds": 5,
+    "modeles_plis_valides": 19,
+    "echecs_explicites": [
+      {
+        "fold": 3,
+        "model": "clinical"
+      }
+    ],
+    "verification": "OK pour les r\u00e9sultats disponibles; \u00e9checs exclus"
+  },
+  {
+    "experience": "transfert_Allemagne",
+    "patients_testes": 252,
+    "folds": 1,
+    "modeles_plis_valides": 4,
+    "echecs_explicites": [],
+    "verification": "OK"
+  },
+  {
+    "experience": "transfert_Chine",
+    "patients_testes": 374,
+    "folds": 1,
+    "modeles_plis_valides": 4,
+    "echecs_explicites": [],
+    "verification": "OK"
+  },
+  {
+    "experience": "transfert_BeatAML",
+    "patients_testes": 127,
+    "folds": 1,
+    "modeles_plis_valides": 4,
+    "echecs_explicites": [],
+    "verification": "OK"
+  },
+  {
+    "experience": "transfert_CPTAC",
+    "patients_testes": 159,
+    "folds": 1,
+    "modeles_plis_valides": 4,
+    "echecs_explicites": [],
+    "verification": "OK"
+  }
+]

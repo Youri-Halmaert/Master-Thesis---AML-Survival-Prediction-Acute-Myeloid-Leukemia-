@@ -1,0 +1,5 @@
+﻿fold,cohort,model,n,events,harrell,uno36,brier12,brier24
+1,Allemagne,null,252,98,0.5,,,
+1,Allemagne,clinical,252,98,0.6630459444129325,,,
+1,Allemagne,pca_proteomic,252,98,0.5152013613159387,,,
+1,Allemagne,pca_combined,252,98,0.6606920022688599,,,

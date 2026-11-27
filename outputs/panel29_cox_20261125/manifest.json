@@ -1,0 +1,77 @@
+{
+  "genes": [
+    "FLT3",
+    "KMT2A",
+    "NPM1",
+    "RUNX1",
+    "CD34",
+    "IDH1",
+    "KIT",
+    "IDH2",
+    "CD33",
+    "BCL2",
+    "AKT1",
+    "NRAS",
+    "CBFB",
+    "MYH11",
+    "NUP98",
+    "MPO",
+    "MTOR",
+    "NFKB1",
+    "CD38",
+    "ETV6",
+    "BCR",
+    "KRAS",
+    "MAPK1",
+    "CD47",
+    "FAM49B",
+    "CSK",
+    "NUP88",
+    "TPR",
+    "MRPL19"
+  ],
+  "clinical_primary": [
+    "age",
+    "sex",
+    "ELN"
+  ],
+  "cohort_predictor_primary": false,
+  "normalization": "Within discovery/validation platform, trained on training patients only; clinical scaling global training",
+  "alpha_grid": [
+    100.0,
+    10.0,
+    1.0,
+    0.1,
+    0.01
+  ],
+  "selection": "maximum mean inner Uno36, all 3 folds required, strongest penalty wins exact ties",
+  "validation": "archived 3 repeats x 5 outer x 3 inner",
+  "horizons": [
+    6.0,
+    12.0,
+    18.0,
+    24.0
+  ],
+  "n": 252,
+  "deaths": 98,
+  "source_sha256": {
+    "outputs/04_impute_sexe_remission_validation/prepared.joblib": "e2d45a32bec16b2c5743e9c58389483f40d7050f558f876b99455af5eb28eeef",
+    "outputs/04_impute_sexe_remission_validation/clinique_validation_evaluation.csv": "af00969bc93ad8ab57ddd30d96eeb422a0b1d2c340c16472e3d9e9c693bf01d5",
+    "outputs/04_impute_sexe_remission_validation/correspondance_proteines.csv": "6995d5afdfe83de176d2e59e27edc3afa5a2915167bf80fe4b1e447341fc0c20",
+    "outputs/08_optimisation/audit_partitions.json": "c331a19ed2f0e7005565cc544922e756e541b1a0b7fed46524086bbcbe733417",
+    "outputs/08_optimisation/metrics.csv": "b7dc2c513c8624fa547b55a9fcbea3133ef4bc26dee2abb70c7c65fbe927298d",
+    "outputs/08_optimisation/predictions.csv": "a21102ab5ab7914c02d8deddff9ee2b227b75c540202586aca51cf1882896e02",
+    "outputs/08_optimisation/choices.csv": "f35689d68a67ea3a9ad3106a283f76378dda7a8c296ac1b3cb5545b18643227c",
+    "outputs/19_survie_horizons_20261118/comparaison_horizons.csv": "1c7fd3b26fe461a447f889fc41b46a19eac9eb32e6a9f59a4b85025e4448b0cb",
+    "src/aml_pool.py": "f6e18ae0c9bc618f6e425647a737016c8fdad39ab9b706ae892e90c4554a04ba",
+    "src/aml_imputed_validation.py": "cbc71153e29561a4f9b886e957641257455ce9ea97f0a27b5415a1cd977750d7",
+    "src/aml_optimisation.py": "9ca22a24451a45290d4e0d0be097f34801da42896f5d9a58142c5d71c7eda347"
+  },
+  "script_sha256": "69c21675936888f3a0ef17bd35741392bbc91d8b7d21b57eccb9d54b13cddbcf",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scikit-survival": "0.28.0"
+  }
+}

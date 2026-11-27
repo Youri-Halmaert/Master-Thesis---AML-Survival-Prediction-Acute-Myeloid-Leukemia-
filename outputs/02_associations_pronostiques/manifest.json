@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "cache_key": {
+    "config": {
+      "excluded_patients": [
+        "F11",
+        "F86",
+        "F132"
+      ],
+      "maximum_missing_fraction": 0.2,
+      "minimum_events": 20,
+      "fdr_threshold": 0.05,
+      "primary_missing_policy": "Per-protein complete cases, no imputation",
+      "protein_unit": "One observed within-analysis standard deviation, ddof=1",
+      "age_unit": "10 years",
+      "eln_reference": "Favorable",
+      "penalizer": 0.0,
+      "ties": "Efron",
+      "pathway_minimum_genes": 10,
+      "pathway_maximum_genes": 500,
+      "mito_score_minimum_genes": 10,
+      "mito_score_minimum_coverage": 0.8,
+      "diagnostic_candidate_limit": 30
+    },
+    "source_sha256": "8f0cef2622696bf220a10facffe18f7ef56bf75ec1bd966397ccd821218fc2b8",
+    "code_sha256": "166109e0a2125c3e3440bf97df09d3b1179eebba3d8ebe93614f8ca5b5a83668",
+    "loader_sha256": "90a176696ea5e61bcce8a88d9719b0c0459926accdc7ae6e84cc5bf9c0fee2f0",
+    "reference_sha256": {
+      "Human.MitoCarta3.0.html": "03036234f9e0ed1431f41ee7940f02997b114d88b8b0e1001dcec337ff161c8a",
+      "Human.MitoPathways3.0.gmx": "fef0f6e4bc9231ec4a33fa02f6f1ae998e438735e5ece94e3efbdc7728b92dff",
+      "ReactomePathways.gmt.zip": "8c1dbc8578431da5d2d5118262718c60b553a9be3398e93658daa069e4a9afd4"
+    }
+  },
+  "n_patients": 174,
+  "n_events": 66,
+  "n_protein_groups_tested": 5057,
+  "univariate_significant": 3,
+  "adjusted_significant": 7,
+  "univariate_nonvalid": 0,
+  "adjusted_nonvalid": 0,
+  "n_gene_representatives": 4988,
+  "n_enrichment_tests": 3267,
+  "n_enrichments_fdr05": 0,
+  "n_mito_score_tests": 56,
+  "n_mito_scores_fdr05": 0,
+  "validation_cohort_used": false,
+  "diagnostic_candidates_n": 30,
+  "reference_urls": {
+    "Human.MitoCarta3.0.html": "https://sites.broadinstitute.org/mitocarta/human-mitocarta30",
+    "Human.MitoPathways3.0.gmx": "https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitopathways3.0.gmx_.txt",
+    "ReactomePathways.gmt.zip": "https://reactome.org/download/current/ReactomePathways.gmt.zip"
+  }
+}

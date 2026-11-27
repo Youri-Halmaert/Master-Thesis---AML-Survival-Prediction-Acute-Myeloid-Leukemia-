@@ -1,0 +1,22 @@
+[
+  {
+    "protein_group": "Q9BVG9",
+    "n": 152,
+    "events": 56,
+    "independent_efron_coef": 0.6661679967876647,
+    "lifelines_coef": 0.6661679642645062,
+    "absolute_difference": 3.252315849966436e-08,
+    "optimizer_success": true,
+    "gradient_max_abs": 3.219632209727763e-07
+  },
+  {
+    "protein_group": "P53634",
+    "n": 174,
+    "events": 66,
+    "independent_efron_coef": 0.5058787716121345,
+    "lifelines_coef": 0.5058781018166868,
+    "absolute_difference": 6.697954476608814e-07,
+    "optimizer_success": true,
+    "gradient_max_abs": 4.130747126573908e-07
+  }
+]

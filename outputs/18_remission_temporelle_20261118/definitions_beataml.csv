@@ -1,0 +1,6 @@
+﻿champ,definition,notes
+responseToInductionTx,Treatment response corresponding to the first treatment record found with a stage of induction,Blank when not completed
+responseDurationToInductionTx,Days between start and end dates of the first treatment record found with a stage of induction,"Empty if no induction treatment exists; If the end date is not recorded, -1 is returned"
+remissionSpecimen,Specimen was collected at the time point of remission,Blank when not true
+currentTreatmentDuration,Days between start and end dates of the most current treatment determined by start date,"Empty if no induction treatment exists. If the end date is not recorded, -1 is returned"
+overallSurvival,Number of days between diagnosis date (of the heme malignancy at the time of specimen collection) and last followup date found when determining vitalStatus,Blank: vital status is unknown; -1: diagnosis date does not exist and overall survival cannot be calculated; 0: no follow-up after the date of diagnosis

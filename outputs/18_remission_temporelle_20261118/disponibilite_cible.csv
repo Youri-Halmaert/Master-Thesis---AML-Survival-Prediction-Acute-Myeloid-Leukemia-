@@ -1,0 +1,5 @@
+﻿cohorte,n_population,delais_premiere_remission_documentes,champs_disponibles,obstacle
+Allemagne,252,0,CR1 ; RFS [months] ; Relapse Event ; Relapse Date (découverte),CR1 est binaire ; RFS et rechute ne donnent pas le délai jusqu’à CR1. Date de première rémission absente.
+Chine,374,0,OS ; EFS ; Sample_date,Pas de cible de première rémission ; date de prélèvement et EFS ne remplacent pas la date de CR.
+BeatAML,127,0,responseToInductionTx ; responseDurationToInductionTx ; remissionSpecimen,"Le dictionnaire définit la durée comme celle du traitement d’induction, pas comme le délai jusqu’à la réponse."
+CPTAC,159,0,Days to last contact or death ; Death ; Status,Table clinique sans réponse ni date de première rémission.

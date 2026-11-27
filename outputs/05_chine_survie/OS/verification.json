@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "patients": 374,
+  "events": 131,
+  "unique_oof_per_model": true,
+  "no_overlap_outer_inner": true,
+  "scaling_training_only": true,
+  "predictions_reproduced": true,
+  "harrell_independently_verified": true,
+  "input_code_model_hashes_verified": true,
+  "final_prediction_smoke_check": true,
+  "bootstrap_success": 500
+}

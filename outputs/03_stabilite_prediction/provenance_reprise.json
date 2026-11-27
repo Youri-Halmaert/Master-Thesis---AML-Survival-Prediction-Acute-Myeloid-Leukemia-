@@ -1,0 +1,62 @@
+{
+  "old_engine_sha256": "b719c26d165c98df541020d85888ecaeb7ca3449fde859bde96a310a15c31225",
+  "source_sha256": "8f0cef2622696bf220a10facffe18f7ef56bf75ec1bd966397ccd821218fc2b8",
+  "reason": "Completed inner-CV settings preserved; outer predictions will be recomputed using a warm penalty path",
+  "completed_outer_folds": 8,
+  "inner_config": {
+    "excluded_patients": [
+      "F11",
+      "F86",
+      "F132"
+    ],
+    "outer_folds": 5,
+    "outer_repeats": 3,
+    "inner_folds": 3,
+    "seed": 20261014,
+    "stratification": "Death indicator x ELN",
+    "maximum_missing_fraction": 0.2,
+    "imputation": "Training protein median",
+    "scaling": "Training mean and standard deviation after imputation",
+    "l1_ratios": [
+      0.5,
+      0.9
+    ],
+    "alpha_fractions": [
+      1.0,
+      0.7,
+      0.5,
+      0.3,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "alpha_max": "Estimated separately on each training subset",
+    "inner_selection_margin": 0.01,
+    "inner_selection": "Fewest proteins within 0.01 of best mean Uno C-index",
+    "combined_clinical_penalty_factor": 0.0,
+    "coxnet_tolerance": 1e-06,
+    "coxnet_max_iter": 1000000,
+    "ties": "Breslow",
+    "numerical_recovery": "Refit penalties individually when the joint path is not converged",
+    "concordance_tau_months": 36.0,
+    "metric_administrative_censor_months": 48.0,
+    "brier_horizons_months": [
+      12.0,
+      24.0
+    ],
+    "ibs_interval_months": [
+      12.0,
+      24.0
+    ],
+    "bootstrap_repetitions": 150,
+    "bootstrap_scope": "Conditional on seven previously identified candidates",
+    "models": [
+      "KM",
+      "clinical",
+      "proteomic",
+      "combined"
+    ],
+    "validation_cohort_used": false
+  },
+  "partial_parameters_sha256": "3ffebcd1e0d7d0c71b4cf7a87e5a7f57c94df33fe0f525cd284591aef26ac727"
+}

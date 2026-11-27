@@ -1,0 +1,23 @@
+﻿Variable,Categorie,Effectif
+Sex,m,105
+Sex,f,72
+ELN2017,Intermediate,84
+ELN2017,Favorable,57
+ELN2017,Adverse,36
+Precursor,de novo,141
+Precursor,sAML,29
+Precursor,tAML,7
+NPM1,WT,121
+NPM1,Mut,56
+FLT3,WT,132
+FLT3,ITD,38
+FLT3,TKD,7
+FAB,M2,66
+FAB,M4,46
+FAB,M1,32
+FAB,M4Eo,11
+FAB,M0,8
+FAB,M5b,7
+FAB,M5,4
+FAB,M5a,2
+FAB,M6,1

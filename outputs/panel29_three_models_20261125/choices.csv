@@ -1,0 +1,46 @@
+﻿repeat,fold,model,candidate,params,inner_uno36,alpha,nonzero,nonzero_proteins
+1,1,boosting,5,"{'depth': 2, 'trees': 100, 'learning_rate': 0.1}",0.5895060755457968,,,
+1,1,elastic_net,13,"{'l1_ratio': 0.9, 'fraction': 0.5}",0.6148204437189269,0.10179878759326785,2.0,0.0
+1,1,rsf,1,"{'leaf': 10, 'depth': None, 'max_features': 'sqrt'}",0.5761428378573071,,,
+1,2,boosting,3,"{'depth': 1, 'trees': 300, 'learning_rate': 0.1}",0.6448414347952732,,,
+1,2,elastic_net,15,"{'l1_ratio': 0.9, 'fraction': 0.1}",0.6659991359646061,0.019766991401120412,19.0,15.0
+1,2,rsf,1,"{'leaf': 10, 'depth': None, 'max_features': 'sqrt'}",0.647899503850711,,,
+1,3,boosting,5,"{'depth': 2, 'trees': 100, 'learning_rate': 0.1}",0.6346476128716448,,,
+1,3,elastic_net,3,"{'l1_ratio': 0.1, 'fraction': 0.1}",0.666027852005475,0.2008679522900777,22.0,19.0
+1,3,rsf,2,"{'leaf': 20, 'depth': None, 'max_features': 'sqrt'}",0.6437827194173337,,,
+1,4,boosting,3,"{'depth': 1, 'trees': 300, 'learning_rate': 0.1}",0.6292693711452242,,,
+1,4,elastic_net,4,"{'l1_ratio': 0.1, 'fraction': 0.05}",0.6511949420443478,0.09820239032706807,25.0,21.0
+1,4,rsf,0,"{'leaf': 5, 'depth': None, 'max_features': 'sqrt'}",0.6395066664224498,,,
+1,5,boosting,7,"{'depth': 2, 'trees': 300, 'learning_rate': 0.1}",0.6479049458851388,,,
+1,5,elastic_net,4,"{'l1_ratio': 0.1, 'fraction': 0.05}",0.6661264678385459,0.10237927669310987,23.0,19.0
+1,5,rsf,1,"{'leaf': 10, 'depth': None, 'max_features': 'sqrt'}",0.6462009051353507,,,
+2,1,boosting,3,"{'depth': 1, 'trees': 300, 'learning_rate': 0.1}",0.6254686231392571,,,
+2,1,elastic_net,5,"{'l1_ratio': 0.1, 'fraction': 0.01}",0.6594786576753794,0.019048162962344867,31.0,27.0
+2,1,rsf,2,"{'leaf': 20, 'depth': None, 'max_features': 'sqrt'}",0.6117639263732876,,,
+2,2,boosting,5,"{'depth': 2, 'trees': 100, 'learning_rate': 0.1}",0.6890101085421,,,
+2,2,elastic_net,4,"{'l1_ratio': 0.1, 'fraction': 0.05}",0.6814317660946642,0.1026755556759284,24.0,20.0
+2,2,rsf,4,"{'leaf': 10, 'depth': 3, 'max_features': 1.0}",0.7056688625658843,,,
+2,3,boosting,0,"{'depth': 1, 'trees': 100, 'learning_rate': 0.03}",0.6601791729611902,,,
+2,3,elastic_net,4,"{'l1_ratio': 0.1, 'fraction': 0.05}",0.6434902423675242,0.09910703090807974,30.0,26.0
+2,3,rsf,0,"{'leaf': 5, 'depth': None, 'max_features': 'sqrt'}",0.6574527607654049,,,
+2,4,boosting,2,"{'depth': 1, 'trees': 300, 'learning_rate': 0.03}",0.6416524856733292,,,
+2,4,elastic_net,10,"{'l1_ratio': 0.5, 'fraction': 0.05}",0.6665166731178697,0.018842973299772362,27.0,23.0
+2,4,rsf,0,"{'leaf': 5, 'depth': None, 'max_features': 'sqrt'}",0.6274566593598974,,,
+2,5,boosting,6,"{'depth': 2, 'trees': 300, 'learning_rate': 0.03}",0.6633182270384678,,,
+2,5,elastic_net,15,"{'l1_ratio': 0.9, 'fraction': 0.1}",0.6556204664699162,0.019861218217731343,21.0,18.0
+2,5,rsf,4,"{'leaf': 10, 'depth': 3, 'max_features': 1.0}",0.6535033361122617,,,
+3,1,boosting,5,"{'depth': 2, 'trees': 100, 'learning_rate': 0.1}",0.6397783532075417,,,
+3,1,elastic_net,8,"{'l1_ratio': 0.5, 'fraction': 0.2}",0.6284507699085239,0.06848548557594449,18.0,15.0
+3,1,rsf,5,"{'leaf': 20, 'depth': 3, 'max_features': 1.0}",0.6323482620432894,,,
+3,2,boosting,5,"{'depth': 2, 'trees': 100, 'learning_rate': 0.1}",0.6497850640440915,,,
+3,2,elastic_net,4,"{'l1_ratio': 0.1, 'fraction': 0.05}",0.6774477017470071,0.09204438436339485,26.0,22.0
+3,2,rsf,6,"{'leaf': 10, 'depth': None, 'max_features': 0.5}",0.6283673909030006,,,
+3,3,boosting,7,"{'depth': 2, 'trees': 300, 'learning_rate': 0.1}",0.6645518261429567,,,
+3,3,elastic_net,4,"{'l1_ratio': 0.1, 'fraction': 0.05}",0.6943943633832926,0.09654536025181076,30.0,26.0
+3,3,rsf,6,"{'leaf': 10, 'depth': None, 'max_features': 0.5}",0.6574949337230854,,,
+3,4,boosting,7,"{'depth': 2, 'trees': 300, 'learning_rate': 0.1}",0.6443657177552297,,,
+3,4,elastic_net,9,"{'l1_ratio': 0.5, 'fraction': 0.1}",0.6735685329969326,0.04135758681067925,23.0,20.0
+3,4,rsf,0,"{'leaf': 5, 'depth': None, 'max_features': 'sqrt'}",0.6475681749309347,,,
+3,5,boosting,6,"{'depth': 2, 'trees': 300, 'learning_rate': 0.03}",0.6703920291452109,,,
+3,5,elastic_net,13,"{'l1_ratio': 0.9, 'fraction': 0.5}",0.6733976409307102,0.11530207972461388,2.0,1.0
+3,5,rsf,6,"{'leaf': 10, 'depth': None, 'max_features': 0.5}",0.6699209424393687,,,

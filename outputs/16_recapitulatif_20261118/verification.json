@@ -1,0 +1,22 @@
+{
+  "models_audited": 97,
+  "selected": 28,
+  "mean_checks": "All metrics reproduce fold means then repeat means within 1e-10",
+  "fold_checks": "5 folds per repetition, no duplicate fold keys",
+  "sources_sha256": {
+    "06_allemagne_pool/comparaison_modeles.csv": "ca3a7e4bee789db9694c8408795e6b0a710ac48e87db7455b9d60a46ab6783e1",
+    "06_allemagne_pool/metrics.csv": "b62b372f41fc87e543ec47c546ce388e41e7962858bd3f32b0a3a8eda231762f",
+    "07_target_proteins/comparison_summary.csv": "e1005687d9a48ae99427fce9bf4df7182b8855e468c4167fceac6bf2d02caed3",
+    "07_target_proteins/metrics.csv": "9948ed3ed7c13543a0aa0ac8feb5b68da3734cddfc063783d7cb764a4a072e79",
+    "08_optimisation/comparaison_modeles.csv": "62f0ded5fe966c1b636f65996dd6fcbed25c7c18ebceb8d86652ca467deeefef",
+    "08_optimisation/metrics.csv": "b7dc2c513c8624fa547b55a9fcbea3133ef4bc26dee2abb70c7c65fbe927298d",
+    "09_chine_modeles/comparaison_modeles.csv": "871e29d3ecccead09a325081363ca5d797343c7a4231b4793110f28397f49f16",
+    "09_chine_modeles/metrics.csv": "52572c8360f27e75a4d81a13a138c93d3e8fbbd839410cfa2181e1257dfba648",
+    "11_analyse_nouveaux_20261112/results/BeatAML/resume_modeles.csv": "2902e2e8aa3efd8d80257b205639469c1266d9ca30869624057643196e242b06",
+    "11_analyse_nouveaux_20261112/results/BeatAML/metrics.csv": "b58b924bb3c254ddbda9ea768615a68c38d546edc4968659253ee389aa48db17",
+    "11_analyse_nouveaux_20261112/results/CPTAC/resume_modeles.csv": "a820f1d04097fbe26aacac505a77d43ebd37eb34a756b9210b6c10702eb995c6",
+    "11_analyse_nouveaux_20261112/results/CPTAC/metrics.csv": "322be159be8cd0e9e44df29d5763370e51411fa8787ffbbd641908c19c438fae",
+    "11_analyse_nouveaux_20261112/results/CPTAC_sensitivity/resume_modeles.csv": "2322c716d3fd5cc40b2859cd8583a593d51ffcc498ac459f524f9bee89a78c52",
+    "11_analyse_nouveaux_20261112/results/CPTAC_sensitivity/metrics.csv": "6c96649c07157cbaa8d6bd56b3b49b705666c8e0822e97d3850d18cc9d6575f1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "n_patients": 252,
+  "deaths": 98,
+  "genes": 29,
+  "outer_folds": 15,
+  "predictions": 3024,
+  "all29_retained_every_training": true,
+  "historical_clinical_reproduced": true,
+  "all_six_reference_rows_reproduced_at_3_decimals": true,
+  "metrics_recomputed_from_predictions": true,
+  "one_oof_prediction_per_patient_repeat_model": true,
+  "failures": 0
+}

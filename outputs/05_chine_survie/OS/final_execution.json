@@ -1,0 +1,4 @@
+{
+  "driver_sha256": "f550a78009e1b213614ab6d8a0729b2787162349658669dd33659703da918cda",
+  "note": "Same final tuning rule, executed independently of held-out fold scores."
+}

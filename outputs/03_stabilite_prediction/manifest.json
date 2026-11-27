@@ -1,0 +1,86 @@
+{
+  "complete": true,
+  "cache_key": {
+    "config": {
+      "excluded_patients": [
+        "F11",
+        "F86",
+        "F132"
+      ],
+      "outer_folds": 5,
+      "outer_repeats": 3,
+      "inner_folds": 3,
+      "seed": 20261014,
+      "stratification": "Death indicator x ELN",
+      "maximum_missing_fraction": 0.2,
+      "imputation": "Training protein median",
+      "scaling": "Training mean and standard deviation after imputation",
+      "l1_ratios": [
+        0.5,
+        0.9
+      ],
+      "alpha_fractions": [
+        1.0,
+        0.7,
+        0.5,
+        0.3,
+        0.2,
+        0.1,
+        0.05
+      ],
+      "alpha_max": "Estimated separately on each training subset",
+      "inner_selection_margin": 0.01,
+      "inner_selection": "Fewest proteins within 0.01 of best mean Uno C-index",
+      "combined_clinical_penalty_factor": 0.0,
+      "coxnet_tolerance": 1e-06,
+      "coxnet_max_iter": 1000000,
+      "ties": "Breslow",
+      "numerical_recovery": "Refit penalties individually when the joint path is not converged",
+      "outer_numerical_recovery": "Warm penalty path; if necessary try another inner-ranked setting using training data only",
+      "concordance_tau_months": 36.0,
+      "metric_administrative_censor_months": 48.0,
+      "brier_horizons_months": [
+        12.0,
+        24.0
+      ],
+      "ibs_interval_months": [
+        12.0,
+        24.0
+      ],
+      "bootstrap_repetitions": 150,
+      "bootstrap_scope": "Conditional on seven previously identified candidates",
+      "models": [
+        "KM",
+        "clinical",
+        "proteomic",
+        "combined"
+      ],
+      "validation_cohort_used": false
+    },
+    "source_sha256": "8f0cef2622696bf220a10facffe18f7ef56bf75ec1bd966397ccd821218fc2b8",
+    "code_sha256": "8ee3de895b53c59cef76138a162936b67e9870bb0c950000b9d62a26ff481248",
+    "loader_sha256": "90a176696ea5e61bcce8a88d9719b0c0459926accdc7ae6e84cc5bf9c0fee2f0",
+    "association_code_sha256": "166109e0a2125c3e3440bf97df09d3b1179eebba3d8ebe93614f8ca5b5a83668",
+    "bootstrap_candidates_sha256": "111a799d9f698a48f08dba2bf4219ce3b2f34684ad735abbb090af67917c6ca3",
+    "versions": {
+      "scikit-survival": "0.28.0",
+      "scikit-learn": "1.9.1",
+      "lifelines": "0.30.3",
+      "pandas": "2.3.3",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0"
+    },
+    "preserved_inner_parameters_sha256": "3ffebcd1e0d7d0c71b4cf7a87e5a7f57c94df33fe0f525cd284591aef26ac727"
+  },
+  "n_patients": 174,
+  "n_events": 66,
+  "n_outer_partitions": 15,
+  "n_outer_predictions": 2088,
+  "n_bootstrap_draws": 150,
+  "n_candidates": 7,
+  "validation_cohort_used": false,
+  "n_preserved_completed_inner_choices": 8,
+  "selection_did_not_use_previous_significant_list": true,
+  "fold_dispersion_is_not_confidence_interval": true
+}

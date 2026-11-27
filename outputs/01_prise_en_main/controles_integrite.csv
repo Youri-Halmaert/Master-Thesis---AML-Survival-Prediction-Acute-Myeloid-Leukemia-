@@ -1,0 +1,9 @@
+﻿Contrôle,Valide,Nombre vérifié
+Identifiants cliniques uniques,True,177
+Appariement non imputé complet,True,177
+Appariement imputé complet,True,177
+F103 conservé dans les deux matrices,True,1
+Cible OS / décès complète,True,177
+Décès codés 0 ou 1,True,177
+Durées OS strictement positives,True,177
+Protéome imputé complet,True,921639

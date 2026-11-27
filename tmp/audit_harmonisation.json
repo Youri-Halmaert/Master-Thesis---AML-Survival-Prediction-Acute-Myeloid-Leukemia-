@@ -1,0 +1,479 @@
+{
+  "cn_clinical": {
+    "shape": [
+      374,
+      31
+    ],
+    "duplicate_ids": 0,
+    "missing": {
+      "Sample_ID": 0,
+      "Proteomics": 0,
+      "Phosphoproteomics": 0,
+      "RNA_seq": 0,
+      "TES_WES": 0,
+      "Proteomic_subtype": 12,
+      "Sample_date": 0,
+      "Sex": 0,
+      "Age": 0,
+      "FAB": 0,
+      "BM_blasts": 0,
+      "WBC": 1,
+      "HGB": 1,
+      "PLT": 1,
+      "ELN_risk_2017": 0,
+      "WHO_classification_2022": 0,
+      "Normal_karyotype": 0,
+      "Complex_karyotype": 0,
+      "Monokaryotype": 0,
+      "Trisomy8": 0,
+      "Minus5_5q": 0,
+      "Minus7_7q": 0,
+      "Minus17_abn17p": 0,
+      "Gene_fusions": 0,
+      "Induction_treatment": 2,
+      "Induction_group": 2,
+      "HSCT": 0,
+      "EFS": 0,
+      "EFS_status": 0,
+      "OS": 0,
+      "OS_status": 0
+    },
+    "Proteomics": {
+      "1": 374
+    },
+    "Phosphoproteomics": {
+      "1": 217,
+      "0": 157
+    },
+    "RNA_seq": {
+      "1": 361,
+      "0": 13
+    },
+    "TES_WES": {
+      "1": 373,
+      "0": 1
+    },
+    "Proteomic_subtype": {
+      "S1": 60,
+      "S5": 55,
+      "S2": 49,
+      "S4": 45,
+      "S3": 42,
+      "S6": 39,
+      "S7": 36,
+      "S8": 36,
+      "NaN": 12
+    },
+    "Sex": {
+      "M": 207,
+      "F": 167
+    },
+    "Age": {
+      "count": 374.0,
+      "mean": 47.160427807486634,
+      "std": 15.832939358100706,
+      "min": 15.0,
+      "25%": 35.0,
+      "50%": 49.0,
+      "75%": 60.0,
+      "max": 80.0
+    },
+    "FAB": {
+      "M4": 141,
+      "M3": 70,
+      "M5": 64,
+      "AML": 48,
+      "M2": 44,
+      "M1": 7
+    },
+    "BM_blasts": {
+      "count": 374.0,
+      "mean": 70.18770053475936,
+      "std": 20.74235693227244,
+      "min": 12.0,
+      "25%": 58.5,
+      "50%": 74.0,
+      "75%": 87.5,
+      "max": 98.0
+    },
+    "WBC": {
+      "count": 373.0,
+      "mean": 40.61072386058981,
+      "std": 50.607386098280394,
+      "min": 0.59,
+      "25%": 5.45,
+      "50%": 20.09,
+      "75%": 54.76,
+      "max": 350.76
+    },
+    "HGB": {
+      "count": 373.0,
+      "mean": 86.54691689008042,
+      "std": 24.454611729154877,
+      "min": 33.0,
+      "25%": 68.0,
+      "50%": 85.0,
+      "75%": 104.0,
+      "max": 154.0
+    },
+    "PLT": {
+      "count": 373.0,
+      "mean": 59.25335120643432,
+      "std": 71.77590402555347,
+      "min": 2.0,
+      "25%": 20.0,
+      "50%": 34.0,
+      "75%": 72.0,
+      "max": 630.0
+    },
+    "ELN_risk_2017": {
+      "Favorable": 186,
+      "Adverse": 119,
+      "Intermediate": 69
+    },
+    "WHO_classification_2022": {
+      "PML::RARA": 70,
+      "NPM1": 61,
+      "CEBPA": 60,
+      "Myelodysplasia-related": 58,
+      "defined by differentiation": 39,
+      "CBFB::MYH11": 33,
+      "RUNX1::RUNX1T1": 25,
+      "KMT2A rearrangement": 16,
+      "NUP98 rearrangement": 10,
+      "DEK::NUP214": 2
+    },
+    "Normal_karyotype": {
+      "0": 240,
+      "1": 128,
+      ".": 6
+    },
+    "Complex_karyotype": {
+      "0": 335,
+      "1": 33,
+      ".": 6
+    },
+    "Monokaryotype": {
+      "0": 338,
+      "1": 30,
+      ".": 6
+    },
+    "Trisomy8": {
+      "0": 354,
+      "1": 14,
+      ".": 6
+    },
+    "Minus5_5q": {
+      "0": 363,
+      ".": 6,
+      "1": 5
+    },
+    "Minus7_7q": {
+      "0": 354,
+      "1": 14,
+      ".": 6
+    },
+    "Minus17_abn17p": {
+      "0": 355,
+      "1": 13,
+      ".": 6
+    },
+    "Gene_fusions": {
+      "Negative": 206,
+      "PML::RARA": 70,
+      "CBFB::MYH11": 33,
+      "RUNX1::RUNX1T1": 25,
+      "KMT2A::AFDN": 5,
+      "KMT2A::MLLT3": 4,
+      "NUP98::NSD1": 4,
+      "KMT2A::MLLT10": 3,
+      "NUP98::HOXA9": 3,
+      "KMT2A::ELL": 3,
+      "FUS::ERG": 2,
+      "DEK::NUP214": 2,
+      "BCAS1::DPM1": 1,
+      "BCR::ABL1": 1,
+      "MX1::FAM3B": 1,
+      "CYB5A::DYM": 1,
+      "NUP98::TNRC18": 1,
+      "ZMYND11::MBTD1": 1,
+      "ST7::CAPZA2": 1,
+      "KMT2A::MYH11": 1,
+      "NUP98::PRRX2": 1,
+      "NUP98::NSD1, UVRAG::FXYD2": 1,
+      "KAT6A::SORBS3": 1,
+      "IQGAP2::PACS1，RNF216::DDX23和 MRPS28::ANGPT1": 1,
+      "PIEZO1::CBFA2T3": 1,
+      "CA2::PRKDC": 1
+    },
+    "Induction_treatment": {
+      "IA": 226,
+      "ATRA+ATO+chemotherapy": 36,
+      "ATRA+ATO": 33,
+      "Supportive care": 19,
+      "DEC-based": 16,
+      "IA+HHT": 16,
+      "Venetoclax+AZA": 15,
+      "AZA-based": 3,
+      "NaN": 2,
+      "Others": 2,
+      "DA+Glasdegib": 1,
+      "DA": 1,
+      "Ara-C": 1,
+      "Venetoclax+AZA+HHT": 1,
+      "Venetoclax+IDA+Ara-C": 1,
+      "Venetoclax+AZA+IDA+Ara-C": 1
+    },
+    "Induction_group": {
+      "SOC": 313,
+      "Supportive care": 19,
+      "HMA": 19,
+      "VEN": 18,
+      "Others": 3,
+      "NaN": 2
+    },
+    "HSCT": {
+      "0": 263,
+      "1": 111
+    },
+    "EFS": {
+      "count": 374.0,
+      "mean": 513.3475935828877,
+      "std": 395.2569897801491,
+      "min": 1.0,
+      "25%": 195.75,
+      "50%": 452.0,
+      "75%": 727.5,
+      "max": 1939.0
+    },
+    "EFS_status": {
+      "0": 203,
+      "1": 171
+    },
+    "OS": {
+      "count": 374.0,
+      "mean": 577.1764705882352,
+      "std": 408.0720917257375,
+      "min": 1.0,
+      "25%": 272.5,
+      "50%": 538.0,
+      "75%": 840.75,
+      "max": 2106.0
+    },
+    "OS_status": {
+      "0": 243,
+      "1": 131
+    }
+  },
+  "cn_dates": [
+    "2015-09-28 00:00:00",
+    "2021-12-31 00:00:00",
+    []
+  ],
+  "cn_proteome": {
+    "shape": [
+      10016,
+      376
+    ],
+    "missing": 0,
+    "quantiles": [
+      -12.38507463,
+      -0.485316935,
+      4.86679970225,
+      8.7903926155,
+      10.4970784325,
+      15.144524553499998,
+      40.95248477
+    ],
+    "zero_fraction": 0.0,
+    "duplicate_accessions": 0,
+    "duplicate_gene_strings": 11,
+    "missing_genes": 1,
+    "ids_match": true,
+    "top_values": {
+      "0.067283169": 231,
+      "0.130074315": 231,
+      "-0.07996836": 231,
+      "-0.13729917": 231,
+      "0.128656296": 231,
+      "0.107309429": 231
+    }
+  },
+  "DE1": {
+    "rows": 6536,
+    "single_unique_genes": 6435,
+    "common_cn_single_unique": 6043,
+    "missing_fraction": 0.14987569929949035,
+    "quantiles": [
+      0.0,
+      14.8237,
+      15.98943,
+      17.44848,
+      32.38421
+    ],
+    "clinical": {
+      "n": 177,
+      "deaths": 67.0,
+      "age": {
+        "count": 177.0,
+        "mean": 55.90861388437427,
+        "std": 13.984327706640842,
+        "min": 18.63835616438356,
+        "25%": 49.21643835616438,
+        "50%": 58.39178082191781,
+        "75%": 66.14794520547945,
+        "max": 79.23013698630137
+      },
+      "ELN": {
+        "Intermediate": 84,
+        "Favorable": 57,
+        "Adverse": 36
+      },
+      "FAB": {
+        "M2": 66,
+        "M4": 46,
+        "M1": 32,
+        "M4Eo": 11,
+        "M0": 8,
+        "M5b": 7,
+        "M5": 4,
+        "M5a": 2,
+        "M6": 1
+      },
+      "missing": {
+        "ID": 0,
+        "Sex": 0,
+        "Age at Diagnosis [Years]": 0,
+        "Peripheral Blasts [%]": 0,
+        "Bone marrow Blasts [%]": 0,
+        "Precursor": 0,
+        "Karyotype": 4,
+        "NPM1": 0,
+        "FLT3": 0,
+        "FLT3ITD VAF": 140,
+        "ELN2017": 0,
+        "FAB": 0,
+        "Induction cycles [n]": 0,
+        "Day 15 bone marrow blasts": 3,
+        "CR1": 0,
+        "Allogeneic HSCT": 0,
+        "Death Event": 0,
+        "OS [months]": 0,
+        "Relapse Event": 5,
+        "Relapse Date": 107,
+        "RFS [months]": 53
+      }
+    }
+  },
+  "DE1_imputed": {
+    "rows": 5207,
+    "single_unique_genes": 5122,
+    "common_cn_single_unique": 4844,
+    "missing_fraction": 0.0,
+    "quantiles": [
+      0.0,
+      14.96523,
+      16.11247,
+      17.55944,
+      32.38421
+    ]
+  },
+  "DE3": {
+    "rows": 5023,
+    "single_unique_genes": 4730,
+    "common_cn_single_unique": 4459,
+    "missing_fraction": 0.0,
+    "quantiles": [
+      -10.10552,
+      -1.106281,
+      -0.2141248,
+      0.5785855,
+      11.66943
+    ],
+    "clinical": {
+      "n": 75,
+      "deaths": 31.0,
+      "age": {
+        "count": 75.0,
+        "mean": 47.44,
+        "std": 14.667706760827393,
+        "min": 17.0,
+        "25%": 36.5,
+        "50%": 46.0,
+        "75%": 54.5,
+        "max": 78.0
+      },
+      "ELN": {
+        "Favorable": 49,
+        "Intermediate": 25,
+        "NaN": 1
+      },
+      "FAB": {
+        "M2": 25,
+        "M4Eo": 20,
+        "M1": 11,
+        "M4": 9,
+        "RAEBT": 3,
+        "M5a": 2,
+        "AL": 2,
+        "RAEB": 2,
+        "M5b": 1
+      },
+      "missing": {
+        "ID": 0,
+        "Sex": 0,
+        "Age at Diagnosis [Years]": 0,
+        "Peripheral Blasts [%]": 2,
+        "Bone marrow Blasts [%]": 2,
+        "Precursor": 0,
+        "Karyotype": 9,
+        "NPM1": 1,
+        "FLT3": 0,
+        "FLT3ITD VAF": 61,
+        "ELN": 1,
+        "FAB": 0,
+        "Induction cycles [n]": 0,
+        "Day 15 bone marrow blasts": 18,
+        "CR1": 0,
+        "Allogeneic HSCT": 0,
+        "Death Event": 0,
+        "OS [months]": 0,
+        "Relapse Event": 5,
+        "RFS [months]": 5
+      }
+    }
+  },
+  "overlap": {
+    "CN_single_unique": 9941,
+    "three_single_unique": 4022,
+    "three_with_DE1_80pct": 3594,
+    "three_imputed": 3664
+  },
+  "rna": {
+    "rows_excluding_header": 60735,
+    "patients": 361,
+    "all_in_clinical": true,
+    "all_in_proteome": true,
+    "flag_matches": true
+  },
+  "cn_subgroups": {
+    "non_APL": {
+      "n": 304,
+      "OS_present": 304,
+      "status_counts": {
+        "0": 186,
+        "1": 118
+      },
+      "age_median": 51.0
+    },
+    "SOC": {
+      "n": 313,
+      "OS_present": 313,
+      "status_counts": {
+        "0": 228,
+        "1": 85
+      },
+      "age_median": 45.0
+    }
+  }
+}

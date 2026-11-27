@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "patients": 252,
+  "prediction_rows": 4032,
+  "outer_folds": 5,
+  "inner_folds": 15,
+  "shap_additivity_max": 1.4210854715202004e-14
+}

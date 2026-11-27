@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-11-02T21:50:57.101831+00:00",
+  "config": {
+    "seed": 20261102,
+    "population": "All 374 supplied patients, including APL, minors and all treatment groups",
+    "primary_endpoint": "OS",
+    "secondary_endpoint": "EFS (not remission)",
+    "status_coding": "1=event, 0=censored; conventional coding of supplied OS_status/EFS_status",
+    "duration": "Days confirmed by supervisor; months=days/30.4375",
+    "features": "All supplied protein groups; drop training-constant columns only",
+    "transform": "No additional log; StandardScaler fitted inside each training partition",
+    "upstream_limit": "Supplied whole-cohort batch correction/preprocessing cannot be repeated inside CV",
+    "clinical": [
+      "age",
+      "sex_male",
+      "ELN_Intermediate",
+      "ELN_Adverse"
+    ],
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "stratification": "Event status, independently per endpoint",
+    "cox": {
+      "cox_l1_ratio": 0.5,
+      "cox_fractions": [
+        1.0,
+        0.5,
+        0.2,
+        0.1,
+        0.05
+      ],
+      "cox_selection": "All 3 inner folds valid; sparsest within 0.01 of best mean Uno C36; then strongest penalty",
+      "cox_max_iter": 10000,
+      "cox_tol": 1e-06
+    },
+    "clinical_ridge": 0.0001,
+    "combined_clinical_penalty": 0,
+    "horizons_months": [
+      12,
+      24
+    ],
+    "uno_tau": 36,
+    "administrative_cap_metrics": 48,
+    "external_validation": false,
+    "bootstrap": 500,
+    "bootstrap_scope": "Paired resampling within outer test folds, fixed OOF predictions; conditional uncertainty, not full training uncertainty",
+    "calibration": "Descriptive OOF probability tertiles, Kaplan-Meier estimate in each group",
+    "numerical_revision": "Initial 200000-iteration attempt archived incomplete; 10000-iteration budget chosen for numerical feasibility, not held-out performance. All folds rerun."
+  },
+  "inputs": {
+    "données chinoises\\blood_bld-2024-027692-mmc2.xlsx": "96e7f43e2da068abf3b6665f0a9c3a7ce347cb678b5dbe3c0af5b43b1660d4ce",
+    "données chinoises\\Protein_abundance_of_374_AML_patients_after_adjusting_batch_effects.csv": "7b8f49a905bf458813f68864000786bfffa71bee39c6ea3455dd3999a142dbb2"
+  },
+  "code_sha256": "9a935fa2c397801a1b43212970c6fa8c601cee467a07da00b96cfbbd41349caf",
+  "core_sha256": "cbc71153e29561a4f9b886e957641257455ce9ea97f0a27b5415a1cd977750d7"
+}

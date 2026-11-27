@@ -1,0 +1,41 @@
+﻿cohort,cut,class,n
+Allemagne,12/24,≤12 mois,57
+Allemagne,12/24,>12–24 mois,24
+Allemagne,12/24,>24 mois,139
+Allemagne,12/24,Indéterminée,32
+Allemagne,6/12/18/24,≤6 mois,30
+Allemagne,6/12/18/24,>6–12 mois,27
+Allemagne,6/12/18/24,>12–18 mois,13
+Allemagne,6/12/18/24,>18–24 mois,11
+Allemagne,6/12/18/24,>24 mois,139
+Allemagne,6/12/18/24,Indéterminée,32
+Chine,12/24,≤12 mois,95
+Chine,12/24,>12–24 mois,31
+Chine,12/24,>24 mois,113
+Chine,12/24,Indéterminée,135
+Chine,6/12/18/24,≤6 mois,62
+Chine,6/12/18/24,>6–12 mois,33
+Chine,6/12/18/24,>12–18 mois,23
+Chine,6/12/18/24,>18–24 mois,8
+Chine,6/12/18/24,>24 mois,113
+Chine,6/12/18/24,Indéterminée,135
+BeatAML,12/24,≤12 mois,51
+BeatAML,12/24,>12–24 mois,13
+BeatAML,12/24,>24 mois,38
+BeatAML,12/24,Indéterminée,25
+BeatAML,6/12/18/24,≤6 mois,39
+BeatAML,6/12/18/24,>6–12 mois,12
+BeatAML,6/12/18/24,>12–18 mois,6
+BeatAML,6/12/18/24,>18–24 mois,7
+BeatAML,6/12/18/24,>24 mois,38
+BeatAML,6/12/18/24,Indéterminée,25
+CPTAC,12/24,≤12 mois,68
+CPTAC,12/24,>12–24 mois,31
+CPTAC,12/24,>24 mois,25
+CPTAC,12/24,Indéterminée,35
+CPTAC,6/12/18/24,≤6 mois,42
+CPTAC,6/12/18/24,>6–12 mois,26
+CPTAC,6/12/18/24,>12–18 mois,26
+CPTAC,6/12/18/24,>18–24 mois,5
+CPTAC,6/12/18/24,>24 mois,25
+CPTAC,6/12/18/24,Indéterminée,35

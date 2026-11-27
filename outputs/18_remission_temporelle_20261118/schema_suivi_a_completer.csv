@@ -1,0 +1,13 @@
+﻿champ,format_attendu,explication
+cohorte,Allemagne / Chine / BeatAML / CPTAC,Même nomenclature que les analyses existantes.
+patient_id,Identifiant de liaison,Identifiant correspondant aux protéomes et tables cliniques.
+origine_du_delai,Diagnostic ou début de traitement,"Définition explicite, cohérente entre patients ; à confirmer avant analyse."
+date_origine,AAAA-MM-JJ,Peut être remplacée par des délais anonymisés documentés.
+date_premiere_remission,AAAA-MM-JJ ou vide,"Première rémission uniquement, selon une définition CR précisée ; vide n’équivaut pas à absence."
+delai_premiere_remission_jours,Nombre ou vide,"Alternative anonymisée à la date, depuis la même origine ; ne pas utiliser la durée d’induction."
+critere_remission,CR / CRi / autre définition documentée,Permet de fixer une cible homogène.
+statut_premiere_remission,observée / non observée / inconnu,"Doit décrire le suivi de rémission, pas seulement la survie."
+dernier_suivi_remission_jours,Nombre,Depuis la même origine ; dernier moment où le statut de rémission a réellement été évalué.
+deces_jours,Nombre ou vide,Depuis la même origine ; conserver les décès avant rémission comme événements distincts.
+remission_avant_deces,oui / non confirmé / inconnu / sans objet,Ne pas inférer absence de rémission à partir du seul décès.
+source_definition,"Fichier, feuille et référence du dictionnaire","Traçabilité du délai, de son origine et du statut."

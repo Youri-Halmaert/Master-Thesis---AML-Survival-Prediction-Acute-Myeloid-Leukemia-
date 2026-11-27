@@ -1,0 +1,913 @@
+﻿ID,age,sex,eln,time,event,cohort,platform,lost_followup,age_group,source_id,patient_id,specimen_type,alternative_time,plex,duration_discordant,outer_fold
+Allemagne::F103,52.9013698630137,m,Adverse,51.97535934291581,True,Allemagne,Allemagne_decouverte,False,40-59,F103,Allemagne::F103,,,,,2
+Allemagne::F65,68.34246575342466,m,Intermediate,33.24845995893224,True,Allemagne,Allemagne_decouverte,False,>=60,F65,Allemagne::F65,,,,,5
+Allemagne::F59,23.15890410958904,m,Favorable,56.6735112936345,False,Allemagne,Allemagne_decouverte,False,<40,F59,Allemagne::F59,,,,,1
+Allemagne::F94,58.1013698630137,m,Favorable,66.75975359342915,False,Allemagne,Allemagne_decouverte,False,40-59,F94,Allemagne::F94,,,,,5
+Allemagne::F101,19.34794520547945,m,Intermediate,26.84188911704312,False,Allemagne,Allemagne_decouverte,False,<40,F101,Allemagne::F101,,,,,4
+Allemagne::F104,48.41643835616439,f,Favorable,60.05749486652977,False,Allemagne,Allemagne_decouverte,False,40-59,F104,Allemagne::F104,,,,,5
+Allemagne::F105,60.52328767123288,m,Intermediate,58.25051334702259,False,Allemagne,Allemagne_decouverte,False,>=60,F105,Allemagne::F105,,,,,5
+Allemagne::F108,65.69041095890411,m,Intermediate,54.50513347022587,False,Allemagne,Allemagne_decouverte,False,>=60,F108,Allemagne::F108,,,,,5
+Allemagne::F110,75.07945205479452,f,Intermediate,1.379876796714579,True,Allemagne,Allemagne_decouverte,False,>=60,F110,Allemagne::F110,,,,,1
+Allemagne::F102,35.60821917808219,m,Intermediate,54.73511293634497,False,Allemagne,Allemagne_decouverte,False,<40,F102,Allemagne::F102,,,,,4
+Allemagne::F29,63.39452054794521,m,Adverse,35.08829568788501,False,Allemagne,Allemagne_decouverte,False,>=60,F29,Allemagne::F29,,,,,2
+Allemagne::F112,51.6,m,Adverse,4.073921971252567,True,Allemagne,Allemagne_decouverte,False,40-59,F112,Allemagne::F112,,,,,1
+Allemagne::F115,56.12602739726027,m,Intermediate,49.44558521560575,False,Allemagne,Allemagne_decouverte,False,40-59,F115,Allemagne::F115,,,,,2
+Allemagne::F116,52.26301369863014,m,Intermediate,50.82546201232033,False,Allemagne,Allemagne_decouverte,False,40-59,F116,Allemagne::F116,,,,,4
+Allemagne::F123,68.71780821917808,f,Intermediate,10.15195071868583,True,Allemagne,Allemagne_decouverte,False,>=60,F123,Allemagne::F123,,,,,3
+Allemagne::F124,56.80821917808219,m,Adverse,19.84394250513347,True,Allemagne,Allemagne_decouverte,False,40-59,F124,Allemagne::F124,,,,,4
+Allemagne::F125,57.12328767123287,m,Favorable,10.4476386036961,False,Allemagne,Allemagne_decouverte,False,40-59,F125,Allemagne::F125,,,,,2
+Allemagne::F128,69.73150684931507,m,Intermediate,40.87063655030801,True,Allemagne,Allemagne_decouverte,False,>=60,F128,Allemagne::F128,,,,,2
+Allemagne::F130,56.20821917808219,m,Intermediate,41.75770020533881,False,Allemagne,Allemagne_decouverte,False,40-59,F130,Allemagne::F130,,,,,2
+Allemagne::F19,66.85205479452055,m,Favorable,39.75359342915811,False,Allemagne,Allemagne_decouverte,False,>=60,F19,Allemagne::F19,,,,,5
+Allemagne::F32,65.0,m,Intermediate,45.53593429158111,False,Allemagne,Allemagne_decouverte,False,>=60,F32,Allemagne::F32,,,,,2
+Allemagne::F135,76.18630136986302,f,Intermediate,15.60574948665298,False,Allemagne,Allemagne_decouverte,False,>=60,F135,Allemagne::F135,,,,,3
+Allemagne::F136,65.98630136986301,f,Intermediate,0.4928131416837782,True,Allemagne,Allemagne_decouverte,False,>=60,F136,Allemagne::F136,,,,,5
+Allemagne::F27,58.49315068493151,f,Intermediate,29.60164271047228,False,Allemagne,Allemagne_decouverte,False,40-59,F27,Allemagne::F27,,,,,1
+Allemagne::F35,51.41095890410959,f,Favorable,25.69199178644764,False,Allemagne,Allemagne_decouverte,False,40-59,F35,Allemagne::F35,,,,,2
+Allemagne::F106,48.41095890410959,m,Intermediate,24.57494866529774,False,Allemagne,Allemagne_decouverte,False,40-59,F106,Allemagne::F106,,,,,5
+Allemagne::F36,46.06027397260274,f,Intermediate,23.3264887063655,False,Allemagne,Allemagne_decouverte,False,40-59,F36,Allemagne::F36,,,,,1
+Allemagne::F14,70.01643835616439,m,Adverse,11.40041067761807,True,Allemagne,Allemagne_decouverte,False,>=60,F14,Allemagne::F14,,,,,1
+Allemagne::F119,57.81095890410959,f,Adverse,21.19096509240247,False,Allemagne,Allemagne_decouverte,False,40-59,F119,Allemagne::F119,,,,,5
+Allemagne::F7,63.93150684931507,m,Intermediate,25.95482546201232,False,Allemagne,Allemagne_decouverte,False,>=60,F7,Allemagne::F7,,,,,5
+Allemagne::F41,55.55068493150685,m,Intermediate,17.41273100616017,False,Allemagne,Allemagne_decouverte,False,40-59,F41,Allemagne::F41,,,,,2
+Allemagne::F39,35.46575342465754,f,Favorable,32.59137577002053,False,Allemagne,Allemagne_decouverte,False,<40,F39,Allemagne::F39,,,,,1
+Allemagne::F111,27.14794520547945,f,Favorable,39.26078028747433,False,Allemagne,Allemagne_decouverte,False,<40,F111,Allemagne::F111,,,,,2
+Allemagne::F117,73.97260273972603,m,Intermediate,2.891170431211499,True,Allemagne,Allemagne_decouverte,False,>=60,F117,Allemagne::F117,,,,,1
+Allemagne::F120,71.20821917808219,m,Intermediate,37.05954825462013,True,Allemagne,Allemagne_decouverte,False,>=60,F120,Allemagne::F120,,,,,5
+Allemagne::F121,62.83287671232877,m,Intermediate,6.176591375770021,True,Allemagne,Allemagne_decouverte,False,>=60,F121,Allemagne::F121,,,,,4
+Allemagne::F126,70.72328767123288,f,Favorable,10.77618069815195,True,Allemagne,Allemagne_decouverte,False,>=60,F126,Allemagne::F126,,,,,1
+Allemagne::F127,70.2904109589041,m,Intermediate,8.607802874743326,True,Allemagne,Allemagne_decouverte,False,>=60,F127,Allemagne::F127,,,,,1
+Allemagne::F38,59.07945205479452,f,Adverse,1.051334702258727,True,Allemagne,Allemagne_decouverte,False,40-59,F38,Allemagne::F38,,,,,3
+Allemagne::F131,79.23013698630137,f,Favorable,5.190965092402464,True,Allemagne,Allemagne_decouverte,False,>=60,F131,Allemagne::F131,,,,,1
+Allemagne::F133,73.04383561643836,m,Adverse,6.340862422997946,True,Allemagne,Allemagne_decouverte,False,>=60,F133,Allemagne::F133,,,,,1
+Allemagne::F137,57.28767123287671,m,Intermediate,29.40451745379877,False,Allemagne,Allemagne_decouverte,False,40-59,F137,Allemagne::F137,,,,,3
+Allemagne::F138,53.66301369863014,f,Favorable,34.72689938398357,False,Allemagne,Allemagne_decouverte,False,40-59,F138,Allemagne::F138,,,,,3
+Allemagne::F143,54.72876712328768,f,Intermediate,25.29774127310062,False,Allemagne,Allemagne_decouverte,False,40-59,F143,Allemagne::F143,,,,,3
+Allemagne::F144,59.93150684931507,m,Favorable,32.03285420944559,False,Allemagne,Allemagne_decouverte,False,40-59,F144,Allemagne::F144,,,,,3
+Allemagne::F145,41.02739726027397,m,Intermediate,31.37577002053388,False,Allemagne,Allemagne_decouverte,False,40-59,F145,Allemagne::F145,,,,,1
+Allemagne::F146,34.72328767123288,m,Intermediate,4.073921971252567,False,Allemagne,Allemagne_decouverte,False,<40,F146,Allemagne::F146,,,,,5
+Allemagne::F113,67.24931506849315,m,Intermediate,42.74332648870637,False,Allemagne,Allemagne_decouverte,False,>=60,F113,Allemagne::F113,,,,,2
+Allemagne::F114,39.87945205479452,m,Adverse,47.83572895277207,False,Allemagne,Allemagne_decouverte,False,<40,F114,Allemagne::F114,,,,,1
+Allemagne::F118,59.68219178082192,f,Intermediate,50.46406570841889,False,Allemagne,Allemagne_decouverte,False,40-59,F118,Allemagne::F118,,,,,4
+Allemagne::F4,59.23835616438356,f,Adverse,41.00205338809035,False,Allemagne,Allemagne_decouverte,False,40-59,F4,Allemagne::F4,,,,,1
+Allemagne::F9,54.93972602739726,m,Intermediate,29.89733059548255,False,Allemagne,Allemagne_decouverte,False,40-59,F9,Allemagne::F9,,,,,5
+Allemagne::F18,52.61095890410959,f,Favorable,21.25667351129363,False,Allemagne,Allemagne_decouverte,False,40-59,F18,Allemagne::F18,,,,,5
+Allemagne::F148,49.21643835616438,f,Intermediate,31.04722792607803,False,Allemagne,Allemagne_decouverte,False,40-59,F148,Allemagne::F148,,,,,5
+Allemagne::F162,20.4027397260274,m,Intermediate,24.83778234086242,False,Allemagne,Allemagne_decouverte,False,<40,F162,Allemagne::F162,,,,,1
+Allemagne::F164,46.81643835616438,f,Favorable,25.65913757700205,False,Allemagne,Allemagne_decouverte,False,40-59,F164,Allemagne::F164,,,,,3
+Allemagne::F165,50.61369863013699,m,Intermediate,25.06776180698152,False,Allemagne,Allemagne_decouverte,False,40-59,F165,Allemagne::F165,,,,,2
+Allemagne::F166,55.75890410958904,m,Intermediate,23.19507186858316,False,Allemagne,Allemagne_decouverte,False,40-59,F166,Allemagne::F166,,,,,5
+Allemagne::F51,70.92328767123287,f,Intermediate,14.39014373716633,False,Allemagne,Allemagne_decouverte,False,>=60,F51,Allemagne::F51,,,,,3
+Allemagne::F152,41.56712328767123,f,Favorable,5.552361396303901,False,Allemagne,Allemagne_decouverte,False,40-59,F152,Allemagne::F152,,,,,3
+Allemagne::F141,51.89315068493151,f,Favorable,8.279260780287474,False,Allemagne,Allemagne_decouverte,False,40-59,F141,Allemagne::F141,,,,,2
+Allemagne::F142,64.13150684931507,m,Intermediate,34.03696098562629,False,Allemagne,Allemagne_decouverte,False,>=60,F142,Allemagne::F142,,,,,4
+Allemagne::F150,41.89589041095891,f,Favorable,30.32443531827515,False,Allemagne,Allemagne_decouverte,False,40-59,F150,Allemagne::F150,,,,,3
+Allemagne::F151,72.63835616438357,f,Intermediate,9.00205338809035,True,Allemagne,Allemagne_decouverte,False,>=60,F151,Allemagne::F151,,,,,2
+Allemagne::F154,62.98904109589041,m,Favorable,13.50308008213552,True,Allemagne,Allemagne_decouverte,False,>=60,F154,Allemagne::F154,,,,,3
+Allemagne::F155,50.40547945205479,f,Adverse,29.89733059548255,False,Allemagne,Allemagne_decouverte,False,40-59,F155,Allemagne::F155,,,,,3
+Allemagne::F157,41.50684931506849,f,Favorable,29.5687885010267,False,Allemagne,Allemagne_decouverte,False,40-59,F157,Allemagne::F157,,,,,1
+Allemagne::F158,40.78630136986301,m,Favorable,28.97741273100616,False,Allemagne,Allemagne_decouverte,False,40-59,F158,Allemagne::F158,,,,,5
+Allemagne::F156,55.34520547945206,m,Favorable,27.49897330595483,False,Allemagne,Allemagne_decouverte,False,40-59,F156,Allemagne::F156,,,,,3
+Allemagne::F161,73.85753424657534,f,Intermediate,2.956878850102669,True,Allemagne,Allemagne_decouverte,False,>=60,F161,Allemagne::F161,,,,,1
+Allemagne::F139,50.32054794520548,f,Intermediate,34.62833675564682,False,Allemagne,Allemagne_decouverte,False,40-59,F139,Allemagne::F139,,,,,1
+Allemagne::F174,18.63835616438356,f,Favorable,13.79876796714579,False,Allemagne,Allemagne_decouverte,False,<40,F174,Allemagne::F174,,,,,4
+Allemagne::F168,33.39452054794521,m,Adverse,20.10677618069815,False,Allemagne,Allemagne_decouverte,False,<40,F168,Allemagne::F168,,,,,1
+Allemagne::F167,50.93150684931507,f,Intermediate,20.27104722792608,False,Allemagne,Allemagne_decouverte,False,40-59,F167,Allemagne::F167,,,,,2
+Allemagne::F134,70.21095890410959,f,Intermediate,29.93018480492813,False,Allemagne,Allemagne_decouverte,False,>=60,F134,Allemagne::F134,,,,,4
+Allemagne::F107,66.36164383561643,m,Favorable,55.42505133470226,False,Allemagne,Allemagne_decouverte,False,>=60,F107,Allemagne::F107,,,,,5
+Allemagne::F20,22.01917808219178,m,Intermediate,9.232032854209445,True,Allemagne,Allemagne_decouverte,False,<40,F20,Allemagne::F20,,,,,2
+Allemagne::F70,27.39178082191781,m,Favorable,57.29774127310061,False,Allemagne,Allemagne_decouverte,False,<40,F70,Allemagne::F70,,,,,2
+Allemagne::F178,63.91232876712328,m,Intermediate,5.749486652977413,False,Allemagne,Allemagne_decouverte,False,>=60,F178,Allemagne::F178,,,,,1
+Allemagne::F173,75.56712328767124,m,Adverse,4.205338809034908,True,Allemagne,Allemagne_decouverte,False,>=60,F173,Allemagne::F173,,,,,4
+Allemagne::F159,57.84931506849315,f,Favorable,25.92197125256674,False,Allemagne,Allemagne_decouverte,False,40-59,F159,Allemagne::F159,,,,,1
+Allemagne::F172,69.43835616438356,f,Intermediate,1.44558521560575,True,Allemagne,Allemagne_decouverte,False,>=60,F172,Allemagne::F172,,,,,2
+Allemagne::F160,59.03013698630137,f,Adverse,25.19917864476386,False,Allemagne,Allemagne_decouverte,False,40-59,F160,Allemagne::F160,,,,,5
+Allemagne::F66,55.27945205479452,f,Intermediate,1.379876796714579,True,Allemagne,Allemagne_decouverte,False,40-59,F66,Allemagne::F66,,,,,3
+Allemagne::F163,64.58356164383562,m,Intermediate,12.64887063655031,True,Allemagne,Allemagne_decouverte,False,>=60,F163,Allemagne::F163,,,,,5
+Allemagne::F171,60.43287671232877,m,Intermediate,4.895277207392197,True,Allemagne,Allemagne_decouverte,False,>=60,F171,Allemagne::F171,,,,,5
+Allemagne::F26,76.33698630136986,m,Favorable,9.100616016427105,False,Allemagne,Allemagne_decouverte,False,>=60,F26,Allemagne::F26,,,,,1
+Allemagne::F22,65.35616438356165,m,Intermediate,43.26899383983573,False,Allemagne,Allemagne_decouverte,False,>=60,F22,Allemagne::F22,,,,,1
+Allemagne::F176,35.55616438356164,f,Adverse,8.410677618069816,False,Allemagne,Allemagne_decouverte,False,<40,F176,Allemagne::F176,,,,,1
+Allemagne::F170,74.28767123287672,f,Adverse,18.56262833675565,False,Allemagne,Allemagne_decouverte,False,>=60,F170,Allemagne::F170,,,,,3
+Allemagne::F60,49.99452054794521,m,Intermediate,65.3141683778234,False,Allemagne,Allemagne_decouverte,False,40-59,F60,Allemagne::F60,,,,,4
+Allemagne::F149,64.32602739726028,m,Adverse,8.870636550308008,True,Allemagne,Allemagne_decouverte,False,>=60,F149,Allemagne::F149,,,,,5
+Allemagne::F177,28.19178082191781,f,Intermediate,5.683778234086242,False,Allemagne,Allemagne_decouverte,False,<40,F177,Allemagne::F177,,,,,4
+Allemagne::F140,60.73150684931507,m,Favorable,34.46406570841889,False,Allemagne,Allemagne_decouverte,False,>=60,F140,Allemagne::F140,,,,,5
+Allemagne::F169,67.01917808219179,m,Intermediate,18.59548254620123,False,Allemagne,Allemagne_decouverte,False,>=60,F169,Allemagne::F169,,,,,5
+Allemagne::F99,39.85753424657534,m,Intermediate,5.552361396303901,False,Allemagne,Allemagne_decouverte,False,<40,F99,Allemagne::F99,,,,,5
+Allemagne::F54,66.97534246575343,m,Intermediate,4.139630390143737,True,Allemagne,Allemagne_decouverte,False,>=60,F54,Allemagne::F54,,,,,1
+Allemagne::F109,68.17808219178082,m,Favorable,45.60164271047228,False,Allemagne,Allemagne_decouverte,False,>=60,F109,Allemagne::F109,,,,,3
+Allemagne::F179,58.39178082191781,m,Favorable,4.960985626283367,False,Allemagne,Allemagne_decouverte,False,40-59,F179,Allemagne::F179,,,,,4
+Allemagne::F175,45.2027397260274,m,Intermediate,11.89322381930185,False,Allemagne,Allemagne_decouverte,False,40-59,F175,Allemagne::F175,,,,,4
+Allemagne::F53,58.18630136986302,m,Favorable,2.299794661190965,True,Allemagne,Allemagne_decouverte,False,40-59,F53,Allemagne::F53,,,,,3
+Allemagne::F75,27.11232876712329,m,Adverse,75.1047227926078,False,Allemagne,Allemagne_decouverte,False,<40,F75,Allemagne::F75,,,,,2
+Allemagne::F74,59.16712328767123,f,Adverse,6.406570841889117,True,Allemagne,Allemagne_decouverte,False,40-59,F74,Allemagne::F74,,,,,4
+Allemagne::F76,53.60273972602739,m,Favorable,9.856262833675565,True,Allemagne,Allemagne_decouverte,False,40-59,F76,Allemagne::F76,,,,,4
+Allemagne::F37,45.15890410958904,m,Favorable,8.24640657084189,False,Allemagne,Allemagne_decouverte,False,40-59,F37,Allemagne::F37,,,,,3
+Allemagne::F77,52.56438356164384,m,Favorable,17.28131416837782,True,Allemagne,Allemagne_decouverte,False,40-59,F77,Allemagne::F77,,,,,5
+Allemagne::F78,58.85479452054795,m,Adverse,14.19301848049281,False,Allemagne,Allemagne_decouverte,False,40-59,F78,Allemagne::F78,,,,,3
+Allemagne::F13,43.50958904109589,m,Intermediate,18.39835728952772,True,Allemagne,Allemagne_decouverte,False,40-59,F13,Allemagne::F13,,,,,2
+Allemagne::F89,54.66301369863014,m,Favorable,56.4435318275154,False,Allemagne,Allemagne_decouverte,False,40-59,F89,Allemagne::F89,,,,,3
+Allemagne::F90,75.55890410958904,f,Intermediate,11.26899383983573,True,Allemagne,Allemagne_decouverte,False,>=60,F90,Allemagne::F90,,,,,5
+Allemagne::F91,22.63835616438356,m,Favorable,55.52361396303901,False,Allemagne,Allemagne_decouverte,False,<40,F91,Allemagne::F91,,,,,2
+Allemagne::F93,63.71780821917808,m,Intermediate,62.2258726899384,False,Allemagne,Allemagne_decouverte,False,>=60,F93,Allemagne::F93,,,,,4
+Allemagne::F42,66.76438356164384,m,Intermediate,23.26078028747433,True,Allemagne,Allemagne_decouverte,False,>=60,F42,Allemagne::F42,,,,,5
+Allemagne::F95,58.61095890410959,m,Adverse,44.71457905544148,True,Allemagne,Allemagne_decouverte,False,40-59,F95,Allemagne::F95,,,,,2
+Allemagne::F16,29.73972602739726,f,Intermediate,61.43737166324436,False,Allemagne,Allemagne_decouverte,False,<40,F16,Allemagne::F16,,,,,3
+Allemagne::F98,63.25205479452055,m,Favorable,57.9876796714579,False,Allemagne,Allemagne_decouverte,False,>=60,F98,Allemagne::F98,,,,,1
+Allemagne::F25,64.22191780821917,f,Intermediate,51.08829568788501,False,Allemagne,Allemagne_decouverte,False,>=60,F25,Allemagne::F25,,,,,4
+Allemagne::F24,45.07397260273972,f,Favorable,56.34496919917864,False,Allemagne,Allemagne_decouverte,False,40-59,F24,Allemagne::F24,,,,,3
+Allemagne::F96,56.23287671232877,m,Adverse,7.457905544147844,True,Allemagne,Allemagne_decouverte,False,40-59,F96,Allemagne::F96,,,,,3
+Allemagne::F100,44.38904109589041,f,Adverse,7.359342915811088,True,Allemagne,Allemagne_decouverte,False,40-59,F100,Allemagne::F100,,,,,2
+Allemagne::F97,65.13424657534246,f,Adverse,1.708418891170431,False,Allemagne,Allemagne_decouverte,False,>=60,F97,Allemagne::F97,,,,,2
+Allemagne::F86,67.12876712328767,f,Intermediate,39.98357289527721,False,Allemagne,Allemagne_decouverte,False,>=60,F86,Allemagne::F86,,,,,5
+Allemagne::F129,74.81643835616438,m,Intermediate,41.26488706365503,False,Allemagne,Allemagne_decouverte,False,>=60,F129,Allemagne::F129,,,,,3
+Allemagne::F122,42.2,m,Adverse,12.55030800821355,True,Allemagne,Allemagne_decouverte,False,40-59,F122,Allemagne::F122,,,,,2
+Allemagne::F132,60.31232876712329,m,Intermediate,31.7700205338809,False,Allemagne,Allemagne_decouverte,False,>=60,F132,Allemagne::F132,,,,,2
+Allemagne::F30,76.25205479452055,f,Favorable,4.698151950718686,False,Allemagne,Allemagne_decouverte,False,>=60,F30,Allemagne::F30,,,,,1
+Allemagne::F17,58.03013698630137,m,Adverse,6.537987679671458,True,Allemagne,Allemagne_decouverte,False,40-59,F17,Allemagne::F17,,,,,4
+Allemagne::F88,21.02739726027397,f,Favorable,67.84394250513347,False,Allemagne,Allemagne_decouverte,False,<40,F88,Allemagne::F88,,,,,1
+Allemagne::F10,70.69315068493151,m,Favorable,55.49075975359343,True,Allemagne,Allemagne_decouverte,False,>=60,F10,Allemagne::F10,,,,,4
+Allemagne::F79,46.1945205479452,f,Favorable,44.84599589322382,True,Allemagne,Allemagne_decouverte,False,40-59,F79,Allemagne::F79,,,,,3
+Allemagne::F68,49.50410958904109,f,Adverse,79.37577002053388,False,Allemagne,Allemagne_decouverte,False,40-59,F68,Allemagne::F68,,,,,2
+Allemagne::F71,28.9041095890411,f,Intermediate,79.50718685831622,False,Allemagne,Allemagne_decouverte,False,<40,F71,Allemagne::F71,,,,,4
+Allemagne::F6,41.03013698630137,f,Adverse,55.19507186858316,True,Allemagne,Allemagne_decouverte,False,40-59,F6,Allemagne::F6,,,,,4
+Allemagne::F57,58.54794520547945,f,Adverse,14.8829568788501,True,Allemagne,Allemagne_decouverte,False,40-59,F57,Allemagne::F57,,,,,3
+Allemagne::F49,62.82739726027398,f,Favorable,63.27720739219713,False,Allemagne,Allemagne_decouverte,False,>=60,F49,Allemagne::F49,,,,,2
+Allemagne::F69,65.23287671232876,f,Favorable,19.21971252566735,True,Allemagne,Allemagne_decouverte,False,>=60,F69,Allemagne::F69,,,,,5
+Allemagne::F44,59.21917808219178,f,Adverse,15.27720739219713,True,Allemagne,Allemagne_decouverte,False,40-59,F44,Allemagne::F44,,,,,3
+Allemagne::F8,68.89041095890411,f,Favorable,82.39835728952772,False,Allemagne,Allemagne_decouverte,False,>=60,F8,Allemagne::F8,,,,,3
+Allemagne::F58,73.13150684931507,f,Favorable,87.32648870636551,False,Allemagne,Allemagne_decouverte,False,>=60,F58,Allemagne::F58,,,,,3
+Allemagne::F45,61.63835616438356,f,Intermediate,2.135523613963039,True,Allemagne,Allemagne_decouverte,False,>=60,F45,Allemagne::F45,,,,,4
+Allemagne::F33,55.32602739726028,m,Favorable,78.58726899383984,False,Allemagne,Allemagne_decouverte,False,40-59,F33,Allemagne::F33,,,,,1
+Allemagne::F5,65.95890410958904,m,Adverse,7.227926078028747,True,Allemagne,Allemagne_decouverte,False,>=60,F5,Allemagne::F5,,,,,1
+Allemagne::F55,72.98082191780821,f,Intermediate,0.6242299794661191,True,Allemagne,Allemagne_decouverte,False,>=60,F55,Allemagne::F55,,,,,3
+Allemagne::F50,66.14794520547945,m,Adverse,13.24024640657084,True,Allemagne,Allemagne_decouverte,False,>=60,F50,Allemagne::F50,,,,,1
+Allemagne::F46,68.04383561643836,m,Intermediate,5.979466119096509,True,Allemagne,Allemagne_decouverte,False,>=60,F46,Allemagne::F46,,,,,3
+Allemagne::F1,61.01095890410959,f,Intermediate,10.31622176591376,True,Allemagne,Allemagne_decouverte,False,>=60,F1,Allemagne::F1,,,,,4
+Allemagne::F12,34.27945205479452,m,Favorable,86.47227926078028,False,Allemagne,Allemagne_decouverte,False,<40,F12,Allemagne::F12,,,,,4
+Allemagne::F56,70.82465753424657,m,Adverse,3.515400410677618,True,Allemagne,Allemagne_decouverte,False,>=60,F56,Allemagne::F56,,,,,2
+Allemagne::F15,56.63287671232877,f,Intermediate,75.40041067761807,False,Allemagne,Allemagne_decouverte,False,40-59,F15,Allemagne::F15,,,,,1
+Allemagne::F72,52.82739726027398,f,Favorable,63.50718685831622,False,Allemagne,Allemagne_decouverte,False,40-59,F72,Allemagne::F72,,,,,1
+Allemagne::F2,68.27671232876712,m,Adverse,6.176591375770021,True,Allemagne,Allemagne_decouverte,False,>=60,F2,Allemagne::F2,,,,,2
+Allemagne::F61,64.13698630136986,f,Intermediate,5.092402464065708,True,Allemagne,Allemagne_decouverte,False,>=60,F61,Allemagne::F61,,,,,4
+Allemagne::F43,65.5041095890411,m,Intermediate,54.4394250513347,False,Allemagne,Allemagne_decouverte,False,>=60,F43,Allemagne::F43,,,,,4
+Allemagne::F34,39.96164383561644,m,Favorable,73.10061601642711,False,Allemagne,Allemagne_decouverte,False,<40,F34,Allemagne::F34,,,,,4
+Allemagne::F63,58.66849315068493,m,Favorable,84.69815195071868,False,Allemagne,Allemagne_decouverte,False,40-59,F63,Allemagne::F63,,,,,2
+Allemagne::F62,39.76164383561644,m,Intermediate,20.46817248459959,True,Allemagne,Allemagne_decouverte,False,<40,F62,Allemagne::F62,,,,,3
+Allemagne::F52,69.13424657534246,f,Intermediate,1.544147843942505,True,Allemagne,Allemagne_decouverte,False,>=60,F52,Allemagne::F52,,,,,5
+Allemagne::F67,38.39452054794521,f,Intermediate,1.544147843942505,False,Allemagne,Allemagne_decouverte,False,<40,F67,Allemagne::F67,,,,,2
+Allemagne::F73,62.45479452054794,f,Intermediate,18.59548254620123,True,Allemagne,Allemagne_decouverte,False,>=60,F73,Allemagne::F73,,,,,2
+Allemagne::F28,27.13972602739726,m,Favorable,91.26899383983573,False,Allemagne,Allemagne_decouverte,False,<40,F28,Allemagne::F28,,,,,3
+Allemagne::F64,72.68219178082192,m,Intermediate,0.1642710472279261,True,Allemagne,Allemagne_decouverte,False,>=60,F64,Allemagne::F64,,,,,3
+Allemagne::F11,57.50958904109589,m,Favorable,0.9527720739219713,True,Allemagne,Allemagne_decouverte,False,40-59,F11,Allemagne::F11,,,,,4
+Allemagne::F47,51.73150684931507,m,Intermediate,92.09034907597535,False,Allemagne,Allemagne_decouverte,False,40-59,F47,Allemagne::F47,,,,,4
+Allemagne::F92,38.97260273972603,m,Intermediate,62.42299794661191,False,Allemagne,Allemagne_decouverte,False,<40,F92,Allemagne::F92,,,,,4
+Allemagne::F48,54.13972602739726,f,Favorable,19.58110882956879,True,Allemagne,Allemagne_decouverte,False,40-59,F48,Allemagne::F48,,,,,5
+Allemagne::F23,67.84383561643835,m,Favorable,4.763860369609857,True,Allemagne,Allemagne_decouverte,False,>=60,F23,Allemagne::F23,,,,,1
+Allemagne::F84,56.12328767123287,m,Intermediate,10.02053388090349,True,Allemagne,Allemagne_decouverte,False,40-59,F84,Allemagne::F84,,,,,2
+Allemagne::F80,77.17534246575343,f,Favorable,66.36550308008214,False,Allemagne,Allemagne_decouverte,False,>=60,F80,Allemagne::F80,,,,,4
+Allemagne::F83,55.8054794520548,m,Favorable,9.13347022587269,False,Allemagne,Allemagne_decouverte,False,40-59,F83,Allemagne::F83,,,,,5
+Allemagne::F81,69.62739726027397,f,Adverse,65.93839835728953,False,Allemagne,Allemagne_decouverte,False,>=60,F81,Allemagne::F81,,,,,5
+Allemagne::F82,62.92876712328767,m,Intermediate,69.09240246406571,False,Allemagne,Allemagne_decouverte,False,>=60,F82,Allemagne::F82,,,,,4
+Allemagne::F181,53.24657534246575,m,Favorable,92.12320328542094,False,Allemagne,Allemagne_decouverte,False,40-59,F181,Allemagne::F181,,,,,4
+Allemagne::F87,53.47397260273973,m,Intermediate,29.93018480492813,True,Allemagne,Allemagne_decouverte,False,40-59,F87,Allemagne::F87,,,,,2
+Allemagne::F21,59.90684931506849,m,Intermediate,16.26283367556468,True,Allemagne,Allemagne_decouverte,False,40-59,F21,Allemagne::F21,,,,,5
+Allemagne::F180,60.82465753424658,m,Intermediate,32.59137577002053,True,Allemagne,Allemagne_decouverte,False,>=60,F180,Allemagne::F180,,,,,4
+Allemagne::F85,74.07397260273973,m,Adverse,26.4476386036961,True,Allemagne,Allemagne_decouverte,False,>=60,F85,Allemagne::F85,,,,,1
+Allemagne::F31,39.23561643835617,m,Intermediate,78.6858316221766,False,Allemagne,Allemagne_decouverte,False,<40,F31,Allemagne::F31,,,,,2
+Allemagne::AML1,48.0,m,Favorable,0.164365548980934,True,Allemagne,Allemagne_validation,False,40-59,AML1,Allemagne::AML1,,,,,5
+Allemagne::AML10,36.0,m,Favorable,7.4293228139382,True,Allemagne,Allemagne_validation,False,<40,AML10,Allemagne::AML10,,,,,1
+Allemagne::AML11,60.0,f,Favorable,124.753451676529,False,Allemagne,Allemagne_validation,False,>=60,AML11,Allemagne::AML11,,,,,1
+Allemagne::AML12,39.0,m,Favorable,135.700197238659,False,Allemagne,Allemagne_validation,False,<40,AML12,Allemagne::AML12,,,,,4
+Allemagne::AML14,41.0,m,Favorable,130.276134122288,False,Allemagne,Allemagne_validation,False,40-59,AML14,Allemagne::AML14,,,,,2
+Allemagne::AML15,30.0,f,Favorable,127.383300460224,False,Allemagne,Allemagne_validation,False,<40,AML15,Allemagne::AML15,,,,,1
+Allemagne::AML16,54.0,m,Favorable,161.143984220907,False,Allemagne,Allemagne_validation,False,40-59,AML16,Allemagne::AML16,,,,,1
+Allemagne::AML17,41.0,f,Favorable,15.7133464825773,True,Allemagne,Allemagne_validation,False,40-59,AML17,Allemagne::AML17,,,,,2
+Allemagne::AML18,22.0,f,Favorable,22.5180802103879,True,Allemagne,Allemagne_validation,False,<40,AML18,Allemagne::AML18,,,,,2
+Allemagne::AML19,41.0,m,Favorable,7.13346482577252,False,Allemagne,Allemagne_validation,False,40-59,AML19,Allemagne::AML19,,,,,3
+Allemagne::AML2,53.0,m,Favorable,5.98290598290598,True,Allemagne,Allemagne_validation,False,40-59,AML2,Allemagne::AML2,,,,,2
+Allemagne::AML20,35.0,m,Favorable,138.7902695595,False,Allemagne,Allemagne_validation,False,<40,AML20,Allemagne::AML20,,,,,4
+Allemagne::AML21,53.0,f,Favorable,5.52268244575937,True,Allemagne,Allemagne_validation,False,40-59,AML21,Allemagne::AML21,,,,,1
+Allemagne::AML22,45.0,m,Favorable,94.8060486522025,False,Allemagne,Allemagne_validation,False,40-59,AML22,Allemagne::AML22,,,,,4
+Allemagne::AML23,44.0,f,Favorable,32.5443786982248,False,Allemagne,Allemagne_validation,False,40-59,AML23,Allemagne::AML23,,,,,5
+Allemagne::AML24,52.0,m,Favorable,56.0815253122945,False,Allemagne,Allemagne_validation,False,40-59,AML24,Allemagne::AML24,,,,,4
+Allemagne::AML25,23.0,m,Favorable,138.494411571335,False,Allemagne,Allemagne_validation,False,<40,AML25,Allemagne::AML25,,,,,1
+Allemagne::AML26,34.0,f,Favorable,141.485864562788,False,Allemagne,Allemagne_validation,False,<40,AML26,Allemagne::AML26,,,,,3
+Allemagne::AML27,44.0,m,Favorable,121.170282708744,False,Allemagne,Allemagne_validation,False,40-59,AML27,Allemagne::AML27,,,,,3
+Allemagne::AML28,26.0,f,Favorable,167.455621301775,False,Allemagne,Allemagne_validation,False,<40,AML28,Allemagne::AML28,,,,,3
+Allemagne::AML29,67.0,m,Favorable,5.81854043392505,False,Allemagne,Allemagne_validation,False,>=60,AML29,Allemagne::AML29,,,,,5
+Allemagne::AML3,28.0,m,Favorable,26.8902038132807,True,Allemagne,Allemagne_validation,False,<40,AML3,Allemagne::AML3,,,,,3
+Allemagne::AML30,68.0,m,Favorable,12.5575279421433,True,Allemagne,Allemagne_validation,False,>=60,AML30,Allemagne::AML30,,,,,5
+Allemagne::AML31,52.0,m,Intermediate,9.00723208415516,True,Allemagne,Allemagne_validation,False,40-59,AML31,Allemagne::AML31,,,,,3
+Allemagne::AML32,55.0,f,Intermediate,7.33070348454964,True,Allemagne,Allemagne_validation,False,40-59,AML32,Allemagne::AML32,,,,,5
+Allemagne::AML33,44.0,m,Intermediate,4.79947403024326,True,Allemagne,Allemagne_validation,False,40-59,AML33,Allemagne::AML33,,,,,5
+Allemagne::AML34,65.0,f,Favorable,89.7435897435897,False,Allemagne,Allemagne_validation,False,>=60,AML34,Allemagne::AML34,,,,,2
+Allemagne::AML35,60.0,m,Intermediate,8.21827744904668,True,Allemagne,Allemagne_validation,False,>=60,AML35,Allemagne::AML35,,,,,5
+Allemagne::AML36,55.0,f,Intermediate,6.11439842209073,True,Allemagne,Allemagne_validation,False,40-59,AML36,Allemagne::AML36,,,,,4
+Allemagne::AML37,61.0,f,Intermediate,11.0782380013149,True,Allemagne,Allemagne_validation,False,>=60,AML37,Allemagne::AML37,,,,,2
+Allemagne::AML38,77.0,m,Favorable,20.1512163050625,True,Allemagne,Allemagne_validation,False,>=60,AML38,Allemagne::AML38,,,,,4
+Allemagne::AML39,24.0,m,Intermediate,61.6370808678501,False,Allemagne,Allemagne_validation,False,<40,AML39,Allemagne::AML39,,,,,1
+Allemagne::AML4,46.0,f,Favorable,86.2919132149901,False,Allemagne,Allemagne_validation,False,40-59,AML4,Allemagne::AML4,,,,,2
+Allemagne::AML40,35.0,f,Intermediate,115.253122945431,False,Allemagne,Allemagne_validation,False,<40,AML40,Allemagne::AML40,,,,,2
+Allemagne::AML41,66.0,f,Intermediate,75.180802103879,False,Allemagne,Allemagne_validation,False,>=60,AML41,Allemagne::AML41,,,,,5
+Allemagne::AML42,69.0,f,Favorable,66.9296515450362,True,Allemagne,Allemagne_validation,False,>=60,AML42,Allemagne::AML42,,,,,1
+Allemagne::AML43,28.0,m,Intermediate,23.9316239316239,True,Allemagne,Allemagne_validation,False,<40,AML43,Allemagne::AML43,,,,,2
+Allemagne::AML44,74.0,f,Intermediate,36.4891518737673,True,Allemagne,Allemagne_validation,False,>=60,AML44,Allemagne::AML44,,,,,5
+Allemagne::AML45,41.0,m,Intermediate,106.738987508218,False,Allemagne,Allemagne_validation,False,40-59,AML45,Allemagne::AML45,,,,,4
+Allemagne::AML46,67.0,m,Intermediate,34.8126232741617,False,Allemagne,Allemagne_validation,False,>=60,AML46,Allemagne::AML46,,,,,1
+Allemagne::AML47,44.0,m,Intermediate,8.84286653517423,True,Allemagne,Allemagne_validation,False,40-59,AML47,Allemagne::AML47,,,,,3
+Allemagne::AML48,50.0,f,Missing,102.629848783695,False,Allemagne,Allemagne_validation,False,40-59,AML48,Allemagne::AML48,,,,,3
+Allemagne::AML5,54.0,f,Favorable,88.7902695595003,False,Allemagne,Allemagne_validation,False,40-59,AML5,Allemagne::AML5,,,,,4
+Allemagne::AML50,69.0,f,Favorable,9.50032873109796,True,Allemagne,Allemagne_validation,False,>=60,AML50,Allemagne::AML50,,,,,2
+Allemagne::AML51,78.0,f,Favorable,46.9099276791584,False,Allemagne,Allemagne_validation,False,>=60,AML51,Allemagne::AML51,,,,,4
+Allemagne::AML52,63.0,m,Favorable,65.6147271531887,False,Allemagne,Allemagne_validation,False,>=60,AML52,Allemagne::AML52,,,,,5
+Allemagne::AML53,75.0,m,Favorable,12.1630506245891,True,Allemagne,Allemagne_validation,False,>=60,AML53,Allemagne::AML53,,,,,4
+Allemagne::AML54,46.0,m,Favorable,0.164365548980934,True,Allemagne,Allemagne_validation,False,40-59,AML54,Allemagne::AML54,,,,,3
+Allemagne::AML55,42.0,m,Favorable,85.7659434582511,False,Allemagne,Allemagne_validation,False,40-59,AML55,Allemagne::AML55,,,,,2
+Allemagne::AML56,33.0,m,Intermediate,13.379355687048,True,Allemagne,Allemagne_validation,False,<40,AML56,Allemagne::AML56,,,,,3
+Allemagne::AML57,54.0,f,Intermediate,98.7508218277449,False,Allemagne,Allemagne_validation,False,40-59,AML57,Allemagne::AML57,,,,,5
+Allemagne::AML58,48.0,f,Intermediate,96.6140696909928,False,Allemagne,Allemagne_validation,False,40-59,AML58,Allemagne::AML58,,,,,2
+Allemagne::AML59,36.0,m,Favorable,131.755424063116,False,Allemagne,Allemagne_validation,False,<40,AML59,Allemagne::AML59,,,,,1
+Allemagne::AML6,46.0,m,Favorable,0.164365548980934,True,Allemagne,Allemagne_validation,False,40-59,AML6,Allemagne::AML6,,,,,1
+Allemagne::AML60,42.0,f,Intermediate,96.2195923734385,True,Allemagne,Allemagne_validation,False,40-59,AML60,Allemagne::AML60,,,,,4
+Allemagne::AML61,48.0,m,Favorable,126.528599605523,False,Allemagne,Allemagne_validation,False,40-59,AML61,Allemagne::AML61,,,,,2
+Allemagne::AML62,52.0,m,Favorable,2.92570677186062,True,Allemagne,Allemagne_validation,False,40-59,AML62,Allemagne::AML62,,,,,1
+Allemagne::AML63,30.0,f,Favorable,144.017094017094,False,Allemagne,Allemagne_validation,False,<40,AML63,Allemagne::AML63,,,,,5
+Allemagne::AML64,23.0,f,Favorable,7.59368836291913,False,Allemagne,Allemagne_validation,False,<40,AML64,Allemagne::AML64,,,,,4
+Allemagne::AML65,32.0,f,Favorable,102.103879026956,False,Allemagne,Allemagne_validation,False,<40,AML65,Allemagne::AML65,,,,,5
+Allemagne::AML66,46.0,f,Intermediate,106.903353057199,False,Allemagne,Allemagne_validation,False,40-59,AML66,Allemagne::AML66,,,,,4
+Allemagne::AML67,17.0,f,Favorable,153.813280736358,False,Allemagne,Allemagne_validation,False,<40,AML67,Allemagne::AML67,,,,,3
+Allemagne::AML68,46.0,f,Favorable,52.9257067718606,False,Allemagne,Allemagne_validation,False,40-59,AML68,Allemagne::AML68,,,,,3
+Allemagne::AML69,41.0,f,Intermediate,112.557527942143,False,Allemagne,Allemagne_validation,False,40-59,AML69,Allemagne::AML69,,,,,1
+Allemagne::AML7,48.0,m,Favorable,30.0460223537147,True,Allemagne,Allemagne_validation,False,40-59,AML7,Allemagne::AML7,,,,,4
+Allemagne::AML70,54.0,f,Favorable,87.3438527284681,False,Allemagne,Allemagne_validation,False,40-59,AML70,Allemagne::AML70,,,,,2
+Allemagne::AML71,27.0,m,Favorable,152.005259697567,False,Allemagne,Allemagne_validation,False,<40,AML71,Allemagne::AML71,,,,,5
+Allemagne::AML72,51.0,m,Favorable,146.153846153846,False,Allemagne,Allemagne_validation,False,40-59,AML72,Allemagne::AML72,,,,,2
+Allemagne::AML73,75.0,f,Intermediate,12.0644312952005,True,Allemagne,Allemagne_validation,False,>=60,AML73,Allemagne::AML73,,,,,1
+Allemagne::AML74,54.0,m,Intermediate,149.178172255095,False,Allemagne,Allemagne_validation,False,40-59,AML74,Allemagne::AML74,,,,,5
+Allemagne::AML75,67.0,f,Intermediate,132.642998027613,False,Allemagne,Allemagne_validation,False,>=60,AML75,Allemagne::AML75,,,,,1
+Allemagne::AML76,36.0,m,Intermediate,3.61604207758054,True,Allemagne,Allemagne_validation,False,<40,AML76,Allemagne::AML76,,,,,3
+Allemagne::AML77,38.0,m,Intermediate,19.5266272189349,True,Allemagne,Allemagne_validation,False,<40,AML77,Allemagne::AML77,,,,,3
+Allemagne::AML8,53.0,m,Favorable,59.5332018408941,True,Allemagne,Allemagne_validation,False,40-59,AML8,Allemagne::AML8,,,,,4
+Allemagne::AML9,37.0,m,Favorable,81.689677843524,False,Allemagne,Allemagne_validation,False,<40,AML9,Allemagne::AML9,,,,,3
+Chine::T001,18.0,f,Favorable,39.49075975359343,False,Chine,Chine,False,<40,T001,Chine::T001,,,,,1
+Chine::T002,55.0,f,Intermediate,40.64065708418891,False,Chine,Chine,False,40-59,T002,Chine::T002,,,,,2
+Chine::T003,40.0,m,Favorable,42.90759753593429,False,Chine,Chine,False,40-59,T003,Chine::T003,,,,,3
+Chine::T004,56.0,f,Favorable,41.659137577002056,False,Chine,Chine,False,40-59,T004,Chine::T004,,,,,4
+Chine::T006,16.0,m,Favorable,44.18891170431211,False,Chine,Chine,False,<40,T006,Chine::T006,,,,,1
+Chine::T007,50.0,m,Adverse,7.359342915811088,True,Chine,Chine,False,40-59,T007,Chine::T007,,,,,4
+Chine::T008,64.0,f,Adverse,10.57905544147844,True,Chine,Chine,False,>=60,T008,Chine::T008,,,,,3
+Chine::T009,55.0,m,Favorable,33.74127310061601,False,Chine,Chine,False,40-59,T009,Chine::T009,,,,,5
+Chine::T010,77.0,f,Adverse,0.1971252566735113,True,Chine,Chine,False,>=60,T010,Chine::T010,,,,,2
+Chine::T011,34.0,f,Adverse,43.794661190965094,False,Chine,Chine,False,<40,T011,Chine::T011,,,,,1
+Chine::T012,58.0,f,Intermediate,23.917864476386036,False,Chine,Chine,False,40-59,T012,Chine::T012,,,,,1
+Chine::T013,38.0,m,Favorable,43.860369609856264,False,Chine,Chine,False,<40,T013,Chine::T013,,,,,4
+Chine::T014,53.0,m,Favorable,4.1067761806981515,True,Chine,Chine,False,40-59,T014,Chine::T014,,,,,4
+Chine::T015,17.0,f,Favorable,43.1047227926078,False,Chine,Chine,False,<40,T015,Chine::T015,,,,,1
+Chine::T016,62.0,m,Intermediate,27.104722792607802,True,Chine,Chine,False,>=60,T016,Chine::T016,,,,,4
+Chine::T017,57.0,f,Adverse,0.2299794661190965,True,Chine,Chine,False,40-59,T017,Chine::T017,,,,,5
+Chine::T018,22.0,f,Adverse,17.905544147843944,True,Chine,Chine,False,<40,T018,Chine::T018,,,,,4
+Chine::T019,33.0,f,Intermediate,8.016427104722792,True,Chine,Chine,False,<40,T019,Chine::T019,,,,,3
+Chine::T020,58.0,f,Adverse,22.80082135523614,True,Chine,Chine,False,40-59,T020,Chine::T020,,,,,1
+Chine::T021,55.0,m,Intermediate,17.741273100616016,True,Chine,Chine,False,40-59,T021,Chine::T021,,,,,2
+Chine::T022,35.0,m,Favorable,42.677618069815196,False,Chine,Chine,False,<40,T022,Chine::T022,,,,,3
+Chine::T023,50.0,f,Intermediate,31.080082135523615,True,Chine,Chine,False,40-59,T023,Chine::T023,,,,,2
+Chine::T212,39.0,m,Favorable,42.119096509240244,False,Chine,Chine,False,<40,T212,Chine::T212,,,,,1
+Chine::T025,72.0,m,Adverse,4.402464065708419,True,Chine,Chine,False,>=60,T025,Chine::T025,,,,,2
+Chine::T029,66.0,f,Adverse,31.638603696098563,True,Chine,Chine,False,>=60,T029,Chine::T029,,,,,1
+Chine::T030,39.0,f,Intermediate,42.08624229979466,False,Chine,Chine,False,<40,T030,Chine::T030,,,,,1
+Chine::T031,16.0,m,Adverse,41.921971252566735,False,Chine,Chine,False,<40,T031,Chine::T031,,,,,3
+Chine::T032,55.0,m,Favorable,39.983572895277206,False,Chine,Chine,False,40-59,T032,Chine::T032,,,,,5
+Chine::T033,41.0,m,Favorable,41.59342915811088,False,Chine,Chine,False,40-59,T033,Chine::T033,,,,,4
+Chine::T035,64.0,m,Adverse,0.09856262833675565,True,Chine,Chine,False,>=60,T035,Chine::T035,,,,,1
+Chine::T037,33.0,m,Favorable,22.308008213552363,False,Chine,Chine,False,<40,T037,Chine::T037,,,,,5
+Chine::T038,55.0,m,Adverse,27.40041067761807,True,Chine,Chine,False,40-59,T038,Chine::T038,,,,,3
+Chine::T039,55.0,m,Favorable,40.60780287474333,False,Chine,Chine,False,40-59,T039,Chine::T039,,,,,1
+Chine::T040,65.0,m,Adverse,7.983572895277208,True,Chine,Chine,False,>=60,T040,Chine::T040,,,,,3
+Chine::T041,72.0,f,Adverse,6.7351129363449695,True,Chine,Chine,False,>=60,T041,Chine::T041,,,,,2
+Chine::T042,57.0,m,Adverse,1.9383983572895278,True,Chine,Chine,False,40-59,T042,Chine::T042,,,,,5
+Chine::T043,44.0,f,Adverse,33.74127310061601,True,Chine,Chine,False,40-59,T043,Chine::T043,,,,,2
+Chine::T045,49.0,f,Favorable,14.850102669404517,True,Chine,Chine,False,40-59,T045,Chine::T045,,,,,3
+Chine::T046,76.0,m,Adverse,14.685831622176591,True,Chine,Chine,False,>=60,T046,Chine::T046,,,,,5
+Chine::T047,55.0,f,Favorable,39.72073921971253,False,Chine,Chine,False,40-59,T047,Chine::T047,,,,,3
+Chine::T048,38.0,f,Favorable,38.899383983572896,False,Chine,Chine,False,<40,T048,Chine::T048,,,,,3
+Chine::T049,39.0,f,Intermediate,10.020533880903491,True,Chine,Chine,False,<40,T049,Chine::T049,,,,,4
+Chine::T050,22.0,f,Favorable,33.80698151950719,False,Chine,Chine,False,<40,T050,Chine::T050,,,,,1
+Chine::T051,63.0,f,Intermediate,33.67556468172484,False,Chine,Chine,False,>=60,T051,Chine::T051,,,,,4
+Chine::T052,26.0,m,Adverse,38.47227926078029,False,Chine,Chine,False,<40,T052,Chine::T052,,,,,4
+Chine::T053,42.0,f,Adverse,32.95277207392197,False,Chine,Chine,False,40-59,T053,Chine::T053,,,,,4
+Chine::T054,73.0,m,Adverse,6.308008213552362,True,Chine,Chine,False,>=60,T054,Chine::T054,,,,,3
+Chine::T055,69.0,m,Adverse,0.4271047227926078,True,Chine,Chine,False,>=60,T055,Chine::T055,,,,,5
+Chine::T056,25.0,f,Adverse,37.256673511293634,False,Chine,Chine,False,<40,T056,Chine::T056,,,,,4
+Chine::T057,59.0,m,Adverse,11.071868583162217,True,Chine,Chine,False,40-59,T057,Chine::T057,,,,,5
+Chine::T058,55.0,f,Favorable,4.566735112936345,True,Chine,Chine,False,40-59,T058,Chine::T058,,,,,5
+Chine::T059,38.0,f,Intermediate,37.223819301848046,False,Chine,Chine,False,<40,T059,Chine::T059,,,,,2
+Chine::T060,62.0,m,Favorable,1.0184804928131417,True,Chine,Chine,False,>=60,T060,Chine::T060,,,,,3
+Chine::T061,56.0,m,Adverse,4.1067761806981515,True,Chine,Chine,False,40-59,T061,Chine::T061,,,,,3
+Chine::T062,51.0,f,Adverse,8.837782340862423,True,Chine,Chine,False,40-59,T062,Chine::T062,,,,,1
+Chine::T063,71.0,m,Favorable,5.223819301848049,True,Chine,Chine,False,>=60,T063,Chine::T063,,,,,4
+Chine::T064,45.0,f,Intermediate,31.080082135523615,False,Chine,Chine,False,40-59,T064,Chine::T064,,,,,2
+Chine::T065,57.0,m,Favorable,31.60574948665298,False,Chine,Chine,False,40-59,T065,Chine::T065,,,,,5
+Chine::T066,16.0,m,Favorable,7.523613963039014,True,Chine,Chine,False,<40,T066,Chine::T066,,,,,1
+Chine::T067,32.0,m,Favorable,36.271047227926076,False,Chine,Chine,False,<40,T067,Chine::T067,,,,,5
+Chine::T068,56.0,f,Favorable,30.915811088295687,False,Chine,Chine,False,40-59,T068,Chine::T068,,,,,2
+Chine::T069,22.0,f,Favorable,2.891170431211499,False,Chine,Chine,False,<40,T069,Chine::T069,,,,,5
+Chine::T070,20.0,f,Intermediate,22.93223819301848,False,Chine,Chine,False,<40,T070,Chine::T070,,,,,5
+Chine::T071,65.0,m,Favorable,32.2299794661191,False,Chine,Chine,False,>=60,T071,Chine::T071,,,,,1
+Chine::T072,60.0,m,Adverse,0.7227926078028748,True,Chine,Chine,False,>=60,T072,Chine::T072,,,,,3
+Chine::T073,51.0,m,Adverse,35.81108829568789,False,Chine,Chine,False,40-59,T073,Chine::T073,,,,,5
+Chine::T074,36.0,f,Adverse,11.46611909650924,True,Chine,Chine,False,<40,T074,Chine::T074,,,,,4
+Chine::T075,29.0,m,Adverse,11.006160164271048,True,Chine,Chine,False,<40,T075,Chine::T075,,,,,5
+Chine::T076,33.0,m,Adverse,12.813141683778234,True,Chine,Chine,False,<40,T076,Chine::T076,,,,,4
+Chine::T077,47.0,f,Intermediate,35.186858316221766,False,Chine,Chine,False,40-59,T077,Chine::T077,,,,,5
+Chine::T078,71.0,f,Favorable,34.168377823408626,False,Chine,Chine,False,>=60,T078,Chine::T078,,,,,2
+Chine::T079,58.0,f,Adverse,0.8870636550308009,True,Chine,Chine,False,40-59,T079,Chine::T079,,,,,4
+Chine::T104,74.0,m,Adverse,2.102669404517454,True,Chine,Chine,False,>=60,T104,Chine::T104,,,,,4
+Chine::T105,33.0,f,Favorable,32.85420944558521,False,Chine,Chine,False,<40,T105,Chine::T105,,,,,1
+Chine::T106,62.0,f,Favorable,30.390143737166323,False,Chine,Chine,False,>=60,T106,Chine::T106,,,,,4
+Chine::T107,64.0,m,Favorable,33.347022587268995,False,Chine,Chine,False,>=60,T107,Chine::T107,,,,,2
+Chine::T108,39.0,f,Intermediate,1.4455852156057496,False,Chine,Chine,False,<40,T108,Chine::T108,,,,,3
+Chine::T109,54.0,m,Intermediate,16.8870636550308,True,Chine,Chine,False,40-59,T109,Chine::T109,,,,,1
+Chine::T110,26.0,f,Favorable,13.305954825462011,False,Chine,Chine,False,<40,T110,Chine::T110,,,,,4
+Chine::T112,57.0,f,Adverse,28.024640657084188,False,Chine,Chine,False,40-59,T112,Chine::T112,,,,,3
+Chine::T113,15.0,m,Adverse,18.95687885010267,False,Chine,Chine,False,<40,T113,Chine::T113,,,,,3
+Chine::T114,46.0,m,Favorable,31.17864476386037,False,Chine,Chine,False,40-59,T114,Chine::T114,,,,,4
+Chine::T115,34.0,f,Adverse,21.97946611909651,True,Chine,Chine,False,<40,T115,Chine::T115,,,,,3
+Chine::T205,40.0,m,Adverse,9.560574948665298,True,Chine,Chine,False,40-59,T205,Chine::T205,,,,,4
+Chine::T116,37.0,f,Adverse,11.958932238193018,True,Chine,Chine,False,<40,T116,Chine::T116,,,,,2
+Chine::T117,50.0,f,Intermediate,0.2299794661190965,True,Chine,Chine,False,40-59,T117,Chine::T117,,,,,5
+Chine::T118,26.0,m,Adverse,28.451745379876797,False,Chine,Chine,False,<40,T118,Chine::T118,,,,,1
+Chine::T119,69.0,m,Adverse,0.7885010266940452,True,Chine,Chine,False,>=60,T119,Chine::T119,,,,,1
+Chine::T121,35.0,m,Favorable,30.258726899383984,False,Chine,Chine,False,<40,T121,Chine::T121,,,,,4
+Chine::T122,41.0,f,Adverse,17.117043121149898,True,Chine,Chine,False,40-59,T122,Chine::T122,,,,,1
+Chine::T123,66.0,m,Adverse,1.215605749486653,True,Chine,Chine,False,>=60,T123,Chine::T123,,,,,3
+Chine::T124,54.0,m,Intermediate,5.158110882956879,True,Chine,Chine,False,40-59,T124,Chine::T124,,,,,1
+Chine::T125,49.0,f,Favorable,29.9958932238193,False,Chine,Chine,False,40-59,T125,Chine::T125,,,,,4
+Chine::T126,18.0,m,Adverse,14.948665297741274,True,Chine,Chine,False,<40,T126,Chine::T126,,,,,1
+Chine::T219,50.0,f,Favorable,31.770020533880903,False,Chine,Chine,False,40-59,T219,Chine::T219,,,,,5
+Chine::T128,48.0,f,Adverse,9.659137577002053,True,Chine,Chine,False,40-59,T128,Chine::T128,,,,,2
+Chine::T129,43.0,m,Intermediate,29.930184804928132,False,Chine,Chine,False,40-59,T129,Chine::T129,,,,,5
+Chine::T130,58.0,m,Adverse,13.240246406570842,True,Chine,Chine,False,40-59,T130,Chine::T130,,,,,2
+Chine::T220,52.0,f,Intermediate,29.634496919917865,False,Chine,Chine,False,40-59,T220,Chine::T220,,,,,5
+Chine::T132,18.0,f,Adverse,28.747433264887064,False,Chine,Chine,False,<40,T132,Chine::T132,,,,,3
+Chine::T133,26.0,m,Adverse,16.985626283367555,True,Chine,Chine,False,<40,T133,Chine::T133,,,,,4
+Chine::T221,46.0,f,Favorable,27.236139630390145,False,Chine,Chine,False,40-59,T221,Chine::T221,,,,,3
+Chine::T135,55.0,f,Favorable,20.303901437371664,True,Chine,Chine,False,40-59,T135,Chine::T135,,,,,3
+Chine::T136,47.0,m,Intermediate,6.176591375770021,True,Chine,Chine,False,40-59,T136,Chine::T136,,,,,5
+Chine::T137,70.0,f,Favorable,13.207392197125257,True,Chine,Chine,False,>=60,T137,Chine::T137,,,,,3
+Chine::T138,32.0,f,Adverse,29.27310061601643,False,Chine,Chine,False,<40,T138,Chine::T138,,,,,4
+Chine::T139,38.0,m,Favorable,29.1088295687885,False,Chine,Chine,False,<40,T139,Chine::T139,,,,,5
+Chine::T140,69.0,m,Intermediate,29.141683778234086,False,Chine,Chine,False,>=60,T140,Chine::T140,,,,,3
+Chine::T141,37.0,f,Intermediate,28.91170431211499,False,Chine,Chine,False,<40,T141,Chine::T141,,,,,3
+Chine::T142,21.0,m,Intermediate,7.917864476386037,True,Chine,Chine,False,<40,T142,Chine::T142,,,,,5
+Chine::T143,63.0,m,Adverse,0.3942505133470226,True,Chine,Chine,False,>=60,T143,Chine::T143,,,,,5
+Chine::T144,49.0,f,Adverse,28.583162217659137,False,Chine,Chine,False,40-59,T144,Chine::T144,,,,,1
+Chine::T145,57.0,f,Adverse,3.909650924024641,True,Chine,Chine,False,40-59,T145,Chine::T145,,,,,1
+Chine::T146,30.0,m,Adverse,0.6570841889117043,True,Chine,Chine,False,<40,T146,Chine::T146,,,,,1
+Chine::T147,74.0,m,Adverse,18.20123203285421,False,Chine,Chine,False,>=60,T147,Chine::T147,,,,,3
+Chine::T148,30.0,f,Intermediate,28.61601642710472,False,Chine,Chine,False,<40,T148,Chine::T148,,,,,4
+Chine::T149,61.0,m,Intermediate,28.71457905544148,False,Chine,Chine,False,>=60,T149,Chine::T149,,,,,2
+Chine::T150,68.0,f,Favorable,27.170431211498972,False,Chine,Chine,False,>=60,T150,Chine::T150,,,,,4
+Chine::T151,57.0,f,Intermediate,28.550308008213552,False,Chine,Chine,False,40-59,T151,Chine::T151,,,,,2
+Chine::T153,37.0,m,Favorable,28.123203285420946,False,Chine,Chine,False,<40,T153,Chine::T153,,,,,4
+Chine::T154,33.0,m,Adverse,28.386036960985628,False,Chine,Chine,False,<40,T154,Chine::T154,,,,,1
+Chine::T155,34.0,m,Adverse,1.051334702258727,False,Chine,Chine,False,<40,T155,Chine::T155,,,,,3
+Chine::T156,55.0,m,Adverse,7.5893223819301845,False,Chine,Chine,False,40-59,T156,Chine::T156,,,,,1
+Chine::T157,57.0,m,Adverse,1.1827515400410678,True,Chine,Chine,False,40-59,T157,Chine::T157,,,,,3
+Chine::T158,53.0,f,Adverse,28.057494866529773,False,Chine,Chine,False,40-59,T158,Chine::T158,,,,,5
+Chine::T159,29.0,m,Favorable,16.722792607802873,False,Chine,Chine,False,<40,T159,Chine::T159,,,,,4
+Chine::T160,71.0,f,Favorable,27.89322381930185,False,Chine,Chine,False,>=60,T160,Chine::T160,,,,,4
+Chine::T161,63.0,m,Intermediate,0.919917864476386,True,Chine,Chine,False,>=60,T161,Chine::T161,,,,,4
+Chine::T162,30.0,f,Favorable,26.217659137577,False,Chine,Chine,False,<40,T162,Chine::T162,,,,,1
+Chine::T163,65.0,m,Favorable,9.88911704312115,True,Chine,Chine,False,>=60,T163,Chine::T163,,,,,4
+Chine::T164,42.0,m,Adverse,37.84804928131417,False,Chine,Chine,False,40-59,T164,Chine::T164,,,,,4
+Chine::T165,24.0,f,Favorable,69.19096509240246,False,Chine,Chine,False,<40,T165,Chine::T165,,,,,1
+Chine::T224,66.0,m,Favorable,38.57084188911704,False,Chine,Chine,False,>=60,T224,Chine::T224,,,,,4
+Chine::T226,63.0,m,Intermediate,27.630390143737166,False,Chine,Chine,False,>=60,T226,Chine::T226,,,,,1
+Chine::T227,47.0,m,Favorable,27.59753593429158,False,Chine,Chine,False,40-59,T227,Chine::T227,,,,,3
+Chine::T228,50.0,m,Favorable,17.478439425051334,False,Chine,Chine,False,40-59,T228,Chine::T228,,,,,4
+Chine::T229,44.0,m,Adverse,19.055441478439427,True,Chine,Chine,False,40-59,T229,Chine::T229,,,,,2
+Chine::T230,32.0,f,Favorable,25.00205338809035,False,Chine,Chine,False,<40,T230,Chine::T230,,,,,1
+Chine::T231,35.0,f,Adverse,20.566735112936346,False,Chine,Chine,False,<40,T231,Chine::T231,,,,,3
+Chine::T232,68.0,f,Favorable,17.215605749486652,True,Chine,Chine,False,>=60,T232,Chine::T232,,,,,2
+Chine::T234,56.0,m,Adverse,12.944558521560575,True,Chine,Chine,False,40-59,T234,Chine::T234,,,,,5
+Chine::T235,56.0,f,Favorable,4.7967145790554415,True,Chine,Chine,False,40-59,T235,Chine::T235,,,,,5
+Chine::T236,62.0,m,Adverse,23.852156057494867,False,Chine,Chine,False,>=60,T236,Chine::T236,,,,,2
+Chine::T237,64.0,m,Adverse,23.49075975359343,True,Chine,Chine,False,>=60,T237,Chine::T237,,,,,2
+Chine::T238,71.0,f,Intermediate,0.5913757700205339,True,Chine,Chine,False,>=60,T238,Chine::T238,,,,,4
+Chine::T239,38.0,f,Favorable,21.35523613963039,False,Chine,Chine,False,<40,T239,Chine::T239,,,,,5
+Chine::T240,51.0,f,Adverse,26.579055441478438,False,Chine,Chine,False,40-59,T240,Chine::T240,,,,,2
+Chine::T241,31.0,m,Adverse,26.480492813141684,False,Chine,Chine,False,<40,T241,Chine::T241,,,,,2
+Chine::T242,30.0,m,Intermediate,26.414784394250514,False,Chine,Chine,False,<40,T242,Chine::T242,,,,,3
+Chine::T244,64.0,f,Intermediate,14.850102669404517,True,Chine,Chine,False,>=60,T244,Chine::T244,,,,,1
+Chine::T246,48.0,m,Adverse,19.515400410677618,False,Chine,Chine,False,40-59,T246,Chine::T246,,,,,2
+Chine::T245,80.0,m,Adverse,6.209445585215605,True,Chine,Chine,False,>=60,T245,Chine::T245,,,,,4
+Chine::T247,62.0,m,Adverse,2.726899383983573,True,Chine,Chine,False,>=60,T247,Chine::T247,,,,,2
+Chine::T248,37.0,f,Adverse,22.11088295687885,True,Chine,Chine,False,<40,T248,Chine::T248,,,,,3
+Chine::T250,66.0,m,Adverse,9.724845995893224,True,Chine,Chine,False,>=60,T250,Chine::T250,,,,,3
+Chine::T251,57.0,f,Adverse,1.1170431211498972,False,Chine,Chine,False,40-59,T251,Chine::T251,,,,,3
+Chine::T252,70.0,m,Favorable,14.850102669404517,False,Chine,Chine,False,>=60,T252,Chine::T252,,,,,5
+Chine::T253,47.0,f,Adverse,23.753593429158112,False,Chine,Chine,False,40-59,T253,Chine::T253,,,,,2
+Chine::T256,30.0,f,Intermediate,24.804928131416837,False,Chine,Chine,False,<40,T256,Chine::T256,,,,,4
+Chine::T257,57.0,m,Adverse,25.26488706365503,False,Chine,Chine,False,40-59,T257,Chine::T257,,,,,2
+Chine::T259,70.0,m,Adverse,5.848049281314168,True,Chine,Chine,False,>=60,T259,Chine::T259,,,,,5
+Chine::T261,41.0,m,Favorable,20.59958932238193,False,Chine,Chine,False,40-59,T261,Chine::T261,,,,,3
+Chine::T262,67.0,f,Intermediate,0.1971252566735113,True,Chine,Chine,False,>=60,T262,Chine::T262,,,,,1
+Chine::T263,34.0,m,Adverse,23.95071868583162,False,Chine,Chine,False,<40,T263,Chine::T263,,,,,5
+Chine::T264,50.0,f,Intermediate,5.9137577002053385,True,Chine,Chine,False,40-59,T264,Chine::T264,,,,,2
+Chine::T265,58.0,f,Adverse,9.494866529774127,True,Chine,Chine,False,40-59,T265,Chine::T265,,,,,2
+Chine::T267,68.0,f,Adverse,15.145790554414784,True,Chine,Chine,False,>=60,T267,Chine::T267,,,,,5
+Chine::T269,62.0,m,Adverse,31.211498973305954,False,Chine,Chine,False,>=60,T269,Chine::T269,,,,,3
+Chine::T270,47.0,f,Adverse,6.7351129363449695,True,Chine,Chine,False,40-59,T270,Chine::T270,,,,,1
+Chine::T271,34.0,m,Adverse,21.09240246406571,False,Chine,Chine,False,<40,T271,Chine::T271,,,,,4
+Chine::T272,56.0,m,Favorable,7.096509240246407,True,Chine,Chine,False,40-59,T272,Chine::T272,,,,,1
+Chine::T273,61.0,m,Intermediate,20.632443531827516,False,Chine,Chine,False,>=60,T273,Chine::T273,,,,,4
+Chine::T274,65.0,m,Intermediate,0.75564681724846,True,Chine,Chine,False,>=60,T274,Chine::T274,,,,,4
+Chine::T277,30.0,m,Intermediate,23.030800821355236,False,Chine,Chine,False,<40,T277,Chine::T277,,,,,4
+Chine::T275,60.0,m,Adverse,11.40041067761807,True,Chine,Chine,False,>=60,T275,Chine::T275,,,,,3
+Chine::T276,41.0,f,Intermediate,6.406570841889117,True,Chine,Chine,False,40-59,T276,Chine::T276,,,,,1
+Chine::T278,70.0,m,Favorable,26.119096509240247,False,Chine,Chine,False,>=60,T278,Chine::T278,,,,,5
+Chine::T279,51.0,f,Favorable,17.018480492813143,False,Chine,Chine,False,40-59,T279,Chine::T279,,,,,4
+Chine::T281,61.0,f,Favorable,15.901437371663244,False,Chine,Chine,False,>=60,T281,Chine::T281,,,,,4
+Chine::T282,56.0,m,Favorable,18.102669404517453,False,Chine,Chine,False,40-59,T282,Chine::T282,,,,,5
+Chine::T283,57.0,m,Adverse,18.069815195071868,True,Chine,Chine,False,40-59,T283,Chine::T283,,,,,2
+Chine::T284,46.0,m,Favorable,21.848049281314168,False,Chine,Chine,False,40-59,T284,Chine::T284,,,,,1
+Chine::T280,51.0,f,Favorable,19.745379876796715,False,Chine,Chine,False,40-59,T280,Chine::T280,,,,,1
+Chine::T286,54.0,f,Favorable,20.468172484599588,False,Chine,Chine,False,40-59,T286,Chine::T286,,,,,2
+Chine::T288,65.0,m,Favorable,0.6899383983572895,True,Chine,Chine,False,>=60,T288,Chine::T288,,,,,3
+Chine::T289,51.0,m,Favorable,22.04517453798768,False,Chine,Chine,False,40-59,T289,Chine::T289,,,,,3
+Chine::T290,65.0,m,Favorable,4.271047227926078,True,Chine,Chine,False,>=60,T290,Chine::T290,,,,,3
+Chine::T292,60.0,m,Favorable,21.026694045174537,False,Chine,Chine,False,>=60,T292,Chine::T292,,,,,5
+Chine::T294,40.0,f,Adverse,21.683778234086244,False,Chine,Chine,False,40-59,T294,Chine::T294,,,,,2
+Chine::T295,68.0,m,Favorable,3.2197125256673513,True,Chine,Chine,False,>=60,T295,Chine::T295,,,,,3
+Chine::T296,57.0,m,Intermediate,21.453798767967147,True,Chine,Chine,False,40-59,T296,Chine::T296,,,,,3
+Chine::T297,75.0,m,Adverse,1.9712525667351128,True,Chine,Chine,False,>=60,T297,Chine::T297,,,,,2
+Chine::T298,46.0,f,Intermediate,16.49281314168378,False,Chine,Chine,False,40-59,T298,Chine::T298,,,,,5
+Chine::T300,55.0,m,Favorable,22.143737166324435,False,Chine,Chine,False,40-59,T300,Chine::T300,,,,,4
+Chine::T303,54.0,m,Intermediate,21.683778234086244,False,Chine,Chine,False,40-59,T303,Chine::T303,,,,,1
+Chine::T304,70.0,f,Intermediate,19.08829568788501,False,Chine,Chine,False,>=60,T304,Chine::T304,,,,,5
+Chine::T305,26.0,m,Adverse,19.08829568788501,False,Chine,Chine,False,<40,T305,Chine::T305,,,,,2
+Chine::T306,68.0,f,Favorable,3.0882956878850103,True,Chine,Chine,False,>=60,T306,Chine::T306,,,,,5
+Chine::T307,44.0,f,Favorable,9.297741273100616,False,Chine,Chine,False,40-59,T307,Chine::T307,,,,,4
+Chine::T308,55.0,f,Favorable,17.7741273100616,False,Chine,Chine,False,40-59,T308,Chine::T308,,,,,2
+Chine::T309,56.0,f,Adverse,13.568788501026694,False,Chine,Chine,False,40-59,T309,Chine::T309,,,,,1
+Chine::T311,26.0,m,Adverse,18.365503080082135,False,Chine,Chine,False,<40,T311,Chine::T311,,,,,1
+Chine::T312,45.0,f,Adverse,20.008213552361397,False,Chine,Chine,False,40-59,T312,Chine::T312,,,,,3
+Chine::T313,58.0,f,Favorable,18.989733059548254,False,Chine,Chine,False,40-59,T313,Chine::T313,,,,,2
+Chine::T315,36.0,f,Intermediate,16.62422997946612,False,Chine,Chine,False,<40,T315,Chine::T315,,,,,2
+Chine::T310,55.0,f,Adverse,17.642710472279262,False,Chine,Chine,False,40-59,T310,Chine::T310,,,,,3
+Chine::T316,28.0,f,Intermediate,19.71252566735113,False,Chine,Chine,False,<40,T316,Chine::T316,,,,,1
+Chine::T317,25.0,m,Favorable,19.7782340862423,False,Chine,Chine,False,<40,T317,Chine::T317,,,,,1
+Chine::T318,45.0,m,Intermediate,18.39835728952772,False,Chine,Chine,False,40-59,T318,Chine::T318,,,,,2
+Chine::T319,26.0,m,Favorable,6.505133470225872,False,Chine,Chine,False,<40,T319,Chine::T319,,,,,5
+Chine::T320,31.0,f,Adverse,17.83983572895277,False,Chine,Chine,False,<40,T320,Chine::T320,,,,,4
+Chine::T321,58.0,f,Intermediate,18.628336755646817,False,Chine,Chine,False,40-59,T321,Chine::T321,,,,,4
+Chine::T322,32.0,m,Favorable,17.83983572895277,False,Chine,Chine,False,<40,T322,Chine::T322,,,,,3
+Chine::T323,71.0,f,Favorable,6.833675564681725,True,Chine,Chine,False,>=60,T323,Chine::T323,,,,,4
+Chine::T209,65.0,m,Intermediate,12.714579055441478,True,Chine,Chine,False,>=60,T209,Chine::T209,,,,,4
+Chine::T201,54.0,m,Favorable,17.084188911704313,False,Chine,Chine,False,40-59,T201,Chine::T201,,,,,5
+Chine::T217,44.0,m,Adverse,3.515400410677618,True,Chine,Chine,False,40-59,T217,Chine::T217,,,,,2
+Chine::T324,57.0,f,Intermediate,19.515400410677618,False,Chine,Chine,False,40-59,T324,Chine::T324,,,,,5
+Chine::T325,40.0,m,Intermediate,13.963039014373717,False,Chine,Chine,False,40-59,T325,Chine::T325,,,,,4
+Chine::T327,28.0,f,Favorable,19.08829568788501,False,Chine,Chine,False,<40,T327,Chine::T327,,,,,1
+Chine::T328,68.0,f,Adverse,29.9958932238193,False,Chine,Chine,False,>=60,T328,Chine::T328,,,,,3
+Chine::T329,47.0,f,Adverse,19.186858316221766,False,Chine,Chine,False,40-59,T329,Chine::T329,,,,,1
+Chine::T330,47.0,f,Intermediate,16.164271047227928,False,Chine,Chine,False,40-59,T330,Chine::T330,,,,,1
+Chine::T331,28.0,m,Intermediate,18.858316221765914,False,Chine,Chine,False,<40,T331,Chine::T331,,,,,5
+Chine::T334,61.0,f,Favorable,17.57700205338809,False,Chine,Chine,False,>=60,T334,Chine::T334,,,,,1
+Chine::T333,21.0,m,Favorable,17.37987679671458,False,Chine,Chine,False,<40,T333,Chine::T333,,,,,4
+Chine::T332,41.0,m,Intermediate,12.123203285420944,False,Chine,Chine,False,40-59,T332,Chine::T332,,,,,3
+Chine::T335,38.0,f,Adverse,18.694045174537987,False,Chine,Chine,False,<40,T335,Chine::T335,,,,,3
+Chine::T336,47.0,f,Favorable,14.882956878850102,False,Chine,Chine,False,40-59,T336,Chine::T336,,,,,4
+Chine::T337,55.0,f,Adverse,13.240246406570842,True,Chine,Chine,False,40-59,T337,Chine::T337,,,,,5
+Chine::T338,19.0,f,Favorable,14.784394250513348,False,Chine,Chine,False,<40,T338,Chine::T338,,,,,5
+Chine::T340,62.0,m,Intermediate,17.347022587268995,False,Chine,Chine,False,>=60,T340,Chine::T340,,,,,5
+Chine::T339,43.0,m,Favorable,17.084188911704313,True,Chine,Chine,False,40-59,T339,Chine::T339,,,,,5
+Chine::T343,26.0,m,Favorable,18.595482546201232,False,Chine,Chine,False,<40,T343,Chine::T343,,,,,2
+Chine::T344,29.0,m,Favorable,11.728952772073923,False,Chine,Chine,False,<40,T344,Chine::T344,,,,,4
+Chine::T342,67.0,m,Intermediate,4.468172484599589,True,Chine,Chine,False,>=60,T342,Chine::T342,,,,,3
+Chine::T346,16.0,f,Adverse,18.168377823408623,False,Chine,Chine,False,<40,T346,Chine::T346,,,,,1
+Chine::T345,33.0,f,Favorable,18.26694045174538,False,Chine,Chine,False,<40,T345,Chine::T345,,,,,3
+Chine::T347,54.0,m,Intermediate,18.0041067761807,False,Chine,Chine,False,40-59,T347,Chine::T347,,,,,1
+Chine::T348,57.0,f,Favorable,17.971252566735114,False,Chine,Chine,False,40-59,T348,Chine::T348,,,,,2
+Chine::T349,77.0,f,Favorable,21.22381930184805,False,Chine,Chine,False,>=60,T349,Chine::T349,,,,,2
+Chine::T351,70.0,m,Adverse,14.521560574948666,True,Chine,Chine,False,>=60,T351,Chine::T351,,,,,5
+Chine::T354,46.0,m,Favorable,17.70841889117043,False,Chine,Chine,False,40-59,T354,Chine::T354,,,,,4
+Chine::T355,61.0,f,Intermediate,6.373716632443532,True,Chine,Chine,False,>=60,T355,Chine::T355,,,,,2
+Chine::T357,17.0,m,Favorable,11.827515400410677,False,Chine,Chine,False,<40,T357,Chine::T357,,,,,2
+Chine::T359,55.0,f,Intermediate,17.281314168377822,False,Chine,Chine,False,40-59,T359,Chine::T359,,,,,2
+Chine::T360,66.0,f,Adverse,28.188911704312115,False,Chine,Chine,False,>=60,T360,Chine::T360,,,,,4
+Chine::T361,18.0,m,Favorable,7.326488706365503,True,Chine,Chine,False,<40,T361,Chine::T361,,,,,5
+Chine::T362,46.0,f,Favorable,3.6139630390143735,True,Chine,Chine,False,40-59,T362,Chine::T362,,,,,3
+Chine::T363,54.0,m,Favorable,12.845995893223819,False,Chine,Chine,False,40-59,T363,Chine::T363,,,,,3
+Chine::T365,65.0,m,Intermediate,17.741273100616016,True,Chine,Chine,False,>=60,T365,Chine::T365,,,,,5
+Chine::T364,47.0,f,Adverse,0.6899383983572895,True,Chine,Chine,False,40-59,T364,Chine::T364,,,,,4
+Chine::T366,25.0,m,Intermediate,16.75564681724846,False,Chine,Chine,False,<40,T366,Chine::T366,,,,,5
+Chine::T369,53.0,f,Adverse,13.568788501026694,False,Chine,Chine,False,40-59,T369,Chine::T369,,,,,2
+Chine::T370,37.0,m,Adverse,6.899383983572895,True,Chine,Chine,False,<40,T370,Chine::T370,,,,,1
+Chine::T371,51.0,f,Favorable,18.529774127310063,False,Chine,Chine,False,40-59,T371,Chine::T371,,,,,4
+Chine::T372,62.0,m,Adverse,13.831622176591376,True,Chine,Chine,False,>=60,T372,Chine::T372,,,,,2
+Chine::T373,45.0,f,Favorable,12.714579055441478,False,Chine,Chine,False,40-59,T373,Chine::T373,,,,,2
+Chine::T374,52.0,m,Adverse,15.178644763860369,False,Chine,Chine,False,40-59,T374,Chine::T374,,,,,1
+Chine::T375,65.0,m,Adverse,19.515400410677618,False,Chine,Chine,False,>=60,T375,Chine::T375,,,,,1
+Chine::T378,15.0,m,Adverse,15.868583162217659,True,Chine,Chine,False,<40,T378,Chine::T378,,,,,3
+Chine::T379,60.0,f,Adverse,18.39835728952772,False,Chine,Chine,False,>=60,T379,Chine::T379,,,,,3
+Chine::T381,35.0,f,Intermediate,13.897330595482547,False,Chine,Chine,False,<40,T381,Chine::T381,,,,,3
+Chine::T380,50.0,m,Intermediate,7.096509240246407,True,Chine,Chine,False,40-59,T380,Chine::T380,,,,,1
+Chine::T382,39.0,f,Adverse,1.6098562628336757,False,Chine,Chine,False,<40,T382,Chine::T382,,,,,2
+Chine::T384,25.0,m,Adverse,13.568788501026694,False,Chine,Chine,False,<40,T384,Chine::T384,,,,,1
+Chine::T385,49.0,m,Adverse,5.585215605749487,False,Chine,Chine,False,40-59,T385,Chine::T385,,,,,5
+Chine::T383,32.0,m,Favorable,13.995893223819301,False,Chine,Chine,False,<40,T383,Chine::T383,,,,,3
+Chine::T387,25.0,f,Favorable,15.1129363449692,False,Chine,Chine,False,<40,T387,Chine::T387,,,,,3
+Chine::T388,67.0,f,Favorable,7.293634496919918,True,Chine,Chine,False,>=60,T388,Chine::T388,,,,,1
+Chine::T391,37.0,m,Favorable,13.043121149897331,False,Chine,Chine,False,<40,T391,Chine::T391,,,,,5
+Chine::T392,58.0,m,Adverse,12.91170431211499,False,Chine,Chine,False,40-59,T392,Chine::T392,,,,,3
+Chine::T389,74.0,m,Intermediate,5.946611909650924,True,Chine,Chine,False,>=60,T389,Chine::T389,,,,,3
+Chine::T393,30.0,m,Favorable,2.9897330595482545,False,Chine,Chine,False,<40,T393,Chine::T393,,,,,5
+Chine::T390,55.0,f,Favorable,14.784394250513348,False,Chine,Chine,False,40-59,T390,Chine::T390,,,,,4
+Chine::T394,54.0,m,Adverse,0.3942505133470226,True,Chine,Chine,False,40-59,T394,Chine::T394,,,,,3
+Chine::T397,27.0,m,Adverse,13.995893223819301,False,Chine,Chine,False,<40,T397,Chine::T397,,,,,4
+Chine::T396,56.0,m,Favorable,10.677618069815194,False,Chine,Chine,False,40-59,T396,Chine::T396,,,,,2
+Chine::T398,54.0,m,Intermediate,0.4928131416837782,True,Chine,Chine,False,40-59,T398,Chine::T398,,,,,1
+Chine::T399,24.0,f,Intermediate,13.075975359342916,False,Chine,Chine,False,<40,T399,Chine::T399,,,,,4
+Chine::T400,67.0,m,Adverse,1.675564681724846,True,Chine,Chine,False,>=60,T400,Chine::T400,,,,,1
+Chine::T403,24.0,f,Favorable,10.874743326488707,False,Chine,Chine,False,<40,T403,Chine::T403,,,,,2
+Chine::T401,16.0,m,Favorable,5.388090349075975,True,Chine,Chine,False,<40,T401,Chine::T401,,,,,1
+Chine::T402,51.0,f,Favorable,13.897330595482547,False,Chine,Chine,False,40-59,T402,Chine::T402,,,,,5
+Chine::T406,36.0,f,Intermediate,9.560574948665298,True,Chine,Chine,False,<40,T406,Chine::T406,,,,,2
+Chine::T405,65.0,f,Favorable,17.05133470225873,False,Chine,Chine,False,>=60,T405,Chine::T405,,,,,5
+Chine::T407,17.0,m,Adverse,13.371663244353183,False,Chine,Chine,False,<40,T407,Chine::T407,,,,,2
+Chine::T409,76.0,m,Favorable,14.127310061601642,True,Chine,Chine,False,>=60,T409,Chine::T409,,,,,1
+Chine::T408,60.0,m,Favorable,8.706365503080082,False,Chine,Chine,False,>=60,T408,Chine::T408,,,,,4
+Chine::T410,72.0,f,Adverse,16.788501026694046,False,Chine,Chine,False,>=60,T410,Chine::T410,,,,,3
+Chine::T411,18.0,f,Favorable,13.273100616016427,False,Chine,Chine,False,<40,T411,Chine::T411,,,,,5
+Chine::T413,47.0,f,Intermediate,3.7782340862423,True,Chine,Chine,False,40-59,T413,Chine::T413,,,,,4
+Chine::T414,51.0,m,Favorable,12.02464065708419,False,Chine,Chine,False,40-59,T414,Chine::T414,,,,,1
+Chine::T415,51.0,m,Intermediate,7.195071868583162,False,Chine,Chine,False,40-59,T415,Chine::T415,,,,,3
+Chine::T416,73.0,m,Adverse,1.5770020533880904,True,Chine,Chine,False,>=60,T416,Chine::T416,,,,,4
+Chine::T417,39.0,m,Adverse,2.431211498973306,True,Chine,Chine,False,<40,T417,Chine::T417,,,,,4
+Chine::T268,67.0,m,Adverse,4.9281314168377826,True,Chine,Chine,False,>=60,T268,Chine::T268,,,,,2
+Chine::T421,42.0,f,Favorable,10.743326488706366,False,Chine,Chine,False,40-59,T421,Chine::T421,,,,,2
+Chine::T424,65.0,m,Intermediate,2.5626283367556466,True,Chine,Chine,False,>=60,T424,Chine::T424,,,,,2
+Chine::T419,69.0,m,Favorable,0.7227926078028748,True,Chine,Chine,False,>=60,T419,Chine::T419,,,,,4
+Chine::T420,40.0,f,Favorable,10.907597535934292,False,Chine,Chine,False,40-59,T420,Chine::T420,,,,,1
+Chine::T422,65.0,f,Intermediate,3.8767967145790556,False,Chine,Chine,False,>=60,T422,Chine::T422,,,,,1
+Chine::T423,49.0,m,Favorable,12.28747433264887,False,Chine,Chine,False,40-59,T423,Chine::T423,,,,,4
+Chine::T418,49.0,m,Adverse,16.13141683778234,False,Chine,Chine,False,40-59,T418,Chine::T418,,,,,2
+Chine::T024,49.0,f,Favorable,6.6036960985626285,True,Chine,Chine,False,40-59,T024,Chine::T024,,,,,5
+Chine::T026,24.0,m,Favorable,37.125256673511295,False,Chine,Chine,False,<40,T026,Chine::T026,,,,,1
+Chine::T213,61.0,m,Favorable,0.06570841889117043,True,Chine,Chine,False,>=60,T213,Chine::T213,,,,,1
+Chine::T034,51.0,m,Favorable,26.250513347022586,False,Chine,Chine,False,40-59,T034,Chine::T034,,,,,5
+Chine::T036,22.0,m,Favorable,0.4271047227926078,True,Chine,Chine,False,<40,T036,Chine::T036,,,,,2
+Chine::T167,35.0,f,Favorable,0.4928131416837782,True,Chine,Chine,False,<40,T167,Chine::T167,,,,,2
+Chine::T171,28.0,m,Favorable,63.70431211498973,False,Chine,Chine,False,<40,T171,Chine::T171,,,,,4
+Chine::T173,62.0,m,Favorable,63.27720739219713,False,Chine,Chine,False,>=60,T173,Chine::T173,,,,,1
+Chine::T174,40.0,m,Favorable,45.79876796714579,False,Chine,Chine,False,40-59,T174,Chine::T174,,,,,5
+Chine::T176,22.0,m,Favorable,61.60164271047228,False,Chine,Chine,False,<40,T176,Chine::T176,,,,,1
+Chine::T177,35.0,m,Favorable,55.950718685831625,False,Chine,Chine,False,<40,T177,Chine::T177,,,,,2
+Chine::T178,40.0,f,Favorable,60.38603696098563,False,Chine,Chine,False,40-59,T178,Chine::T178,,,,,3
+Chine::T180,50.0,m,Favorable,59.006160164271044,False,Chine,Chine,False,40-59,T180,Chine::T180,,,,,3
+Chine::T181,47.0,m,Favorable,57.3305954825462,False,Chine,Chine,False,40-59,T181,Chine::T181,,,,,5
+Chine::T182,39.0,f,Favorable,57.29774127310061,False,Chine,Chine,False,<40,T182,Chine::T182,,,,,2
+Chine::T184,48.0,m,Favorable,51.51540041067762,False,Chine,Chine,False,40-59,T184,Chine::T184,,,,,3
+Chine::T193,37.0,m,Favorable,36.92813141683778,False,Chine,Chine,False,<40,T193,Chine::T193,,,,,2
+Chine::T233,28.0,f,Favorable,0.29568788501026694,True,Chine,Chine,False,<40,T233,Chine::T233,,,,,5
+Chine::T243,28.0,f,Favorable,26.086242299794662,False,Chine,Chine,False,<40,T243,Chine::T243,,,,,2
+Chine::T260,25.0,f,Favorable,20.632443531827516,False,Chine,Chine,False,<40,T260,Chine::T260,,,,,5
+Chine::T266,62.0,m,Favorable,0.5256673511293635,True,Chine,Chine,False,>=60,T266,Chine::T266,,,,,5
+Chine::T285,67.0,m,Favorable,0.09856262833675565,True,Chine,Chine,False,>=60,T285,Chine::T285,,,,,1
+Chine::T287,57.0,m,Favorable,22.11088295687885,False,Chine,Chine,False,40-59,T287,Chine::T287,,,,,2
+Chine::T293,38.0,f,Favorable,21.71663244353183,False,Chine,Chine,False,<40,T293,Chine::T293,,,,,2
+Chine::T299,46.0,f,Favorable,18.989733059548254,False,Chine,Chine,False,40-59,T299,Chine::T299,,,,,3
+Chine::T301,46.0,f,Favorable,18.036960985626283,False,Chine,Chine,False,40-59,T301,Chine::T301,,,,,4
+Chine::T302,21.0,m,Favorable,17.05133470225873,False,Chine,Chine,False,<40,T302,Chine::T302,,,,,5
+Chine::T314,54.0,f,Favorable,18.168377823408623,False,Chine,Chine,False,40-59,T314,Chine::T314,,,,,3
+Chine::T249,36.0,m,Favorable,22.50513347022587,False,Chine,Chine,False,<40,T249,Chine::T249,,,,,5
+Chine::T255,49.0,m,Favorable,20.27104722792608,False,Chine,Chine,False,40-59,T255,Chine::T255,,,,,1
+Chine::T254,36.0,m,Favorable,0.03285420944558522,True,Chine,Chine,False,<40,T254,Chine::T254,,,,,4
+Chine::T258,42.0,f,Favorable,24.4435318275154,False,Chine,Chine,False,40-59,T258,Chine::T258,,,,,2
+Chine::T291,40.0,m,Favorable,21.5523613963039,False,Chine,Chine,False,40-59,T291,Chine::T291,,,,,1
+Chine::T211,30.0,m,Favorable,42.90759753593429,False,Chine,Chine,False,<40,T211,Chine::T211,,,,,3
+Chine::T208,31.0,m,Favorable,5.026694045174538,True,Chine,Chine,False,<40,T208,Chine::T208,,,,,5
+Chine::T210,64.0,m,Favorable,0.3613963039014374,True,Chine,Chine,False,>=60,T210,Chine::T210,,,,,2
+Chine::T214,25.0,f,Favorable,40.18069815195072,False,Chine,Chine,False,<40,T214,Chine::T214,,,,,2
+Chine::T215,39.0,f,Favorable,34.431211498973305,False,Chine,Chine,False,<40,T215,Chine::T215,,,,,5
+Chine::T216,61.0,m,Favorable,39.19507186858316,False,Chine,Chine,False,>=60,T216,Chine::T216,,,,,4
+Chine::T427,59.0,f,Favorable,34.06981519507187,False,Chine,Chine,False,40-59,T427,Chine::T427,,,,,1
+Chine::T425,26.0,m,Favorable,32.2299794661191,False,Chine,Chine,False,<40,T425,Chine::T425,,,,,3
+Chine::T426,36.0,m,Favorable,34.59548254620123,False,Chine,Chine,False,<40,T426,Chine::T426,,,,,1
+Chine::T428,28.0,f,Favorable,36.50102669404517,False,Chine,Chine,False,<40,T428,Chine::T428,,,,,3
+Chine::T429,32.0,m,Favorable,30.455852156057496,False,Chine,Chine,False,<40,T429,Chine::T429,,,,,2
+Chine::T430,65.0,f,Favorable,36.271047227926076,False,Chine,Chine,False,>=60,T430,Chine::T430,,,,,1
+Chine::T431,20.0,f,Favorable,35.87679671457906,False,Chine,Chine,False,<40,T431,Chine::T431,,,,,2
+Chine::T432,34.0,f,Favorable,30.521560574948666,False,Chine,Chine,False,<40,T432,Chine::T432,,,,,1
+Chine::T202,42.0,m,Favorable,32.03285420944559,False,Chine,Chine,False,40-59,T202,Chine::T202,,,,,3
+Chine::T203,21.0,m,Favorable,31.24435318275154,False,Chine,Chine,False,<40,T203,Chine::T203,,,,,2
+Chine::T204,45.0,f,Favorable,31.17864476386037,False,Chine,Chine,False,40-59,T204,Chine::T204,,,,,5
+Chine::T206,52.0,m,Favorable,27.137577002053387,False,Chine,Chine,False,40-59,T206,Chine::T206,,,,,3
+Chine::T207,67.0,f,Favorable,30.850102669404517,False,Chine,Chine,False,>=60,T207,Chine::T207,,,,,4
+Chine::T218,25.0,m,Favorable,0.09856262833675565,True,Chine,Chine,False,<40,T218,Chine::T218,,,,,4
+Chine::T222,51.0,m,Favorable,0.32854209445585214,True,Chine,Chine,False,40-59,T222,Chine::T222,,,,,4
+Chine::T223,30.0,m,Favorable,26.611909650924023,False,Chine,Chine,False,<40,T223,Chine::T223,,,,,4
+Chine::T225,38.0,f,Favorable,27.46611909650924,False,Chine,Chine,False,<40,T225,Chine::T225,,,,,2
+Chine::T326,69.0,f,Favorable,0.7885010266940452,True,Chine,Chine,False,>=60,T326,Chine::T326,,,,,5
+Chine::T341,20.0,f,Favorable,15.474332648870636,False,Chine,Chine,False,<40,T341,Chine::T341,,,,,5
+Chine::T350,44.0,m,Favorable,17.93839835728953,False,Chine,Chine,False,40-59,T350,Chine::T350,,,,,5
+Chine::T352,35.0,m,Favorable,17.70841889117043,False,Chine,Chine,False,<40,T352,Chine::T352,,,,,3
+Chine::T353,22.0,m,Favorable,17.806981519507186,False,Chine,Chine,False,<40,T353,Chine::T353,,,,,3
+Chine::T356,80.0,m,Favorable,17.478439425051334,False,Chine,Chine,False,>=60,T356,Chine::T356,,,,,1
+Chine::T358,48.0,m,Favorable,14.817248459958932,False,Chine,Chine,False,40-59,T358,Chine::T358,,,,,1
+Chine::T367,51.0,m,Favorable,14.55441478439425,False,Chine,Chine,False,40-59,T367,Chine::T367,,,,,2
+Chine::T368,48.0,f,Favorable,16.427104722792606,False,Chine,Chine,False,40-59,T368,Chine::T368,,,,,2
+Chine::T376,43.0,m,Favorable,14.390143737166325,False,Chine,Chine,False,40-59,T376,Chine::T376,,,,,5
+Chine::T377,41.0,f,Favorable,15.901437371663244,False,Chine,Chine,False,40-59,T377,Chine::T377,,,,,2
+Chine::T395,36.0,m,Favorable,11.071868583162217,False,Chine,Chine,False,<40,T395,Chine::T395,,,,,5
+Chine::T404,30.0,m,Favorable,10.743326488706366,False,Chine,Chine,False,<40,T404,Chine::T404,,,,,5
+Chine::T412,64.0,f,Favorable,11.071868583162217,False,Chine,Chine,False,>=60,T412,Chine::T412,,,,,3
+BeatAML::11-00503,54.0,f,Intermediate,5.9137577002053385,True,BeatAML,BeatAML,False,40-59,11-00503,BeatAML::11-00503,Bone Marrow Aspirate,,,,4
+BeatAML::11-00475,65.0,m,Intermediate,13.963039014373717,True,BeatAML,BeatAML,False,>=60,11-00475,BeatAML::11-00475,Bone Marrow Aspirate,,,,5
+BeatAML::11-00376,49.0,m,Intermediate,113.83983572895278,False,BeatAML,BeatAML,False,40-59,11-00376,BeatAML::11-00376,Bone Marrow Aspirate,,,,4
+BeatAML::11-00378,42.0,f,Intermediate,3.909650924024641,True,BeatAML,BeatAML,False,40-59,11-00378,BeatAML::11-00378,Peripheral Blood,,,,2
+BeatAML::11-00382,41.0,f,Favorable,121.69199178644764,False,BeatAML,BeatAML,False,40-59,11-00382,BeatAML::11-00382,Peripheral Blood,,,,1
+BeatAML::11-00388,49.0,f,Favorable,76.48459958932239,False,BeatAML,BeatAML,True,40-59,11-00388,BeatAML::11-00388,Bone Marrow Aspirate,,,,4
+BeatAML::11-00465,51.0,m,Favorable,118.27515400410678,False,BeatAML,BeatAML,False,40-59,11-00465,BeatAML::11-00465,Bone Marrow Aspirate,,,,1
+BeatAML::11-00466,60.0,f,Intermediate,4.041067761806982,True,BeatAML,BeatAML,False,>=60,11-00466,BeatAML::11-00466,Bone Marrow Aspirate,,,,1
+BeatAML::12-00069,71.0,m,Adverse,10.151950718685832,True,BeatAML,BeatAML,False,>=60,12-00069,BeatAML::12-00069,Peripheral Blood,,,,3
+BeatAML::13-00033,68.0,m,Adverse,19.318275154004105,True,BeatAML,BeatAML,False,>=60,13-00033,BeatAML::13-00033,Peripheral Blood,,,,1
+BeatAML::12-00123,61.0,m,Intermediate,1.0184804928131417,True,BeatAML,BeatAML,False,>=60,12-00123,BeatAML::12-00123,Leukapheresis,,,,4
+BeatAML::12-00127,53.0,m,Favorable,24.31211498973306,True,BeatAML,BeatAML,False,40-59,12-00127,BeatAML::12-00127,Leukapheresis,,,,4
+BeatAML::12-00145,36.0,m,Adverse,113.41273100616016,False,BeatAML,BeatAML,False,<40,12-00145,BeatAML::12-00145,Bone Marrow Aspirate,,,,5
+BeatAML::12-00196,60.0,f,Adverse,4.829568788501026,True,BeatAML,BeatAML,False,>=60,12-00196,BeatAML::12-00196,Leukapheresis,,,,1
+BeatAML::12-00294,72.0,m,Adverse,0.09856262833675565,True,BeatAML,BeatAML,False,>=60,12-00294,BeatAML::12-00294,Leukapheresis,,,,2
+BeatAML::12-00383,27.0,f,IntermediateOrAdverse,18.759753593429156,True,BeatAML,BeatAML,False,<40,12-00383,BeatAML::12-00383,Peripheral Blood,,,,2
+BeatAML::13-00226,83.0,f,Favorable,92.18891170431212,False,BeatAML,BeatAML,False,>=60,13-00226,BeatAML::13-00226,Bone Marrow Aspirate,,,,5
+BeatAML::13-00034,61.0,f,Adverse,0.5256673511293635,True,BeatAML,BeatAML,False,>=60,13-00034,BeatAML::13-00034,Peripheral Blood,,,,2
+BeatAML::13-00123,83.0,m,Favorable,0.29568788501026694,True,BeatAML,BeatAML,False,>=60,13-00123,BeatAML::13-00123,Peripheral Blood,,,,3
+BeatAML::13-00157,60.0,f,Favorable,92.02464065708419,False,BeatAML,BeatAML,False,>=60,13-00157,BeatAML::13-00157,Bone Marrow Aspirate,,,,3
+BeatAML::13-00186,74.0,m,Adverse,4.139630390143737,True,BeatAML,BeatAML,False,>=60,13-00186,BeatAML::13-00186,Bone Marrow Aspirate,,,,5
+BeatAML::13-00195,66.0,m,Favorable,90.54620123203286,False,BeatAML,BeatAML,False,>=60,13-00195,BeatAML::13-00195,Bone Marrow Aspirate,,,,4
+BeatAML::13-00245,8.0,m,Favorable,87.45790554414785,False,BeatAML,BeatAML,False,<40,13-00245,BeatAML::13-00245,Bone Marrow Aspirate,,,,3
+BeatAML::13-00393,52.0,m,Adverse,40.64065708418891,True,BeatAML,BeatAML,False,40-59,13-00393,BeatAML::13-00393,Bone Marrow Aspirate,,,,5
+BeatAML::13-00584,71.0,f,Adverse,10.809034907597535,True,BeatAML,BeatAML,False,>=60,13-00584,BeatAML::13-00584,Peripheral Blood,,,,5
+BeatAML::13-00602,63.0,m,Adverse,44.2217659137577,False,BeatAML,BeatAML,False,>=60,13-00602,BeatAML::13-00602,Peripheral Blood,,,,5
+BeatAML::13-00615,62.0,f,Favorable,7.852156057494867,False,BeatAML,BeatAML,True,>=60,13-00615,BeatAML::13-00615,Bone Marrow Aspirate,,,,4
+BeatAML::14-00092,63.0,f,Favorable,80.09856262833675,False,BeatAML,BeatAML,False,>=60,14-00092,BeatAML::14-00092,Bone Marrow Aspirate,,,,2
+BeatAML::14-00193,56.0,m,Favorable,13.831622176591376,True,BeatAML,BeatAML,False,40-59,14-00193,BeatAML::14-00193,Peripheral Blood,,,,3
+BeatAML::14-00240,78.0,f,Adverse,1.215605749486653,True,BeatAML,BeatAML,False,>=60,14-00240,BeatAML::14-00240,Peripheral Blood,,,,2
+BeatAML::14-00272,34.0,f,Favorable,29.371663244353183,False,BeatAML,BeatAML,False,<40,14-00272,BeatAML::14-00272,Bone Marrow Aspirate,,,,2
+BeatAML::14-00423,51.0,f,Favorable,27.564681724845997,False,BeatAML,BeatAML,False,40-59,14-00423,BeatAML::14-00423,Peripheral Blood,,,,2
+BeatAML::14-00477,47.0,m,Adverse,7.490759753593429,True,BeatAML,BeatAML,False,40-59,14-00477,BeatAML::14-00477,Peripheral Blood,,,,1
+BeatAML::14-00514,71.0,m,Adverse,1.7412731006160165,True,BeatAML,BeatAML,False,>=60,14-00514,BeatAML::14-00514,Peripheral Blood,,,,4
+BeatAML::14-00613,31.0,m,Favorable,19.548254620123203,False,BeatAML,BeatAML,True,<40,14-00613,BeatAML::14-00613,Peripheral Blood,,,,5
+BeatAML::14-00712,65.0,m,Adverse,5.190965092402464,True,BeatAML,BeatAML,False,>=60,14-00712,BeatAML::14-00712,Bone Marrow Aspirate,,,,5
+BeatAML::14-00817,53.0,m,Adverse,0.6899383983572895,False,BeatAML,BeatAML,True,40-59,14-00817,BeatAML::14-00817,Leukapheresis,,,,5
+BeatAML::15-00051,66.0,f,Favorable,56.34496919917864,True,BeatAML,BeatAML,False,>=60,15-00051,BeatAML::15-00051,Bone Marrow Aspirate,,,,5
+BeatAML::15-00276,60.0,m,Favorable,28.583162217659137,True,BeatAML,BeatAML,False,>=60,15-00276,BeatAML::15-00276,Peripheral Blood,,,,5
+BeatAML::15-00302,65.0,f,Favorable,0.6899383983572895,True,BeatAML,BeatAML,False,>=60,15-00302,BeatAML::15-00302,Peripheral Blood,,,,1
+BeatAML::15-00377,10.0,f,Favorable,70.40657084188912,False,BeatAML,BeatAML,False,<40,15-00377,BeatAML::15-00377,Bone Marrow Aspirate,,,,2
+BeatAML::15-00563,2.0,f,Adverse,63.63860369609856,False,BeatAML,BeatAML,False,<40,15-00563,BeatAML::15-00563,Bone Marrow Aspirate,,,,5
+BeatAML::15-00571,61.0,m,Adverse,1.379876796714579,True,BeatAML,BeatAML,False,>=60,15-00571,BeatAML::15-00571,Peripheral Blood,,,,3
+BeatAML::15-00578,62.0,f,Adverse,10.414784394250514,True,BeatAML,BeatAML,False,>=60,15-00578,BeatAML::15-00578,Bone Marrow Aspirate,,,,2
+BeatAML::15-00653,52.0,f,Favorable,20.79671457905544,True,BeatAML,BeatAML,False,40-59,15-00653,BeatAML::15-00653,Peripheral Blood,,,,1
+BeatAML::15-00742,34.0,f,Favorable,61.79876796714579,False,BeatAML,BeatAML,False,<40,15-00742,BeatAML::15-00742,Bone Marrow Aspirate,,,,5
+BeatAML::15-00777,68.0,m,Adverse,4.008213552361396,True,BeatAML,BeatAML,False,>=60,15-00777,BeatAML::15-00777,Leukapheresis,,,,1
+BeatAML::15-00813,53.0,f,Intermediate,4.205338809034908,True,BeatAML,BeatAML,False,40-59,15-00813,BeatAML::15-00813,Bone Marrow Aspirate,,,,2
+BeatAML::15-00855,8.0,m,Favorable,64.29568788501027,False,BeatAML,BeatAML,False,<40,15-00855,BeatAML::15-00855,Peripheral Blood,,,,5
+BeatAML::15-00870,71.0,m,Adverse,1.675564681724846,True,BeatAML,BeatAML,False,>=60,15-00870,BeatAML::15-00870,Peripheral Blood,,,,1
+BeatAML::15-00872,65.0,f,FavorableOrIntermediate,64.4599589322382,False,BeatAML,BeatAML,False,>=60,15-00872,BeatAML::15-00872,Bone Marrow Aspirate,,,,1
+BeatAML::15-00983,44.0,f,Intermediate,10.480492813141684,True,BeatAML,BeatAML,False,40-59,15-00983,BeatAML::15-00983,Peripheral Blood,,,,1
+BeatAML::16-00001,36.0,f,Favorable,68.17248459958932,False,BeatAML,BeatAML,False,<40,16-00001,BeatAML::16-00001,Peripheral Blood,,,,3
+BeatAML::16-00035,54.0,f,Favorable,22.04517453798768,False,BeatAML,BeatAML,False,40-59,16-00035,BeatAML::16-00035,Peripheral Blood,,,,1
+BeatAML::16-00041,70.0,m,Intermediate,0.13141683778234087,True,BeatAML,BeatAML,False,>=60,16-00041,BeatAML::16-00041,Peripheral Blood,,,,4
+BeatAML::16-00056,51.0,f,Favorable,62.75154004106776,False,BeatAML,BeatAML,False,40-59,16-00056,BeatAML::16-00056,Bone Marrow Aspirate,,,,1
+BeatAML::16-00094,37.0,f,Intermediate,17.806981519507186,True,BeatAML,BeatAML,False,<40,16-00094,BeatAML::16-00094,Bone Marrow Aspirate,,,,3
+BeatAML::16-00109,76.0,m,Favorable,0.26283367556468173,True,BeatAML,BeatAML,False,>=60,16-00109,BeatAML::16-00109,Leukapheresis,,,,1
+BeatAML::16-00120,36.0,m,Favorable,19.84394250513347,False,BeatAML,BeatAML,False,<40,16-00120,BeatAML::16-00120,Peripheral Blood,,,,2
+BeatAML::16-00271,22.0,f,Intermediate,19.811088295687885,False,BeatAML,BeatAML,False,<40,16-00271,BeatAML::16-00271,Peripheral Blood,,,,1
+BeatAML::16-00289,65.0,f,Intermediate,4.6652977412731005,True,BeatAML,BeatAML,False,>=60,16-00289,BeatAML::16-00289,Bone Marrow Aspirate,,,,4
+BeatAML::16-00292,73.0,f,Favorable,0.13141683778234087,True,BeatAML,BeatAML,False,>=60,16-00292,BeatAML::16-00292,Bone Marrow Aspirate,,,,5
+BeatAML::16-00306,71.0,m,Adverse,18.0041067761807,True,BeatAML,BeatAML,False,>=60,16-00306,BeatAML::16-00306,Peripheral Blood,,,,5
+BeatAML::16-00351,46.0,f,Favorable,64.06570841889118,False,BeatAML,BeatAML,False,40-59,16-00351,BeatAML::16-00351,Bone Marrow Aspirate,,,,3
+BeatAML::16-00354,79.0,m,Adverse,0.03285420944558522,True,BeatAML,BeatAML,False,>=60,16-00354,BeatAML::16-00354,Bone Marrow Aspirate,,,,2
+BeatAML::16-00494,72.0,f,Adverse,4.862422997946612,True,BeatAML,BeatAML,False,>=60,16-00494,BeatAML::16-00494,Bone Marrow Aspirate,,,,5
+BeatAML::16-00498,33.0,f,Favorable,18.365503080082135,False,BeatAML,BeatAML,False,<40,16-00498,BeatAML::16-00498,Peripheral Blood,,,,2
+BeatAML::16-00519,47.0,m,Favorable,19.121149897330596,True,BeatAML,BeatAML,False,40-59,16-00519,BeatAML::16-00519,Bone Marrow Aspirate,,,,4
+BeatAML::16-00731,69.0,f,Adverse,18.562628336755647,True,BeatAML,BeatAML,False,>=60,16-00731,BeatAML::16-00731,Peripheral Blood,,,,5
+BeatAML::16-00751,58.0,f,Adverse,62.784394250513344,False,BeatAML,BeatAML,False,40-59,16-00751,BeatAML::16-00751,Peripheral Blood,,,,3
+BeatAML::16-00811,61.0,f,Favorable,60.12320328542094,False,BeatAML,BeatAML,False,>=60,16-00811,BeatAML::16-00811,Peripheral Blood,,,,1
+BeatAML::16-00818,65.0,f,Adverse,0.8870636550308009,False,BeatAML,BeatAML,True,>=60,16-00818,BeatAML::16-00818,Peripheral Blood,,,,4
+BeatAML::16-00817,60.0,f,Favorable,59.17043121149897,False,BeatAML,BeatAML,False,>=60,16-00817,BeatAML::16-00817,Peripheral Blood,,,,4
+BeatAML::16-00836,73.0,m,Intermediate,0.919917864476386,True,BeatAML,BeatAML,False,>=60,16-00836,BeatAML::16-00836,Bone Marrow Aspirate,,,,2
+BeatAML::16-00844,61.0,f,Intermediate,0.26283367556468173,True,BeatAML,BeatAML,False,>=60,16-00844,BeatAML::16-00844,Peripheral Blood,,,,3
+BeatAML::16-01049,78.0,m,Adverse,12.2217659137577,True,BeatAML,BeatAML,False,>=60,16-01049,BeatAML::16-01049,Bone Marrow Aspirate,,,,4
+BeatAML::16-01098,44.0,f,Intermediate,12.123203285420944,False,BeatAML,BeatAML,False,40-59,16-01098,BeatAML::16-01098,Bone Marrow Aspirate,,,,3
+BeatAML::16-01100,65.0,m,Favorable,0.06570841889117043,True,BeatAML,BeatAML,False,>=60,16-01100,BeatAML::16-01100,Peripheral Blood,,,,3
+BeatAML::16-01102,72.0,f,Adverse,12.254620123203285,False,BeatAML,BeatAML,False,>=60,16-01102,BeatAML::16-01102,Peripheral Blood,,,,2
+BeatAML::16-01109,33.0,m,Favorable,13.207392197125257,False,BeatAML,BeatAML,False,<40,16-01109,BeatAML::16-01109,Peripheral Blood,,,,4
+BeatAML::16-01151,81.0,m,Favorable,19.08829568788501,True,BeatAML,BeatAML,False,>=60,16-01151,BeatAML::16-01151,Peripheral Blood,,,,2
+BeatAML::16-01185,50.0,m,Adverse,6.6036960985626285,True,BeatAML,BeatAML,False,40-59,16-01185,BeatAML::16-01185,Bone Marrow Aspirate,,,,2
+BeatAML::16-01191,65.0,f,Adverse,11.104722792607802,False,BeatAML,BeatAML,False,>=60,16-01191,BeatAML::16-01191,Peripheral Blood,,,,4
+BeatAML::16-01220,47.0,m,Favorable,7.030800821355236,False,BeatAML,BeatAML,True,40-59,16-01220,BeatAML::16-01220,Peripheral Blood,,,,2
+BeatAML::16-01225,61.0,f,Intermediate,10.381930184804927,True,BeatAML,BeatAML,False,>=60,16-01225,BeatAML::16-01225,Peripheral Blood,,,,4
+BeatAML::16-01237,73.0,f,Adverse,4.008213552361396,False,BeatAML,BeatAML,False,>=60,16-01237,BeatAML::16-01237,Bone Marrow Aspirate,,,,3
+BeatAML::17-00025,39.0,f,Intermediate,9.724845995893224,False,BeatAML,BeatAML,False,<40,17-00025,BeatAML::17-00025,Peripheral Blood,,,,3
+BeatAML::17-00115,35.0,f,Favorable,40.082135523613964,True,BeatAML,BeatAML,False,<40,17-00115,BeatAML::17-00115,Peripheral Blood,,,,4
+BeatAML::17-00123,60.0,m,Adverse,9.626283367556468,False,BeatAML,BeatAML,False,>=60,17-00123,BeatAML::17-00123,Bone Marrow Aspirate,,,,1
+BeatAML::17-00313,63.0,m,Favorable,1.5770020533880904,False,BeatAML,BeatAML,True,>=60,17-00313,BeatAML::17-00313,Peripheral Blood,,,,2
+BeatAML::17-00325,44.0,m,Favorable,3.909650924024641,False,BeatAML,BeatAML,False,40-59,17-00325,BeatAML::17-00325,Peripheral Blood,,,,2
+BeatAML::17-00328,61.0,m,Favorable,9.494866529774127,True,BeatAML,BeatAML,False,>=60,17-00328,BeatAML::17-00328,Bone Marrow Aspirate,,,,3
+BeatAML::17-00361,47.0,f,Intermediate,8.640657084188911,False,BeatAML,BeatAML,False,40-59,17-00361,BeatAML::17-00361,Peripheral Blood,,,,2
+BeatAML::17-00500,21.0,m,Intermediate,10.381930184804927,True,BeatAML,BeatAML,False,<40,17-00500,BeatAML::17-00500,Peripheral Blood,,,,5
+BeatAML::17-00551,75.0,f,Intermediate,1.215605749486653,True,BeatAML,BeatAML,False,>=60,17-00551,BeatAML::17-00551,Bone Marrow Aspirate,,,,3
+BeatAML::17-00613,36.0,f,Favorable,12.15605749486653,True,BeatAML,BeatAML,False,<40,17-00613,BeatAML::17-00613,Bone Marrow Aspirate,,,,4
+BeatAML::17-00634,61.0,m,Adverse,5.815195071868583,False,BeatAML,BeatAML,False,>=60,17-00634,BeatAML::17-00634,Bone Marrow Aspirate,,,,1
+BeatAML::17-00678,39.0,f,Adverse,49.67556468172484,False,BeatAML,BeatAML,False,<40,17-00678,BeatAML::17-00678,Peripheral Blood,,,,3
+BeatAML::17-00676,55.0,m,Adverse,0.03285420944558522,True,BeatAML,BeatAML,False,40-59,17-00676,BeatAML::17-00676,Peripheral Blood,,,,3
+BeatAML::17-00689,23.0,f,Favorable,49.609856262833674,False,BeatAML,BeatAML,False,<40,17-00689,BeatAML::17-00689,Peripheral Blood,,,,4
+BeatAML::17-00741,20.0,m,Favorable,3.252566735112936,False,BeatAML,BeatAML,False,<40,17-00741,BeatAML::17-00741,Bone Marrow Aspirate,,,,1
+BeatAML::17-00763,22.0,m,Adverse,10.77618069815195,True,BeatAML,BeatAML,False,<40,17-00763,BeatAML::17-00763,Peripheral Blood,,,,4
+BeatAML::17-00770,88.0,f,Adverse,0.16427104722792607,True,BeatAML,BeatAML,False,>=60,17-00770,BeatAML::17-00770,Peripheral Blood,,,,1
+BeatAML::17-00775,55.0,m,Intermediate,8.936344969199178,True,BeatAML,BeatAML,False,40-59,17-00775,BeatAML::17-00775,Peripheral Blood,,,,3
+BeatAML::17-00834,45.0,f,Favorable,2.2340862422997945,False,BeatAML,BeatAML,True,40-59,17-00834,BeatAML::17-00834,Peripheral Blood,,,,5
+BeatAML::17-00849,47.0,f,Intermediate,0.32854209445585214,True,BeatAML,BeatAML,False,40-59,17-00849,BeatAML::17-00849,Peripheral Blood,,,,1
+BeatAML::17-00881,76.0,f,Adverse,1.5441478439425051,False,BeatAML,BeatAML,False,>=60,17-00881,BeatAML::17-00881,Bone Marrow Aspirate,,,,1
+BeatAML::17-00896,75.0,m,Adverse,2.4640657084188913,False,BeatAML,BeatAML,False,>=60,17-00896,BeatAML::17-00896,Peripheral Blood,,,,5
+BeatAML::17-00901,23.0,m,Adverse,45.53593429158111,False,BeatAML,BeatAML,False,<40,17-00901,BeatAML::17-00901,Peripheral Blood,,,,4
+BeatAML::17-00915,73.0,f,Intermediate,0.5256673511293635,True,BeatAML,BeatAML,False,>=60,17-00915,BeatAML::17-00915,Peripheral Blood,,,,3
+BeatAML::17-01027,22.0,m,Favorable,46.29158110882957,False,BeatAML,BeatAML,False,<40,17-01027,BeatAML::17-01027,Peripheral Blood,,,,1
+BeatAML::17-01054,,m,Favorable,0.06570841889117043,True,BeatAML,BeatAML,False,Missing,17-01054,BeatAML::17-01054,Peripheral Blood,,,,3
+BeatAML::17-01060,51.0,m,Adverse,15.967145790554415,True,BeatAML,BeatAML,False,40-59,17-01060,BeatAML::17-01060,Bone Marrow Aspirate,,,,2
+BeatAML::18-00007,41.0,m,Favorable,41.16632443531827,False,BeatAML,BeatAML,False,40-59,18-00007,BeatAML::18-00007,Bone Marrow Aspirate,,,,3
+BeatAML::18-00103,79.0,f,Adverse,0.459958932238193,True,BeatAML,BeatAML,False,>=60,18-00103,BeatAML::18-00103,Bone Marrow Aspirate,,,,2
+BeatAML::18-00101,47.0,f,Favorable,14.193018480492814,False,BeatAML,BeatAML,True,40-59,18-00101,BeatAML::18-00101,Bone Marrow Aspirate,,,,3
+BeatAML::18-00105,60.0,m,Adverse,6.570841889117043,True,BeatAML,BeatAML,False,>=60,18-00105,BeatAML::18-00105,Bone Marrow Aspirate,,,,5
+BeatAML::18-00190,74.0,f,Intermediate,4.895277207392197,True,BeatAML,BeatAML,False,>=60,18-00190,BeatAML::18-00190,Bone Marrow Aspirate,,,,4
+BeatAML::18-00203,58.0,m,Favorable,0.7227926078028748,True,BeatAML,BeatAML,False,40-59,18-00203,BeatAML::18-00203,Peripheral Blood,,,,3
+BeatAML::18-00218,30.0,m,Favorable,35.351129363449694,False,BeatAML,BeatAML,False,<40,18-00218,BeatAML::18-00218,Peripheral Blood,,,,4
+BeatAML::18-00260,66.0,f,Favorable,37.125256673511295,False,BeatAML,BeatAML,False,>=60,18-00260,BeatAML::18-00260,Bone Marrow Aspirate,,,,5
+BeatAML::18-00290,31.0,m,Adverse,35.252566735112936,False,BeatAML,BeatAML,False,<40,18-00290,BeatAML::18-00290,Bone Marrow Aspirate,,,,2
+BeatAML::18-00408,56.0,m,Adverse,5.388090349075975,True,BeatAML,BeatAML,False,40-59,18-00408,BeatAML::18-00408,Peripheral Blood,,,,1
+BeatAML::18-00414,71.0,f,Adverse,31.93429158110883,True,BeatAML,BeatAML,False,>=60,18-00414,BeatAML::18-00414,Bone Marrow Aspirate,,,,2
+BeatAML::19-00084,70.0,f,Intermediate,2.759753593429158,True,BeatAML,BeatAML,False,>=60,19-00084,BeatAML::19-00084,Bone Marrow Aspirate,,,,5
+BeatAML::19-00092,82.0,m,Favorable,0.5585215605749486,True,BeatAML,BeatAML,False,>=60,19-00092,BeatAML::19-00092,Bone Marrow Aspirate,,,,4
+BeatAML::19-00154,42.0,m,Favorable,4.59958932238193,True,BeatAML,BeatAML,False,40-59,19-00154,BeatAML::19-00154,Peripheral Blood,,,,1
+CPTAC::C3L-00452,38.0,m,Adverse,2.0369609856262834,True,CPTAC,CPTAC,False,<40,C3L-00452,CPTAC::C3L-00452,bone marrow,2.0369609856262834,4.0,False,2
+CPTAC::C3L-00453,46.0,f,Favorable,14.521560574948666,True,CPTAC,CPTAC,False,40-59,C3L-00453,CPTAC::C3L-00453,bone marrow,14.521560574948666,9.0,False,2
+CPTAC::C3L-00455,61.0,f,Adverse,17.117043121149898,True,CPTAC,CPTAC,False,>=60,C3L-00455,CPTAC::C3L-00455,bone marrow,17.117043121149898,6.0,False,1
+CPTAC::C3L-00458,39.0,f,Adverse,12.91170431211499,True,CPTAC,CPTAC,False,<40,C3L-00458,CPTAC::C3L-00458,peripheral blood,12.91170431211499,1.0,False,3
+CPTAC::C3L-00459,75.0,m,Adverse,1.2813141683778233,True,CPTAC,CPTAC,False,>=60,C3L-00459,CPTAC::C3L-00459,bone marrow,1.2813141683778233,9.0,False,5
+CPTAC::C3L-00540,69.0,f,Adverse,7.7207392197125255,True,CPTAC,CPTAC,False,>=60,C3L-00540,CPTAC::C3L-00540,peripheral blood,8.410677618069816,6.0,True,3
+CPTAC::C3L-00614,60.0,m,Adverse,0.09856262833675565,True,CPTAC,CPTAC,False,>=60,C3L-00614,CPTAC::C3L-00614,peripheral blood,0.09856262833675565,10.0,False,1
+CPTAC::C3L-00810,63.0,m,Favorable,11.860369609856264,True,CPTAC,CPTAC,False,>=60,C3L-00810,CPTAC::C3L-00810,peripheral blood,13.010266940451745,9.0,True,1
+CPTAC::C3L-01182,19.0,m,Adverse,8.37782340862423,False,CPTAC,CPTAC,False,<40,C3L-01182,CPTAC::C3L-01182,bone marrow,8.37782340862423,13.0,False,1
+CPTAC::C3L-01187,19.0,f,Adverse,0.03285420944558522,False,CPTAC,CPTAC,False,<40,C3L-01187,CPTAC::C3L-01187,bone marrow,0.03285420944558522,6.0,False,4
+CPTAC::C3L-01188,38.0,f,Adverse,0.7227926078028748,False,CPTAC,CPTAC,False,<40,C3L-01188,CPTAC::C3L-01188,bone marrow,0.7227926078028748,9.0,False,1
+CPTAC::C3L-01201,78.0,f,Adverse,7.457905544147844,True,CPTAC,CPTAC,False,>=60,C3L-01201,CPTAC::C3L-01201,bone marrow,7.457905544147844,3.0,False,5
+CPTAC::C3L-01202,65.0,f,Adverse,24.739219712525667,True,CPTAC,CPTAC,False,>=60,C3L-01202,CPTAC::C3L-01202,bone marrow,16.8870636550308,8.0,True,1
+CPTAC::C3L-01291,69.0,m,Intermediate,15.408624229979466,True,CPTAC,CPTAC,False,>=60,C3L-01291,CPTAC::C3L-01291,bone marrow,2.6611909650924024,3.0,True,5
+CPTAC::C3L-01295,70.0,m,Adverse,12.616016427104723,True,CPTAC,CPTAC,False,>=60,C3L-01295,CPTAC::C3L-01295,bone marrow,2.924024640657084,10.0,True,2
+CPTAC::C3L-01425,70.0,f,Adverse,0.6242299794661191,True,CPTAC,CPTAC,False,>=60,C3L-01425,CPTAC::C3L-01425,bone marrow,0.6242299794661191,2.0,False,2
+CPTAC::C3L-01426,18.0,m,Adverse,11.367556468172484,False,CPTAC,CPTAC,False,<40,C3L-01426,CPTAC::C3L-01426,peripheral blood,11.367556468172484,4.0,False,3
+CPTAC::C3L-01427,74.0,m,Favorable,0.03285420944558522,True,CPTAC,CPTAC,False,>=60,C3L-01427,CPTAC::C3L-01427,peripheral blood,0.03285420944558522,9.0,False,5
+CPTAC::C3L-01696,62.0,f,Intermediate,0.6899383983572895,True,CPTAC,CPTAC,False,>=60,C3L-01696,CPTAC::C3L-01696,bone marrow,0.6899383983572895,2.0,False,4
+CPTAC::C3L-01700,69.0,f,Intermediate,11.039014373716633,False,CPTAC,CPTAC,False,>=60,C3L-01700,CPTAC::C3L-01700,bone marrow,11.039014373716633,9.0,False,4
+CPTAC::C3L-02135,71.0,f,Adverse,0.06570841889117043,True,CPTAC,CPTAC,False,>=60,C3L-02135,CPTAC::C3L-02135,bone marrow,0.06570841889117043,4.0,False,3
+CPTAC::C3L-02136,54.0,f,Adverse,37.38809034907597,False,CPTAC,CPTAC,False,40-59,C3L-02136,CPTAC::C3L-02136,bone marrow,37.38809034907597,7.0,False,4
+CPTAC::C3L-02779,51.0,m,Adverse,50.13552361396304,False,CPTAC,CPTAC,False,40-59,C3L-02779,CPTAC::C3L-02779,peripheral blood,50.13552361396304,9.0,False,2
+CPTAC::C3L-03303,49.0,m,Adverse,36.172484599589325,False,CPTAC,CPTAC,False,40-59,C3L-03303,CPTAC::C3L-03303,peripheral blood,36.172484599589325,7.0,False,2
+CPTAC::C3L-03308,65.0,f,Intermediate,0.16427104722792607,True,CPTAC,CPTAC,False,>=60,C3L-03308,CPTAC::C3L-03308,bone marrow,0.16427104722792607,2.0,False,1
+CPTAC::C3L-03491,55.0,f,Intermediate,0.29568788501026694,True,CPTAC,CPTAC,False,40-59,C3L-03491,CPTAC::C3L-03491,bone marrow,0.29568788501026694,5.0,False,4
+CPTAC::C3L-03493,65.0,m,Adverse,0.9527720739219713,True,CPTAC,CPTAC,False,>=60,C3L-03493,CPTAC::C3L-03493,bone marrow,0.9527720739219713,1.0,False,4
+CPTAC::C3L-03496,75.0,f,Adverse,11.860369609856264,True,CPTAC,CPTAC,False,>=60,C3L-03496,CPTAC::C3L-03496,bone marrow,0.03285420944558522,2.0,True,4
+CPTAC::C3L-03506,48.0,f,Favorable,3.5811088295687883,False,CPTAC,CPTAC,False,40-59,C3L-03506,CPTAC::C3L-03506,bone marrow,3.5811088295687883,5.0,False,3
+CPTAC::C3L-03510,51.0,m,Intermediate,21.420944558521562,False,CPTAC,CPTAC,False,40-59,C3L-03510,CPTAC::C3L-03510,bone marrow,21.420944558521562,10.0,False,4
+CPTAC::C3L-04231,58.0,f,Adverse,11.597535934291582,False,CPTAC,CPTAC,False,40-59,C3L-04231,CPTAC::C3L-04231,bone marrow,11.597535934291582,3.0,False,3
+CPTAC::C3L-04236,70.0,f,Favorable,0.29568788501026694,True,CPTAC,CPTAC,False,>=60,C3L-04236,CPTAC::C3L-04236,bone marrow,0.29568788501026694,6.0,False,3
+CPTAC::C3L-04242,55.0,f,Favorable,14.817248459958932,True,CPTAC,CPTAC,False,40-59,C3L-04242,CPTAC::C3L-04242,bone marrow,12.057494866529774,2.0,True,3
+CPTAC::C3L-04244,77.0,f,Favorable,12.583162217659138,True,CPTAC,CPTAC,False,>=60,C3L-04244,CPTAC::C3L-04244,bone marrow,1.379876796714579,6.0,True,2
+CPTAC::C3L-04250,72.0,f,Intermediate,11.991786447638603,True,CPTAC,CPTAC,False,>=60,C3L-04250,CPTAC::C3L-04250,bone marrow,0.16427104722792607,3.0,True,2
+CPTAC::C3L-04263,58.0,f,Favorable,16.164271047227928,True,CPTAC,CPTAC,False,40-59,C3L-04263,CPTAC::C3L-04263,bone marrow,1.1498973305954825,4.0,True,4
+CPTAC::C3L-04265,64.0,f,Intermediate,23.16221765913758,True,CPTAC,CPTAC,False,>=60,C3L-04265,CPTAC::C3L-04265,bone marrow,14.981519507186858,5.0,True,4
+CPTAC::C3L-04269,71.0,m,Adverse,20.501026694045173,False,CPTAC,CPTAC,False,>=60,C3L-04269,CPTAC::C3L-04269,bone marrow,20.501026694045173,12.0,False,1
+CPTAC::C3L-04270,71.0,f,Intermediate,0.06570841889117043,True,CPTAC,CPTAC,False,>=60,C3L-04270,CPTAC::C3L-04270,bone marrow,0.29568788501026694,6.0,True,3
+CPTAC::C3L-04483,41.0,f,Intermediate,0.16427104722792607,True,CPTAC,CPTAC,False,40-59,C3L-04483,CPTAC::C3L-04483,bone marrow,0.3942505133470226,8.0,True,5
+CPTAC::C3L-04486,45.0,f,Favorable,47.7700205338809,False,CPTAC,CPTAC,False,40-59,C3L-04486,CPTAC::C3L-04486,bone marrow,47.7700205338809,6.0,False,4
+CPTAC::C3L-04489,76.0,f,Adverse,0.03285420944558522,True,CPTAC,CPTAC,False,>=60,C3L-04489,CPTAC::C3L-04489,bone marrow,0.26283367556468173,11.0,True,4
+CPTAC::C3L-04508,60.0,f,Intermediate,12.353182751540041,True,CPTAC,CPTAC,False,>=60,C3L-04508,CPTAC::C3L-04508,bone marrow,0.6570841889117043,2.0,True,1
+CPTAC::C3L-04763,85.0,f,Adverse,15.24435318275154,True,CPTAC,CPTAC,False,>=60,C3L-04763,CPTAC::C3L-04763,bone marrow,0.09856262833675565,10.0,True,1
+CPTAC::C3L-04766,42.0,f,Favorable,11.761806981519507,True,CPTAC,CPTAC,False,40-59,C3L-04766,CPTAC::C3L-04766,bone marrow,1.839835728952772,7.0,True,2
+CPTAC::C3L-04971,42.0,m,Favorable,0.09856262833675565,True,CPTAC,CPTAC,False,40-59,C3L-04971,CPTAC::C3L-04971,bone marrow,0.09856262833675565,12.0,False,2
+CPTAC::C3L-04976,69.0,f,Adverse,9.00205338809035,True,CPTAC,CPTAC,False,>=60,C3L-04976,CPTAC::C3L-04976,peripheral blood,9.00205338809035,8.0,False,5
+CPTAC::C3L-05313,55.0,f,Adverse,3.02258726899384,True,CPTAC,CPTAC,False,40-59,C3L-05313,CPTAC::C3L-05313,bone marrow,3.02258726899384,4.0,False,5
+CPTAC::C3L-05315,52.0,m,Intermediate,0.4271047227926078,False,CPTAC,CPTAC,False,40-59,C3L-05315,CPTAC::C3L-05315,peripheral blood,0.4271047227926078,3.0,False,3
+CPTAC::C3L-05316,42.0,f,Favorable,33.97125256673511,False,CPTAC,CPTAC,False,40-59,C3L-05316,CPTAC::C3L-05316,bone marrow,33.97125256673511,2.0,False,5
+CPTAC::C3L-05317,47.0,f,Intermediate,9.82340862422998,True,CPTAC,CPTAC,False,40-59,C3L-05317,CPTAC::C3L-05317,peripheral blood,9.82340862422998,9.0,False,5
+CPTAC::C3L-05318,69.0,m,Adverse,2.3983572895277208,True,CPTAC,CPTAC,False,>=60,C3L-05318,CPTAC::C3L-05318,bone marrow,2.3983572895277208,11.0,False,4
+CPTAC::C3L-05320,29.0,m,Intermediate,37.256673511293634,False,CPTAC,CPTAC,False,<40,C3L-05320,CPTAC::C3L-05320,peripheral blood,37.256673511293634,9.0,False,2
+CPTAC::C3L-05325,87.0,f,Intermediate,15.835728952772074,True,CPTAC,CPTAC,False,>=60,C3L-05325,CPTAC::C3L-05325,bone marrow,1.1170431211498972,10.0,True,3
+CPTAC::C3L-05326,70.0,f,Favorable,16.262833675564682,True,CPTAC,CPTAC,False,>=60,C3L-05326,CPTAC::C3L-05326,bone marrow,0.29568788501026694,3.0,True,1
+CPTAC::C3L-05329,58.0,f,Favorable,36.6652977412731,False,CPTAC,CPTAC,False,40-59,C3L-05329,CPTAC::C3L-05329,bone marrow,36.6652977412731,10.0,False,5
+CPTAC::C3L-05331,63.0,m,Adverse,14.948665297741274,True,CPTAC,CPTAC,False,>=60,C3L-05331,CPTAC::C3L-05331,bone marrow,0.5256673511293635,2.0,True,5
+CPTAC::C3L-05334,38.0,m,Adverse,26.77618069815195,True,CPTAC,CPTAC,False,<40,C3L-05334,CPTAC::C3L-05334,bone marrow,21.388090349075977,4.0,True,3
+CPTAC::C3L-05335,42.0,f,Intermediate,13.305954825462011,True,CPTAC,CPTAC,False,40-59,C3L-05335,CPTAC::C3L-05335,bone marrow,7.392197125256674,10.0,True,4
+CPTAC::C3L-05338,45.0,m,Adverse,14.258726899383984,True,CPTAC,CPTAC,False,40-59,C3L-05338,CPTAC::C3L-05338,bone marrow,0.5585215605749486,2.0,True,3
+CPTAC::C3L-05386,41.0,f,Favorable,32.85420944558521,False,CPTAC,CPTAC,False,40-59,C3L-05386,CPTAC::C3L-05386,peripheral blood,32.85420944558521,5.0,False,1
+CPTAC::C3L-05387,66.0,m,Favorable,45.30595482546201,False,CPTAC,CPTAC,False,>=60,C3L-05387,CPTAC::C3L-05387,peripheral blood,45.30595482546201,6.0,False,5
+CPTAC::C3L-05678,33.0,f,Adverse,42.25051334702259,False,CPTAC,CPTAC,False,<40,C3L-05678,CPTAC::C3L-05678,peripheral blood,42.25051334702259,5.0,False,3
+CPTAC::C3L-05811,62.0,f,Favorable,13.503080082135524,True,CPTAC,CPTAC,False,>=60,C3L-05811,CPTAC::C3L-05811,peripheral blood,13.503080082135524,7.0,False,2
+CPTAC::C3L-05815,19.0,m,Intermediate,5.158110882956879,False,CPTAC,CPTAC,False,<40,C3L-05815,CPTAC::C3L-05815,peripheral blood,5.158110882956879,4.0,False,2
+CPTAC::C3L-05816,73.0,m,Intermediate,1.215605749486653,True,CPTAC,CPTAC,False,>=60,C3L-05816,CPTAC::C3L-05816,peripheral blood,1.215605749486653,9.0,False,2
+CPTAC::C3L-05818,47.0,f,Intermediate,3.252566735112936,True,CPTAC,CPTAC,False,40-59,C3L-05818,CPTAC::C3L-05818,peripheral blood,3.7782340862423,5.0,True,2
+CPTAC::C3L-05819,80.0,f,Favorable,3.055441478439425,True,CPTAC,CPTAC,False,>=60,C3L-05819,CPTAC::C3L-05819,peripheral blood,3.055441478439425,1.0,False,3
+CPTAC::C3L-05861,65.0,f,Adverse,1.3470225872689938,True,CPTAC,CPTAC,False,>=60,C3L-05861,CPTAC::C3L-05861,bone marrow,1.3470225872689938,3.0,False,3
+CPTAC::C3L-05862,54.0,m,Adverse,24.739219712525667,True,CPTAC,CPTAC,False,40-59,C3L-05862,CPTAC::C3L-05862,peripheral blood,24.83778234086242,8.0,True,1
+CPTAC::C3L-05865,18.0,f,Adverse,12.845995893223819,False,CPTAC,CPTAC,False,<40,C3L-05865,CPTAC::C3L-05865,bone marrow,12.845995893223819,3.0,False,2
+CPTAC::C3L-05866,73.0,f,Adverse,10.710472279260781,False,CPTAC,CPTAC,False,>=60,C3L-05866,CPTAC::C3L-05866,bone marrow,10.710472279260781,4.0,False,3
+CPTAC::C3L-05867,37.0,f,Intermediate,20.27104722792608,False,CPTAC,CPTAC,False,<40,C3L-05867,CPTAC::C3L-05867,peripheral blood,20.27104722792608,10.0,False,4
+CPTAC::C3L-05870,61.0,f,Favorable,0.1971252566735113,True,CPTAC,CPTAC,False,>=60,C3L-05870,CPTAC::C3L-05870,peripheral blood,0.1971252566735113,10.0,False,3
+CPTAC::C3L-05872,29.0,f,Favorable,0.26283367556468173,True,CPTAC,CPTAC,False,<40,C3L-05872,CPTAC::C3L-05872,bone marrow,0.26283367556468173,10.0,False,2
+CPTAC::C3L-05874,67.0,m,Favorable,0.13141683778234087,True,CPTAC,CPTAC,False,>=60,C3L-05874,CPTAC::C3L-05874,bone marrow,0.13141683778234087,5.0,False,4
+CPTAC::C3L-05877,38.0,f,Adverse,31.967145790554415,False,CPTAC,CPTAC,False,<40,C3L-05877,CPTAC::C3L-05877,bone marrow,31.967145790554415,8.0,False,3
+CPTAC::C3L-05880,44.0,f,Intermediate,31.967145790554415,False,CPTAC,CPTAC,False,40-59,C3L-05880,CPTAC::C3L-05880,bone marrow,31.967145790554415,11.0,False,5
+CPTAC::C3L-05884,53.0,f,Favorable,20.435318275154003,False,CPTAC,CPTAC,False,40-59,C3L-05884,CPTAC::C3L-05884,bone marrow,20.435318275154003,6.0,False,5
+CPTAC::C3L-05887,77.0,m,Adverse,1.0184804928131417,True,CPTAC,CPTAC,False,>=60,C3L-05887,CPTAC::C3L-05887,bone marrow,1.0184804928131417,1.0,False,2
+CPTAC::C3L-05888,71.0,m,Intermediate,22.275154004106778,True,CPTAC,CPTAC,False,>=60,C3L-05888,CPTAC::C3L-05888,bone marrow,22.472279260780287,2.0,True,4
+CPTAC::C3L-05889,49.0,m,Adverse,31.901437371663246,False,CPTAC,CPTAC,False,40-59,C3L-05889,CPTAC::C3L-05889,bone marrow,31.901437371663246,8.0,False,1
+CPTAC::C3L-05891,69.0,m,Adverse,6.176591375770021,True,CPTAC,CPTAC,False,>=60,C3L-05891,CPTAC::C3L-05891,bone marrow,8.936344969199178,6.0,True,5
+CPTAC::C3L-05892,25.0,m,Favorable,31.737166324435318,False,CPTAC,CPTAC,False,<40,C3L-05892,CPTAC::C3L-05892,bone marrow,31.737166324435318,7.0,False,3
+CPTAC::C3L-05894,57.0,f,Adverse,0.26283367556468173,True,CPTAC,CPTAC,False,40-59,C3L-05894,CPTAC::C3L-05894,bone marrow,1.4455852156057496,2.0,True,1
+CPTAC::C3L-05896,44.0,f,Intermediate,1.51129363449692,True,CPTAC,CPTAC,False,40-59,C3L-05896,CPTAC::C3L-05896,bone marrow,1.5770020533880904,12.0,True,1
+CPTAC::C3L-05898,79.0,f,Intermediate,0.13141683778234087,True,CPTAC,CPTAC,False,>=60,C3L-05898,CPTAC::C3L-05898,bone marrow,0.29568788501026694,13.0,True,4
+CPTAC::C3L-05905,32.0,f,Adverse,0.06570841889117043,True,CPTAC,CPTAC,False,<40,C3L-05905,CPTAC::C3L-05905,bone marrow,0.06570841889117043,12.0,False,2
+CPTAC::C3L-05907,46.0,m,Intermediate,24.279260780287473,True,CPTAC,CPTAC,False,40-59,C3L-05907,CPTAC::C3L-05907,bone marrow,21.650924024640656,3.0,True,5
+CPTAC::C3L-05908,64.0,f,Favorable,10.316221765913758,True,CPTAC,CPTAC,False,>=60,C3L-05908,CPTAC::C3L-05908,bone marrow,1.2813141683778233,10.0,True,1
+CPTAC::C3L-06061,60.0,m,Favorable,11.564681724845997,True,CPTAC,CPTAC,False,>=60,C3L-06061,CPTAC::C3L-06061,bone marrow,2.1683778234086244,7.0,True,1
+CPTAC::C3L-06063,50.0,f,Favorable,12.41889117043121,True,CPTAC,CPTAC,False,40-59,C3L-06063,CPTAC::C3L-06063,bone marrow,0.7227926078028748,10.0,True,2
+CPTAC::C3L-06064,66.0,m,Favorable,11.433264887063656,True,CPTAC,CPTAC,False,>=60,C3L-06064,CPTAC::C3L-06064,bone marrow,2.0369609856262834,8.0,True,3
+CPTAC::C3L-06066,41.0,m,Adverse,11.137577002053389,True,CPTAC,CPTAC,False,40-59,C3L-06066,CPTAC::C3L-06066,bone marrow,6.406570841889117,8.0,True,4
+CPTAC::C3L-06067,57.0,f,Intermediate,11.40041067761807,True,CPTAC,CPTAC,False,40-59,C3L-06067,CPTAC::C3L-06067,bone marrow,10.119096509240247,3.0,True,4
+CPTAC::C3L-06068,56.0,f,Intermediate,11.268993839835728,True,CPTAC,CPTAC,False,40-59,C3L-06068,CPTAC::C3L-06068,bone marrow,0.6570841889117043,1.0,True,1
+CPTAC::C3L-06069,79.0,f,Intermediate,11.46611909650924,True,CPTAC,CPTAC,False,>=60,C3L-06069,CPTAC::C3L-06069,bone marrow,1.0184804928131417,9.0,True,1
+CPTAC::C3L-06070,50.0,f,Favorable,12.123203285420944,True,CPTAC,CPTAC,False,40-59,C3L-06070,CPTAC::C3L-06070,bone marrow,5.223819301848049,3.0,True,3
+CPTAC::C3L-06072,37.0,f,Intermediate,36.96098562628337,False,CPTAC,CPTAC,False,<40,C3L-06072,CPTAC::C3L-06072,peripheral blood,36.96098562628337,4.0,False,4
+CPTAC::C3L-06073,46.0,m,Intermediate,5.552361396303901,True,CPTAC,CPTAC,False,40-59,C3L-06073,CPTAC::C3L-06073,bone marrow,5.059548254620124,1.0,True,4
+CPTAC::C3L-06074,30.0,m,Favorable,21.815195071868583,False,CPTAC,CPTAC,False,<40,C3L-06074,CPTAC::C3L-06074,peripheral blood,21.815195071868583,1.0,False,2
+CPTAC::C3L-06075,68.0,f,Intermediate,2.6611909650924024,True,CPTAC,CPTAC,False,>=60,C3L-06075,CPTAC::C3L-06075,bone marrow,2.6611909650924024,13.0,False,3
+CPTAC::C3L-06081,22.0,f,Intermediate,11.071868583162217,False,CPTAC,CPTAC,False,<40,C3L-06081,CPTAC::C3L-06081,bone marrow,11.071868583162217,7.0,False,1
+CPTAC::C3L-06082,69.0,f,Adverse,13.897330595482547,True,CPTAC,CPTAC,False,>=60,C3L-06082,CPTAC::C3L-06082,bone marrow,13.897330595482547,13.0,False,3
+CPTAC::C3L-06087,68.0,m,Intermediate,0.8213552361396304,True,CPTAC,CPTAC,False,>=60,C3L-06087,CPTAC::C3L-06087,peripheral blood,0.8213552361396304,1.0,False,3
+CPTAC::C3L-06089,64.0,m,Favorable,32.2299794661191,False,CPTAC,CPTAC,False,>=60,C3L-06089,CPTAC::C3L-06089,peripheral blood,32.2299794661191,4.0,False,5
+CPTAC::C3L-06090,38.0,m,Adverse,34.79260780287474,False,CPTAC,CPTAC,False,<40,C3L-06090,CPTAC::C3L-06090,peripheral blood,34.79260780287474,5.0,False,5
+CPTAC::C3L-06352,67.0,m,Adverse,0.9527720739219713,True,CPTAC,CPTAC,False,>=60,C3L-06352,CPTAC::C3L-06352,peripheral blood,0.9527720739219713,8.0,False,5
+CPTAC::C3L-06356,70.0,m,Intermediate,7.096509240246407,True,CPTAC,CPTAC,False,>=60,C3L-06356,CPTAC::C3L-06356,bone marrow,7.096509240246407,7.0,False,3
+CPTAC::C3L-06357,60.0,m,Intermediate,0.03285420944558522,True,CPTAC,CPTAC,False,>=60,C3L-06357,CPTAC::C3L-06357,bone marrow,0.03285420944558522,4.0,False,5
+CPTAC::C3L-06361,68.0,m,Intermediate,0.5913757700205339,True,CPTAC,CPTAC,False,>=60,C3L-06361,CPTAC::C3L-06361,bone marrow,0.5913757700205339,2.0,False,1
+CPTAC::C3L-06364,47.0,m,Intermediate,1.0841889117043122,True,CPTAC,CPTAC,False,40-59,C3L-06364,CPTAC::C3L-06364,bone marrow,0.26283367556468173,9.0,True,4
+CPTAC::C3L-06367,40.0,f,Adverse,21.848049281314168,False,CPTAC,CPTAC,False,40-59,C3L-06367,CPTAC::C3L-06367,bone marrow,21.848049281314168,7.0,False,3
+CPTAC::C3L-06368,49.0,f,Intermediate,23.227926078028748,True,CPTAC,CPTAC,False,40-59,C3L-06368,CPTAC::C3L-06368,bone marrow,24.37782340862423,8.0,True,2
+CPTAC::C3L-06369,75.0,m,Favorable,9.363449691991786,True,CPTAC,CPTAC,False,>=60,C3L-06369,CPTAC::C3L-06369,bone marrow,8.936344969199178,6.0,True,1
+CPTAC::C3L-06374,70.0,f,Adverse,20.698151950718685,False,CPTAC,CPTAC,False,>=60,C3L-06374,CPTAC::C3L-06374,bone marrow,20.698151950718685,3.0,False,5
+CPTAC::C3L-06386,66.0,m,Adverse,22.143737166324435,False,CPTAC,CPTAC,False,>=60,C3L-06386,CPTAC::C3L-06386,bone marrow,22.143737166324435,11.0,False,3
+CPTAC::C3L-06534,78.0,f,Adverse,11.53182751540041,True,CPTAC,CPTAC,False,>=60,C3L-06534,CPTAC::C3L-06534,bone marrow,2.2012320328542097,5.0,True,3
+CPTAC::C3L-06537,39.0,f,Intermediate,15.605749486652977,True,CPTAC,CPTAC,False,<40,C3L-06537,CPTAC::C3L-06537,bone marrow,10.053388090349076,6.0,True,5
+CPTAC::C3L-06538,65.0,m,Adverse,23.523613963039015,False,CPTAC,CPTAC,False,>=60,C3L-06538,CPTAC::C3L-06538,bone marrow,23.523613963039015,4.0,False,5
+CPTAC::C3L-06539,73.0,f,Favorable,10.513347022587268,True,CPTAC,CPTAC,False,>=60,C3L-06539,CPTAC::C3L-06539,bone marrow,6.3408624229979464,8.0,True,5
+CPTAC::C3L-06540,38.0,f,Favorable,24.969199178644764,False,CPTAC,CPTAC,False,<40,C3L-06540,CPTAC::C3L-06540,bone marrow,24.969199178644764,5.0,False,1
+CPTAC::C3L-06541,72.0,f,Intermediate,16.985626283367555,True,CPTAC,CPTAC,False,>=60,C3L-06541,CPTAC::C3L-06541,bone marrow,0.7227926078028748,1.0,True,2
+CPTAC::C3L-06542,79.0,m,Intermediate,0.2299794661190965,True,CPTAC,CPTAC,False,>=60,C3L-06542,CPTAC::C3L-06542,bone marrow,0.2299794661190965,9.0,False,1
+CPTAC::C3L-06543,67.0,f,Favorable,15.145790554414784,True,CPTAC,CPTAC,False,>=60,C3L-06543,CPTAC::C3L-06543,bone marrow,0.09856262833675565,2.0,True,2
+CPTAC::C3L-06801,58.0,f,Intermediate,11.3347022587269,False,CPTAC,CPTAC,False,40-59,C3L-06801,CPTAC::C3L-06801,bone marrow,11.3347022587269,1.0,False,4
+CPTAC::C3L-06803,50.0,m,Adverse,13.535934291581109,True,CPTAC,CPTAC,False,40-59,C3L-06803,CPTAC::C3L-06803,bone marrow,6.570841889117043,10.0,True,4
+CPTAC::C3L-06806,71.0,m,Adverse,11.827515400410677,True,CPTAC,CPTAC,False,>=60,C3L-06806,CPTAC::C3L-06806,bone marrow,0.16427104722792607,6.0,True,2
+CPTAC::C3L-06807,68.0,m,Adverse,23.195071868583163,False,CPTAC,CPTAC,False,>=60,C3L-06807,CPTAC::C3L-06807,bone marrow,23.195071868583163,8.0,False,4
+CPTAC::C3L-06809,69.0,m,Favorable,12.550308008213552,True,CPTAC,CPTAC,False,>=60,C3L-06809,CPTAC::C3L-06809,bone marrow,0.8542094455852156,7.0,True,4
+CPTAC::C3L-06951,67.0,m,Adverse,12.41889117043121,True,CPTAC,CPTAC,False,>=60,C3L-06951,CPTAC::C3L-06951,bone marrow,1.5441478439425051,4.0,True,2
+CPTAC::C3L-06952,86.0,f,Adverse,11.367556468172484,True,CPTAC,CPTAC,False,>=60,C3L-06952,CPTAC::C3L-06952,bone marrow,0.7885010266940452,1.0,True,4
+CPTAC::C3L-06953,71.0,f,Favorable,11.728952772073923,True,CPTAC,CPTAC,False,>=60,C3L-06953,CPTAC::C3L-06953,bone marrow,0.3613963039014374,5.0,True,5
+CPTAC::C3L-06954,67.0,m,Adverse,13.010266940451745,False,CPTAC,CPTAC,False,>=60,C3L-06954,CPTAC::C3L-06954,bone marrow,13.010266940451745,1.0,False,2
+CPTAC::C3L-06956,69.0,f,Intermediate,23.195071868583163,False,CPTAC,CPTAC,False,>=60,C3L-06956,CPTAC::C3L-06956,peripheral blood,23.195071868583163,8.0,False,5
+CPTAC::C3L-06960,50.0,f,Intermediate,10.053388090349076,True,CPTAC,CPTAC,False,40-59,C3L-06960,CPTAC::C3L-06960,peripheral blood,10.053388090349076,8.0,False,3
+CPTAC::C3L-06981,23.0,m,Intermediate,14.685831622176591,True,CPTAC,CPTAC,False,<40,C3L-06981,CPTAC::C3L-06981,peripheral blood,14.685831622176591,6.0,False,2
+CPTAC::C3L-06982,22.0,f,Adverse,22.570841889117045,False,CPTAC,CPTAC,False,<40,C3L-06982,CPTAC::C3L-06982,peripheral blood,22.570841889117045,7.0,False,2
+CPTAC::C3L-06983,61.0,f,Favorable,3.5482546201232035,True,CPTAC,CPTAC,False,>=60,C3L-06983,CPTAC::C3L-06983,peripheral blood,3.5482546201232035,3.0,False,5
+CPTAC::C3L-06984,36.0,f,Intermediate,23.129363449691994,False,CPTAC,CPTAC,False,<40,C3L-06984,CPTAC::C3L-06984,peripheral blood,23.129363449691994,5.0,False,4
+CPTAC::C3L-07012,39.0,f,Adverse,11.663244353182751,True,CPTAC,CPTAC,False,<40,C3L-07012,CPTAC::C3L-07012,bone marrow,6.373716632443532,3.0,True,5
+CPTAC::C3L-07013,82.0,f,Favorable,12.780287474332649,False,CPTAC,CPTAC,False,>=60,C3L-07013,CPTAC::C3L-07013,bone marrow,12.780287474332649,7.0,False,3
+CPTAC::C3L-07019,38.0,m,Adverse,0.26283367556468173,False,CPTAC,CPTAC,False,<40,C3L-07019,CPTAC::C3L-07019,bone marrow,0.26283367556468173,6.0,False,5
+CPTAC::C3L-07437,75.0,f,Adverse,23.326488706365502,False,CPTAC,CPTAC,False,>=60,C3L-07437,CPTAC::C3L-07437,peripheral blood,23.326488706365502,8.0,False,4
+CPTAC::C3L-07438,79.0,f,Adverse,0.13141683778234087,False,CPTAC,CPTAC,False,>=60,C3L-07438,CPTAC::C3L-07438,bone marrow,0.13141683778234087,4.0,False,1
+CPTAC::C3L-07439,24.0,m,Adverse,20.139630390143736,True,CPTAC,CPTAC,False,<40,C3L-07439,CPTAC::C3L-07439,peripheral blood,21.35523613963039,6.0,True,1
+CPTAC::C3L-07488,64.0,m,Favorable,8.049281314168377,False,CPTAC,CPTAC,False,>=60,C3L-07488,CPTAC::C3L-07488,bone marrow,8.049281314168377,3.0,False,2
+CPTAC::C3L-07490,63.0,m,Intermediate,21.388090349075977,False,CPTAC,CPTAC,False,>=60,C3L-07490,CPTAC::C3L-07490,bone marrow,21.388090349075977,10.0,False,1
+CPTAC::C3L-07571,78.0,m,Missing,7.983572895277208,False,CPTAC,CPTAC,False,>=60,C3L-07571,CPTAC::C3L-07571,bone marrow,7.983572895277208,2.0,False,1
+CPTAC::C3L-07580,81.0,f,Missing,1.379876796714579,True,CPTAC,CPTAC,False,>=60,C3L-07580,CPTAC::C3L-07580,bone marrow,1.379876796714579,5.0,False,1
+CPTAC::C3L-07588,77.0,f,Missing,0.6899383983572895,True,CPTAC,CPTAC,False,>=60,C3L-07588,CPTAC::C3L-07588,bone marrow,0.6899383983572895,1.0,False,5
+CPTAC::C3N-00466,45.0,m,Missing,0.26283367556468173,False,CPTAC,CPTAC,False,40-59,C3N-00466,CPTAC::C3N-00466,peripheral blood,0.26283367556468173,5.0,False,2
+CPTAC::C3N-00651,60.0,f,Missing,30.258726899383984,True,CPTAC,CPTAC,False,>=60,C3N-00651,CPTAC::C3N-00651,bone marrow,30.258726899383984,10.0,False,4
+CPTAC::C3N-00656,62.0,f,Missing,53.059548254620125,False,CPTAC,CPTAC,False,>=60,C3N-00656,CPTAC::C3N-00656,bone marrow,53.059548254620125,9.0,False,1
+CPTAC::C3N-00659,60.0,f,Missing,9.987679671457906,True,CPTAC,CPTAC,False,>=60,C3N-00659,CPTAC::C3N-00659,bone marrow,9.987679671457906,4.0,False,3
+CPTAC::C3N-00660,36.0,f,Missing,0.7885010266940452,True,CPTAC,CPTAC,False,<40,C3N-00660,CPTAC::C3N-00660,bone marrow,36.79671457905544,2.0,True,5
+CPTAC::C3N-00681,31.0,m,Missing,59.1047227926078,False,CPTAC,CPTAC,False,<40,C3N-00681,CPTAC::C3N-00681,bone marrow,59.1047227926078,5.0,False,2
+CPTAC::C3N-00682,69.0,m,Missing,0.8542094455852156,True,CPTAC,CPTAC,False,>=60,C3N-00682,CPTAC::C3N-00682,bone marrow,0.8542094455852156,2.0,False,4
+CPTAC::C3N-00689,51.0,m,Missing,22.93223819301848,True,CPTAC,CPTAC,False,40-59,C3N-00689,CPTAC::C3N-00689,bone marrow,22.93223819301848,7.0,False,1

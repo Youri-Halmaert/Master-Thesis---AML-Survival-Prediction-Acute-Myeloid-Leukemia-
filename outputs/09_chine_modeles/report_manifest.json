@@ -1,0 +1,10 @@
+{
+  "sha256": {
+    "comparaison_modeles.csv": "871e29d3ecccead09a325081363ca5d797343c7a4231b4793110f28397f49f16",
+    "predictions.csv": "2b30dbe4df97a1350de06d287273ebab4a0c4ce0d723febefa7b42ef39a7a9a6",
+    "metrics.csv": "52572c8360f27e75a4d81a13a138c93d3e8fbbd839410cfa2181e1257dfba648",
+    "verification.json": "290487d9f3300afa3ebd18711bb8291b7a41fd7010f906fd7c4b62d6ddda3100",
+    "SYNTHESE.md": "69fd5603b87d9432501d959d24a2474c7208390e3aa197fd3b1a990dfb66188c"
+  },
+  "notebook_executed": true
+}

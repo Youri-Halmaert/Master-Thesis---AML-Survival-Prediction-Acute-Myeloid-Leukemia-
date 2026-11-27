@@ -1,0 +1,19 @@
+{
+  "coarsening_probabilities_exact": true,
+  "coarsening_observed_classes_exact": true,
+  "paired_deltas_verified": true,
+  "macro_weights_verified": true,
+  "confusions_verified": true,
+  "code_hash_verified": true,
+  "xlsx_sheets": [
+    "Synthèse horizons",
+    "Trois et cinq classes",
+    "Horizons par cohorte",
+    "Classes par cohorte",
+    "Effectifs",
+    "Confusions",
+    "Méthode"
+  ],
+  "xlsx_macro_values_verified": true,
+  "xlsx_no_error_cells": true
+}

@@ -1,0 +1,6 @@
+﻿Point,Nombre,Interprétation
+FLT3ITD VAF au-dessus de 1,5,Confirmer VAF versus ratio allélique avant usage ; ne pas borner automatiquement.
+Groupes sans symbole de gène,14,Conserver l'accession ; ne pas compter ces lignes comme des gènes nommés.
+Groupes sans mesure observée,6,Exclure des analyses demandant une mesure observée ; conserver la trace.
+Patients avec plus de 50 % de mesures absentes,3,Signal de qualité à examiner ; pas d'exclusion automatique à cette étape.
+Écart de lignes versus les 6 522 protéines annoncées dans l'article,14,Réconcilier les conventions de comptage ; ne pas supprimer 14 lignes pour forcer l'accord.

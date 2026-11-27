@@ -1,0 +1,5 @@
+﻿Table,Lignes,Colonnes,Une ligne représente,Unité
+Clinique,177,20,Un patient,Selon la variable
+Protéome non imputé,177,6536,Un patient,Intensité log2
+Protéome imputé publié,177,5207,Un patient,Intensité log2
+Annotations du protéome non imputé,6536,4,Un groupe de protéines,Identifiants et noms

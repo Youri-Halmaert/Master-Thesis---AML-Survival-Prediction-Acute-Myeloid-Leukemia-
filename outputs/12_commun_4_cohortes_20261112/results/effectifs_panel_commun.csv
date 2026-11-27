@@ -1,0 +1,5 @@
+﻿cohort,patients,events,common_features,missing_pct,all_missing_features
+Allemagne,252,98,3597,0.0,0
+Chine,374,131,3597,0.0,0
+BeatAML,127,70,3597,0.17818873558236414,0
+CPTAC,159,104,3597,0.09564224554704041,0

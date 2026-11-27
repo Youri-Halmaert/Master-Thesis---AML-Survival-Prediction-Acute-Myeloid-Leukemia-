@@ -1,0 +1,10 @@
+﻿Indicateur,Valeur
+Patients,174
+Décès observés,66
+Groupes protéiques testés,5057
+Effectif minimum par protéine,140
+Effectif maximum par protéine,174
+Associations univariées à FDR < 5 %,3
+Associations ajustées à FDR < 5 %,7
+Ajustements univariés non valides,0
+Ajustements âge + ELN non valides,0

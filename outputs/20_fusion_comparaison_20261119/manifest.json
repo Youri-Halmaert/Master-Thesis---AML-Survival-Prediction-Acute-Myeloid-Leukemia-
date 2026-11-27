@@ -1,0 +1,371 @@
+{
+  "source_sha256": "75fba7e2bdb3367d6f23671da8e21518548fd6cca403b9bae070056f78dd7c09",
+  "code_sha256": "1991afb8b7681d3062d8186732eebc584ef75ccc98f53eddec65f823310d4f01",
+  "pathways_sha256": "cf0643c6eebe566104739332eb3c583e9f8357f44e5bc0c63714a3a53788da3a",
+  "seed": 20261118,
+  "models": [
+    "clinical_linear",
+    "clinical_forest",
+    "pca_combined",
+    "pca_proteomic",
+    "therapeutic_linear",
+    "therapeutic_forest",
+    "pathways_linear",
+    "pathways_forest",
+    "linear_combined",
+    "linear_proteomic",
+    "forest_proteomic"
+  ],
+  "grids": {
+    "clinical_linear": [
+      {
+        "alpha": 0.1
+      },
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 100.0
+      }
+    ],
+    "clinical_forest": [
+      {
+        "leaf": 5
+      },
+      {
+        "leaf": 15
+      }
+    ],
+    "pca_combined": [
+      {
+        "components": 5,
+        "alpha": 1.0
+      },
+      {
+        "components": 5,
+        "alpha": 10.0
+      },
+      {
+        "components": 15,
+        "alpha": 1.0
+      },
+      {
+        "components": 15,
+        "alpha": 10.0
+      }
+    ],
+    "pca_proteomic": [
+      {
+        "components": 5,
+        "alpha": 1.0
+      },
+      {
+        "components": 5,
+        "alpha": 10.0
+      },
+      {
+        "components": 15,
+        "alpha": 1.0
+      },
+      {
+        "components": 15,
+        "alpha": 10.0
+      }
+    ],
+    "therapeutic_linear": [
+      {
+        "alpha": 0.1
+      },
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 100.0
+      }
+    ],
+    "therapeutic_forest": [
+      {
+        "leaf": 5
+      },
+      {
+        "leaf": 15
+      }
+    ],
+    "pathways_linear": [
+      {
+        "alpha": 0.1
+      },
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 100.0
+      }
+    ],
+    "pathways_forest": [
+      {
+        "leaf": 5
+      },
+      {
+        "leaf": 15
+      }
+    ],
+    "linear_combined": [
+      {
+        "fraction": 1.0
+      },
+      {
+        "fraction": 0.5
+      },
+      {
+        "fraction": 0.2
+      },
+      {
+        "fraction": 0.1
+      }
+    ],
+    "linear_proteomic": [
+      {
+        "fraction": 1.0
+      },
+      {
+        "fraction": 0.5
+      },
+      {
+        "fraction": 0.2
+      },
+      {
+        "fraction": 0.1
+      }
+    ],
+    "forest_proteomic": [
+      {
+        "leaf": 5
+      },
+      {
+        "leaf": 15
+      }
+    ]
+  },
+  "n": 912,
+  "p": 3597,
+  "outer": 5,
+  "inner": 3,
+  "horizons": [
+    6.0,
+    12.0,
+    18.0,
+    24.0
+  ],
+  "pathways": {
+    "R-HSA-109581": [
+      "ACIN1",
+      "ADD1",
+      "ADRM1",
+      "AKT1",
+      "AKT2",
+      "APAF1",
+      "APIP",
+      "BAK1",
+      "BCAP31",
+      "BCL2",
+      "BID",
+      "C1QBP",
+      "CASP3",
+      "CASP6",
+      "CASP7",
+      "CASP8",
+      "CD14",
+      "CYCS",
+      "DFFA",
+      "DIABLO",
+      "DYNLL1",
+      "FADD",
+      "FNTA",
+      "GSDMD",
+      "GSN",
+      "HMGB1",
+      "HMGB2",
+      "KPNA1",
+      "KPNB1",
+      "LMNB1",
+      "MAPK1",
+      "MAPK3",
+      "MAPK8",
+      "NMT1",
+      "OMA1",
+      "OPA1",
+      "PAK2",
+      "PRKCD",
+      "PSMA1",
+      "PSMA2",
+      "PSMA3",
+      "PSMA4",
+      "PSMA5",
+      "PSMA6",
+      "PSMA7",
+      "PSMB1",
+      "PSMB2",
+      "PSMB3",
+      "PSMB4",
+      "PSMB5",
+      "PSMB6",
+      "PSMB7",
+      "PSMC1",
+      "PSMC2",
+      "PSMC3",
+      "PSMC4",
+      "PSMC5",
+      "PSMC6",
+      "PSMD1",
+      "PSMD11",
+      "PSMD12",
+      "PSMD14",
+      "PSMD2",
+      "PSMD3",
+      "PSMD6",
+      "PSMD7",
+      "PSMD8",
+      "RIPK1",
+      "ROCK1",
+      "SATB1",
+      "STAT3",
+      "STK24",
+      "STK26",
+      "TRAF2",
+      "VIM",
+      "YWHAB",
+      "YWHAE",
+      "YWHAG",
+      "YWHAH",
+      "YWHAQ",
+      "YWHAZ"
+    ],
+    "R-HSA-611105": [
+      "ACAD9",
+      "COX15",
+      "COX17",
+      "COX20",
+      "COX4I1",
+      "COX5A",
+      "COX5B",
+      "COX6B1",
+      "COX6C",
+      "COX7A2",
+      "COX7A2L",
+      "COX7B",
+      "COX7C",
+      "CYC1",
+      "CYCS",
+      "ECSIT",
+      "ETFA",
+      "ETFB",
+      "ETFDH",
+      "FOXRED1",
+      "FXN",
+      "GOT1",
+      "GOT2",
+      "HCCS",
+      "HSCB",
+      "HSPA9",
+      "ISCU",
+      "LETM1",
+      "LYRM4",
+      "LYRM7",
+      "MDH1",
+      "MDH2",
+      "NDUFA10",
+      "NDUFA13",
+      "NDUFA2",
+      "NDUFA3",
+      "NDUFA5",
+      "NDUFA6",
+      "NDUFA7",
+      "NDUFA8",
+      "NDUFA9",
+      "NDUFAB1",
+      "NDUFAF2",
+      "NDUFAF3",
+      "NDUFAF6",
+      "NDUFAF7",
+      "NDUFB1",
+      "NDUFB10",
+      "NDUFB3",
+      "NDUFB4",
+      "NDUFB5",
+      "NDUFB7",
+      "NDUFB8",
+      "NDUFS1",
+      "NDUFS2",
+      "NDUFS3",
+      "NDUFS4",
+      "NDUFS5",
+      "NDUFS6",
+      "NDUFS7",
+      "NDUFS8",
+      "NDUFV1",
+      "NDUFV2",
+      "NDUFV3",
+      "NUBPL",
+      "OXA1L",
+      "SCO1",
+      "SCO2",
+      "SDHA",
+      "SDHB",
+      "SFXN4",
+      "SLC25A11",
+      "SLC25A12",
+      "SLC25A22",
+      "SMIM20",
+      "SURF1",
+      "TACO1",
+      "TIMM21",
+      "TIMMDC1",
+      "TMEM126A",
+      "TRAP1",
+      "TTC19",
+      "UQCC1",
+      "UQCC2",
+      "UQCRB",
+      "UQCRC1",
+      "UQCRC2",
+      "UQCRFS1",
+      "UQCRQ"
+    ],
+    "R-HSA-9615933": [
+      "KPNB1",
+      "NDC1",
+      "NUP107",
+      "NUP133",
+      "NUP155",
+      "NUP160",
+      "NUP188",
+      "NUP205",
+      "NUP35",
+      "NUP37",
+      "NUP43",
+      "NUP54",
+      "NUP62",
+      "NUP85",
+      "NUP93",
+      "NUP98",
+      "RAN",
+      "RANGAP1",
+      "RCC1",
+      "SEC13",
+      "SEH1L",
+      "SUMO1",
+      "TNPO1",
+      "UBE2I"
+    ]
+  }
+}

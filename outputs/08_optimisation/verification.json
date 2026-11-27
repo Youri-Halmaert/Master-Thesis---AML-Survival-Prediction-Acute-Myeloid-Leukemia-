@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "patients": 252,
+  "repeats": 3,
+  "outer_folds": 15,
+  "inner_folds": 45,
+  "prediction_rows": 18144,
+  "thresholds_recomputed_from_inner_predictions": true
+}

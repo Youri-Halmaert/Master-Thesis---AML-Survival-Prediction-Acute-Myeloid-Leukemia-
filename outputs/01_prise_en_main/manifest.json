@@ -1,0 +1,42 @@
+{
+  "source": "Data S1 Discovery Cohort.xlsx",
+  "source_sha256": "8f0cef2622696bf220a10facffe18f7ef56bf75ec1bd966397ccd821218fc2b8",
+  "sheets_used": [
+    "Cover Sheet",
+    "Clinical Characteristics",
+    "Unimputed Proteome",
+    "Imputed Proteome"
+  ],
+  "python": "3.12.2",
+  "packages": {
+    "pandas": "2.3.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "lifelines": "0.30.3",
+    "scikit-learn": "1.9.1",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "n_patients": 177,
+  "n_events": 67,
+  "n_protein_groups_raw": 6536,
+  "n_protein_groups_published_imputed": 5207,
+  "pca": {
+    "missing_threshold": 0.2,
+    "filter": "Observed variance > 0",
+    "imputation": "Per-protein median",
+    "scaling": "Per-protein standardization",
+    "random_state": 42,
+    "n_groups": 5023
+  },
+  "validation_cohort_used": false,
+  "limitations": [
+    "Descriptive analysis only",
+    "No causal or predictive claims"
+  ],
+  "analysis_source_sha256": "28cd3c4e313cdb0993584fabbd22a3c77bf96fbc96fa3e01f1dcdd3284ffc4e6",
+  "loader_source_sha256": "90a176696ea5e61bcce8a88d9719b0c0459926accdc7ae6e84cc5bf9c0fee2f0"
+}

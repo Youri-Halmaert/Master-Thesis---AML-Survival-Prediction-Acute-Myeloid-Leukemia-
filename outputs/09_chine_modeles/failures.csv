@@ -1,0 +1,90 @@
+﻿endpoint,repeat,fold,stage,protocol,model,candidate,inner,error
+OS,1,1,inner,06,linear_combined,2,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,1,inner,06,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,1,inner,06,linear_combined,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,1,inner,06,linear_combined,2,2,Numerical warning: linear_combined
+OS,1,1,inner,06,linear_combined,3,2,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,1,inner,06,linear_combined,4,2,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,1,inner,06,linear_combined,2,3,Numerical warning: linear_combined
+OS,1,1,inner,06,linear_combined,3,3,Numerical warning: linear_combined
+OS,1,1,inner,06,linear_combined,4,3,Numerical warning: linear_combined
+OS,1,2,inner,06,linear_proteomic,2,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,2,inner,06,linear_proteomic,3,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,2,inner,06,linear_proteomic,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,2,inner,06,linear_combined,2,1,Numerical warning: linear_combined
+OS,1,2,inner,06,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,2,inner,06,linear_combined,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,2,inner,06,linear_combined,2,2,Numerical warning: linear_combined
+OS,1,2,inner,06,linear_combined,3,2,Numerical warning: linear_combined
+OS,1,2,inner,06,linear_combined,4,2,Numerical warning: linear_combined
+OS,1,3,inner,06,linear_proteomic,3,1,Numerical warning: linear_proteomic
+OS,1,3,inner,06,linear_proteomic,4,1,Numerical warning: linear_proteomic
+OS,1,3,inner,06,linear_combined,2,1,Numerical warning: linear_combined
+OS,1,3,inner,06,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,3,inner,06,linear_combined,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,3,inner,06,linear_combined,2,2,Numerical warning: linear_combined
+OS,1,3,inner,06,linear_combined,3,2,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,3,inner,06,linear_combined,4,2,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,3,inner,06,linear_proteomic,3,3,Numerical warning: linear_proteomic
+OS,1,3,inner,06,linear_proteomic,4,3,Numerical warning: linear_proteomic
+OS,1,3,inner,06,linear_combined,2,3,Numerical warning: linear_combined
+OS,1,3,inner,06,linear_combined,3,3,Numerical warning: linear_combined
+OS,1,3,inner,06,linear_combined,4,3,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,4,inner,06,linear_combined,2,1,Numerical warning: linear_combined
+OS,1,4,inner,06,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,4,inner,06,linear_combined,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,4,inner,08,pca_linear,23,1,Numerical warning: pca_linear
+OS,1,4,inner,08,pca_linear,24,1,Numerical warning: pca_linear
+OS,1,4,inner,06,linear_proteomic,3,2,Numerical warning: linear_proteomic
+OS,1,4,inner,06,linear_proteomic,4,2,Numerical warning: linear_proteomic
+OS,1,4,inner,06,linear_combined,2,2,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,4,inner,06,linear_combined,3,2,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,4,inner,06,linear_combined,4,2,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,4,inner,06,linear_combined,2,3,Numerical warning: linear_combined
+OS,1,4,inner,06,linear_combined,3,3,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,4,inner,06,linear_combined,4,3,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,5,inner,06,linear_combined,2,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,5,inner,06,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,5,inner,06,linear_combined,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,5,inner,06,linear_proteomic,3,2,Numerical warning: linear_proteomic
+OS,1,5,inner,06,linear_proteomic,4,2,Numerical warning: linear_proteomic
+OS,1,5,inner,06,linear_combined,2,3,Numerical warning: linear_combined
+OS,1,5,inner,06,linear_combined,3,3,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,1,5,inner,06,linear_combined,4,3,"Numerical error, because weights are too large. Consider increasing alpha."
+OS,2,1,inner,08,pca_linear,23,3,Numerical warning: pca_linear
+OS,2,1,inner,08,pca_linear,24,3,Numerical warning: pca_linear
+OS,2,4,inner,08,pca_linear,24,3,Numerical warning: pca_linear
+OS,2,5,inner,08,pca_linear,24,1,Numerical warning: pca_linear
+OS,3,2,inner,08,pca_linear,24,1,Numerical warning: pca_linear
+OS,3,3,inner,08,pca_linear,19,3,Numerical warning: pca_linear
+OS,3,3,inner,08,pca_linear,23,3,Numerical warning: pca_linear
+OS,3,3,inner,08,pca_linear,24,3,Numerical warning: pca_linear
+EFS,1,1,inner,06,linear_combined,3,1,Numerical warning: linear_combined
+EFS,1,1,inner,06,linear_combined,4,1,Numerical warning: linear_combined
+EFS,1,3,inner,06,linear_combined,2,1,Numerical warning: linear_combined
+EFS,1,3,inner,06,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,1,3,inner,06,linear_combined,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,1,3,inner,06,linear_proteomic,3,2,Numerical warning: linear_proteomic
+EFS,1,3,inner,06,linear_proteomic,4,2,Numerical warning: linear_proteomic
+EFS,1,3,inner,06,linear_combined,2,2,Numerical warning: linear_combined
+EFS,1,3,inner,06,linear_combined,3,2,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,1,3,inner,06,linear_combined,4,2,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,1,3,inner,06,linear_combined,3,3,Numerical warning: linear_combined
+EFS,1,3,inner,06,linear_combined,4,3,Numerical warning: linear_combined
+EFS,1,4,inner,06,linear_combined,2,1,Numerical warning: linear_combined
+EFS,1,4,inner,06,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,1,4,inner,06,linear_combined,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,1,4,inner,06,linear_proteomic,2,2,Numerical warning: linear_proteomic
+EFS,1,4,inner,06,linear_proteomic,3,2,Numerical warning: linear_proteomic
+EFS,1,4,inner,06,linear_proteomic,4,2,Numerical warning: linear_proteomic
+EFS,1,4,inner,06,linear_combined,2,2,Numerical warning: linear_combined
+EFS,1,4,inner,06,linear_combined,3,2,Numerical warning: linear_combined
+EFS,1,4,inner,06,linear_combined,4,2,Numerical warning: linear_combined
+EFS,1,4,inner,06,linear_combined,2,3,Numerical warning: linear_combined
+EFS,1,4,inner,06,linear_combined,3,3,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,1,4,inner,06,linear_combined,4,3,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,1,5,inner,06,linear_combined,3,1,Numerical warning: linear_combined
+EFS,1,5,inner,06,linear_combined,4,1,"Numerical error, because weights are too large. Consider increasing alpha."
+EFS,2,2,inner,08,pca_linear,24,1,Numerical warning: pca_linear
+EFS,2,4,inner,08,pca_linear,24,1,Numerical warning: pca_linear
+EFS,3,5,inner,08,pca_linear,24,1,Numerical warning: pca_linear

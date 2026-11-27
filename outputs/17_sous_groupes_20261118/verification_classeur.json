@@ -1,0 +1,19 @@
+{
+  "checked_rows": {
+    "survival": 224,
+    "remission": 60,
+    "horizons": 448
+  },
+  "all_values_match": true,
+  "sheets": [
+    "Allemagne",
+    "Chine",
+    "BeatAML",
+    "CPTAC",
+    "Rémission CR1",
+    "Erreurs survie",
+    "Méthode"
+  ],
+  "filter_verified": true,
+  "sources_unchanged": true
+}

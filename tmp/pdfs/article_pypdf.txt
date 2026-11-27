@@ -1,0 +1,3343 @@
+
+=== PAGE 1 ===
+Article
+The proteogenomic subtypes of acute myeloid
+leukemia
+Graphical abstract
+Highlights
+d Proteogenomic characterization of acute myeloid leukemia
+blasts from 252 patients
+d Identiﬁcation of ﬁve proteomic AML subtypes with speciﬁc
+biological features
+d Proteomics reveals Mito-AML as a high-risk subtype not
+evident in genomics
+d Mito-AML is hypersensitive to drugs targeting mitochondrial
+complex I
+Authors
+Ashok Kumar Jayavelu,
+Sebastian Wolf, Florian Buettner, ...,
+Hubert Serve, Matthias Mann,
+Thomas Oellerich
+Correspondence
+hubert.serve@kgu.de (H.S.),
+mmann@biochem.mpg.de (M.M.),
+thomas.oellerich@kgu.de (T.O.)
+In brief
+Jayavelu et al. perform an integrated
+multi-omics approach to elucidate the
+proteogenomic landscape of acute
+myeloid leukemia. Five proteomic AML
+subtypes are identiﬁed, each reﬂecting
+speciﬁc biological features. One
+proteomic subtype (Mito-AML) is
+characterized by high expression of
+mitochondrial proteins, shows poor
+outcome, and is hyper-dependent on
+complex I-dependent respiration.
+C3 C4 C5 C6C-Mito
+CI
+AAA
+A
+AA A
+A
+AML patients (252)
+CI-dependent
+respiration
+MOFA
+Transcriptomics
+Proteomics
+Proteomics
+Clinical Data
+Genomics Cytogenetics
+Validation of
+Mito-AML
+Cell Lines
+Primary AML blasts
+Clusters
+Outcome
+High expression of
+mitochondrial proteins
+Proteogenomic
+analysis
+Proteomic
+AML Subtypes
+Diagnostic
+Signature
+Functional
+Relevance Mito-low
+Mito-high
+Response
+to Venetoclax
+G
+G
+Jayavelu et al., 2022, Cancer Cell 40, 301–317
+March 14, 2022 ª 2022 Elsevier Inc.
+https://doi.org/10.1016/j.ccell.2022.02.006 ll
+
+
+=== PAGE 2 ===
+Article
+The proteogenomic subtypes
+of acute myeloid leukemia
+Ashok Kumar Jayavelu, 1,4,26,27 Sebastian Wolf,2,23,27 Florian Buettner,3,5,23,27 Gabriela Alexe,6 Bjo¨ rn H €aupl,2,3,23
+Federico Comoglio,7 Constanze Schneider,2 Carmen Doebele,2,3 Dominik C. Fuhrmann, 8 Sebastian Wagner,2
+Elisa Donato,9,10 Carolin Andresen,9,10 Anne C. Wilke, 2 Alena Zindel,2,3 Dominique Jahn,2,3 Bianca Splettstoesser,1
+Uwe Plessmann,11 Silvia M €unch,2 Khali Abou-El-Ardat,2 Philipp Makowka,2 Fabian Acker,2 Julius C. Enssle, 2
+Anjali Cremer,2 Frank Schn €utgen,2,3,23 Nina Kurrle,2,3,23 Bjo¨ rn Chapuy,12,24 Jens Lo¨ ber,12,24 Sylvia Hartmann,13
+(Author list continued on next page)
+SUMMARY
+Acute myeloid leukemia (AML) is an aggressive blood cancer with a poor prognosis. We report a comprehen-
+sive proteogenomic analysis of bone marrow biopsies from 252 uniformly treated AML patients to elucidate
+the molecular pathophysiology of AML in order to inform future diagnostic and therapeutic approaches. In
+addition to in-depth quantitative proteomics, our analysis includes cytogenetic proﬁling and DNA/RNA
+sequencing. We identify ﬁve proteomic AML subtypes, each reﬂecting speciﬁc biological features spanning
+genomic boundaries. Two of these proteomic subtypes correlate with patient outcome, but none is exclu-
+sively associated with speciﬁc genomic aberrations. Remarkably, one subtype (Mito-AML), which is captured
+only in the proteome, is characterized by high expression of mitochondrial proteins and confers poor
+outcome, with reduced remission rate and shorter overall survival on treatment with intensive induction
+chemotherapy. Functional analyses reveal that Mito-AML is metabolically wired toward stronger complex
+I-dependent respiration and is more responsive to treatment with the BCL2 inhibitor venetoclax.
+INTRODUCTION
+Acute myeloid leukemia (AML) is a clinically and genetically het-
+erogeneous disease characterized by bone marrow inﬁltration
+with immature leukemic blasts leading to bone marrow failure.
+Genomic studies have identiﬁed driver events in AML: mutations
+and cytogenetic aberrations, which deﬁne prognostic subgroups
+and suggest drug targets ( Do¨ hner et al., 2017 ; Papaemmanuil
+1Department of Proteomics and Signal Transduction, Max Planck Institute of Biochemistry, Martinsried, Germany
+2Department of Medicine II, Hematology/Oncology, University Hospital Frankfurt, Goethe University, Theodor-Stern-Kai 7, Frankfurt,
+Germany
+3German Cancer Consortium (DKTK), Partner Site Frankfurt/Mainz and German Cancer Research Center (DKFZ), Heidelberg, Germany
+4Clinical Cooperation Unit Pediatric Leukemia, DKFZ and Department of Pediatric Oncology, Hematology and Immunology, University of
+Heidelberg, Germany
+5Department of Medicine, University Hospital Frankfurt, Goethe University, Frankfurt, Germany
+6Division of Hematology/Oncology, Department of Pediatric Oncology, Dana-Farber Cancer Institute and Boston Children’s Hospital, Boston,
+MA, USA
+7enGene Statistics GmbH, Basel, Switzerland
+8Department of Biochemistry I, Goethe University, Frankfurt, Germany
+9Division of Stem Cells and Cancer, German Cancer Research Center (DKFZ) and DKFZ-ZMBH Alliance, Heidelberg, Germany
+10Heidelberg Institute for Stem Cell Technology and Experimental Medicine (HI-STEM gGmbH), Heidelberg, Germany
+11Bioanalytical Mass Spectrometry Group, Max Planck Institute for Biophysical Chemistry, Go ¨ ttingen, Germany
+12Department of Medical Hematology and Oncology, University Medical Center Go ¨ ttingen, Go¨ ttingen, Germany
+13Dr. Senckenberg Institute of Pathology, University Hospital Frankfurt, Frankfurt, Germany
+14Functional Proteomics, Institute of Cardiovascular Physiology, Goethe University, Frankfurt, Germany
+15Pattern Recognition and Digital Medicine, Heidelberg Institute for Stem Cell Technology and Experimental Medicine (HI-STEM), Heidelberg,
+Germany
+16Computational Oncology, Molecular Precision Oncology Program, National Center for Tumor Diseases (NCT) Heidelberg and German
+Cancer Research Center (DKFZ), Heidelberg, Germany
+17Institute of Bioinformatics, University Medicine Greifswald, Greifswald, Germany
+18Computational Systems Biochemistry Research Group, Max Planck Institute of Biochemistry, Martinsried, Germany
+19Department of Internal Medicine I, University Hospital Carl Gustav Carus TU Dresden, Dresden, Germany
+(Afﬁliations continued on next page)
+Cancer Cell 40, 301–317, March 14, 2022 ª 2022 Elsevier Inc. 301
+ll
+
+=== PAGE 3 ===
+et al., 2016 ). Knowledge of the individual genomic features of a
+given AML has become valuable for decisions regarding therapy
+stratiﬁcation (DiNardo et al., 2018 ; Stone et al., 2017 ). However,
+even though genomics has helped to resolve some of the clinical
+heterogeneity of AML and has revealed speciﬁc drug targets,
+there remain many challenges. First, there continues to be a
+mismatch between the genomic risk stratiﬁcation and clinical
+outcome for some individual patients. For example, a consider-
+able number of patients with genetic features associated with a
+favorable outcome (e.g., Nucleophosmin [NPM1]-mutant and
+core-binding factor [CBF] leukemias) in fact show poor outcome
+under standard therapy, highlighting our incomplete understand-
+ing of the pathophysiology of AML and its response to therapy
+(Lachowiez et al., 2020; Solh et al., 2014). Second, most mutated
+effectors in AML are still not druggable, and their impact on
+downstream processes, such as protein networks and particu-
+larly drug response, remains poorly understood ( Shafer and
+Grant, 2016). Hence there is a strong medical need to elucidate
+the mechanisms governing the maintenance of AML as a basis
+for identifying new drug targets. Moreover, future efforts are
+needed to reﬁne AML classiﬁcation beyond genomic features,
+to improve biomarker identiﬁcation and therapy stratiﬁcation.
+More recently, the combination treatment with azacitidine plus
+the BCL2 antagonist venetoclax showed strong efﬁcacy in AML
+patients who are ineligible for intensive induction therapy ( Di-
+Nardo et al., 2020 ). This efﬁcacious ‘‘mutation-agnostic’’
+approach is now regarded as the preferred therapy for such pa-
+tients and has become an important backbone for the develop-
+ment of future therapies. Mechanistically, this combination has a
+synergistic effect on AML cell survival, because it not only in-
+hibits antiapoptotic pathways but also disrupts energy supply
+by inhibition of mitochondrial oxidative phosphorylation (OX-
+PHOS), thereby inducing a metabolic crisis in AML blasts ( Pol-
+lyea et al., 2018 ; Sharon et al., 2019 ). However, despite the
+high efﬁcacy of this combination treatment, biomarkers for
+response prediction are currently lacking, especially because
+genomic markers showed only limited predictive value ( Bhatt
+et al., 2020 ). More accurate response predictions, which go
+beyond genomic aberrations, are needed for some of our newest
+approaches to treating AML.
+Proteomics has long been seen as a promising technique com-
+plementary to genomics for elucidating cancer biology and iden-
+tifying diagnostic and predictive biomarkers (Chopra et al., 2013).
+However, there are still only very few, if any, clinically relevant bio-
+markers and disease subtypes that have been identiﬁed by this
+technology. In recent years the constant improvement of proteo-
+mic techniques has paved the way for very deep quantitative
+proﬁling of cellular proteomes, now making it possible to eluci-
+date the molecular pathophysiology of cancer beyond mere ge-
+nomics and to systematically deﬁne proteogenomic disease sub-
+types and biomarkers with clinical relevance (Coscia et al., 2018).
+Here, we present an integrated multi-platform analysis of pro-
+tein and gene expression, as well as cytogenetics and somatic
+mutations, to capture the rewiring of the intracellular proteome
+that appears to be caused by a combination of genomic and
+non-genomic mechanisms. Because the rewiring of the prote-
+ome is the downstream consequence of these mechanisms,
+we hypothesized that our approach may add to the current
+AML classiﬁcation by identifying proteomic AML subtypes with
+speciﬁc clinical and molecular features that could identify thera-
+peutic vulnerabilities and aid in the identiﬁcation of pathogenic
+mechanisms and predictive biomarkers.
+RESULTS
+Discovery of proteomic AML subtypes and their
+biological features
+Our multi-platform approach aiming at the identiﬁcation of prote-
+omic and proteogenomic AML subgroups included: (1) protein
+expression, (2) gene expression, as well as (3) mutation and (4)
+cytogenetic proﬁling. We performed in-depth proteome quantiﬁ-
+cation of AML samples using our sensitive high-throughput sin-
+gle-run workﬂow ( Kulak et al., 2014 ). In this study, we identiﬁed
+9,564 distinct protein groups in AML cells at a peptide and protein
+false discovery rate (FDR) of less than 1%. This covered a dy-
+namic range of a protein signal spanning more than six orders
+of magnitude. Two cohorts of treatment-naive patients were pro-
+ﬁled: a discovery cohort of 177 patients (proteome coverage
+6,522 proteins) and an independent validation cohort of 75 pa-
+tients (proteome coverage 6,754 proteins) ( Figure S1 A). In the
+discovery cohort, protein expression was analyzed quantitatively
+by label-free mass spectrometry ( Figure S1 B) in Ficoll-
+enriched bone marrow blasts from 177 untreated patients with
+AML who were all treated by intensive induction chemotherapy
+(cytarabine and daunorubicin; 7 + 3 regimen). This cohort
+included de novo and secondary and therapy-related AML; it
+Peter J. Wild, 13 Ilka Wittig,14 Daniel H €ubschmann,9,10,15,16 Lars Kaderali,17 J€urgen Cox,18 Bernhard Br €une,8
+Christoph Ro¨ llig,19 Christian Thiede,19 Bjo¨ rn Steffen,2 Martin Bornh €auser,19,20 Andreas Trumpp,9,10,25
+Henning Urlaub,11,21 Kimberly Stegmaier,6,22 Hubert Serve,2,3,23,* Matthias Mann,1,* and Thomas Oellerich 2,3,23,28,*
+20National Center for Tumor Diseases, Dresden (NCT/UCC), Dresden, Germany
+21Bioanalytics, Institute for Clinical Chemistry, University Medical Center Go ¨ ttingen, Go¨ ttingen, Germany
+22The Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA
+23Frankfurt Cancer Institute, Goethe University Frankfurt, Frankfurt, Germany
+24Department of Hematology, Oncology and Tumor Immunology, Charite ´ , Campus Benjamin Franklin, University Medicine Berlin, Berlin,
+Germany
+25German Cancer Consortium (DKTK), Heidelberg, Germany
+26Hopp Children’s Cancer Center Heidelberg - KiTZ, Heidelberg, Germany
+27These authors contributed equally
+28Lead contact
+*Correspondence: hubert.serve@kgu.de (H.S.), mmann@biochem.mpg.de (M.M.), thomas.oellerich@kgu.de (T.O.)
+https://doi.org/10.1016/j.ccell.2022.02.006
+ll
+Article
+302 Cancer Cell 40, 301–317, March 14, 2022
+
+=== PAGE 4 ===
+covered all European LeukemiaNet (ELN) (Do¨ hner et al., 2017) cy-
+togenetic risk categories and showed outcomes similar to those
+of previously published representative AML cohorts (Boddu et al.,
+2019; Herold et al., 2020 )( Table 1 ; Figure 1 A). In addition, tar-
+geted sequencing of somatic mutations revealed mutation fre-
+quencies similar to those previously reported in AML (Figure S1C;
+Data S1). Cytogenetic aberrations were determined by conven-
+tional metaphase karyotyping and conﬁrmed by ﬂuorescence in
+situ hybridization during routine diagnostics ( Table S1).
+To characterize patient subpopulations within the proteomic
+landscape in the discovery cohort, we performed a distance-
+based analysis of the quantitative proteome data ( Data S2 ,
+ﬁltered for quantiﬁed proteins). We computed pairwise distances
+between patients and performed unsupervised hierarchical clus-
+tering to identify coherent proteomic subgroups of similar pa-
+tients ( Figure 1 B). This data-driven approach revealed six
+distinct proteomic subgroups (clusters [C] 1–6). Notably, none
+of them showed an exclusive association with any speciﬁc mu-
+tation type or cytogenetic aberration. Next, we performed a
+pathway-based characterization of all proteomic clusters to
+investigate speciﬁc biological features of individual proteomic
+subgroups. We identiﬁed biological proﬁles for all six clusters
+(Figure S1D; Table S2). A comparative cluster analysis revealed
+that C1 and C2 had a common proﬁle dominated by highly ex-
+pressed mitochondrial proteins and mitochondria-related pro-
+cesses, distinct from all other clusters ( Figure S1 D). Therefore,
+we merged patients from those clusters to form a larger sub-
+population (frequency 14%). We conﬁrmed the unique mito-
+chondrial proﬁle of this merged cluster by performing a gene
+set variation analysis (GSVA) of all patients, and we analyzed
+the cluster-wise enrichment proﬁles of pathways that were
+differentially regulated between the ﬁve consolidated clusters
+(FDR < 0.01; Figure 1 C); we refer to the merged cluster as the
+Mito cluster (C-Mito). Notably, enrichment of mitochondrial pro-
+teins was not correlated with mitochondrial mass ( Figure S1E) or
+higher proliferation rates of the respective AML blasts as re-
+vealed by an assessment of Ki-67 expression by expert pathol-
+ogists who were blinded for the proteomic cluster assignment
+(Figures S1 F and S1G); therefore, C-Mito does not just reﬂect
+more proliferative disease. Also, C-Mito was not enriched for
+any speciﬁc French-American-British (FAB) subtype, indicating
+that C-Mito is not linked to particular cellular differentiation
+stages ( Table S3 ). C3–6 are associated with processes related
+to RNA-processing (C3), and myeloid leukocyte activation and
+immune response (C4–6). C4 and C6 had a higher frequency of
+AML with maturation (M2), while C3 was enriched for undifferen-
+tiated (M0) and minimally differentiated (M1) AML and C5 for
+myelomonocytic (M4) AML ( Table S3), respectively.
+Our resource dataset allows assessment of protein expres-
+sion patterns in proteomic and genomic AML subtypes. To
+obtain more detailed insight into proteomic differences among
+the proteomic AML subtypes identiﬁed, we explored the
+expression patterns of transcription factors and kinases. We
+found signiﬁcant differences in expression of these protein clas-
+ses among the proteomic subtypes ( Figures 1 D and 1E). For
+example, transcription factors of the signal transducers and ac-
+tivators of transcription (STAT) family were less strongly ex-
+pressed in C-Mito ( Figures 1 D and S2A), which is interesting
+in light of previous studies showing that STATs are involved in
+the regulation of mitochondrial function ( Meier and Larner,
+2014). Similarly, differences in the expression of kinases were
+observed. For example, a signiﬁcant upregulation of pyruvate
+dehydrogenase kinases (PDHKs) in C-Mito, among others,
+pointed toward a speciﬁc metabolic wiring of this AML subtype
+(Figure 1E). Our proteogenomic resource furthermore allows the
+investigation of protein drug targets. As an example, we as-
+sessed CD47 expression, a drug target currently under clinical
+evaluation ( Sallman et al., 2019 ). Interestingly, we found that
+CD47 expression was highly variable and is particularly up-
+regulated in C-Mito and C4 ( Figures S2B and S2C), which might
+have therapeutic implications.
+To gain an integrated proteogenomic perspective, we next
+performed RNA sequencing to characterize (in addition to muta-
+tions, cytogenetics, and proteome) the transcriptome of the AML
+blasts from our discovery cohort ( Table 1 ). We obtained tran-
+scriptome data for 136 patients in the discovery cohort, and
+60,523 unique transcripts were quantiﬁed ( Figure S1 A; Data
+S1). The transcriptomic data obtained were strongly correlated
+with previously published gene expression analyses in AML
+Table 1. Clinical characteristics of AML patients
+Discovery
+cohort
+(N = 177)
+Validation
+cohort
+(N = 75)
+Age at ﬁrst diagnosis (years)
+Median 58 46
+Range 18.6–79.0 18.0–78.0
+Female sex, n (%) 72 (40.7) 43 (45.3)
+European LeukemiaNet classiﬁcation, n/N (%)
+Favorable 57/177 (32.2) 49/75 (65.3)
+Intermediate 84/177 (47.5) 25/75 (33.3)
+Adverse 36/177 (20.3) 1/75 (1.3)
+French-American-British (FAB) classiﬁcation, n/N (%)
+M0 8/177 (4.5) 0/75 (0)
+M1 32/177 (18.1) 11/75 (14.7)
+M2 66/177 (37.3) 25/75 (33.3)
+M4 46/177 (26.0) 9/75 (12.0)
+M4Eo 11/177 (6.2) 20/75 (26.7)
+M5 4/177 (2.3) 0/75 (0)
+M5a 2/177 (1.1) 2/75 (2.7)
+M5b 7/177 (4.0) 1/75 (1.3)
+M6 1/177 (0.6) 0/75 (0)
+Not classiﬁed 0/177 (0) 7/75 (9.3)
+Precursor, n/N (%)
+Secondary AML 29/177 (16.4) 2 (2.7)
+Therapy-related AML 7/177 (4.0) 3 (4.0)
+White blood count at ﬁrst diagnosis, mg/dL
+Median 10,000 30,000
+Range 400–289,000 2,000–287,000
+Second induction cycle, n/N (%) 126/177 (71.2) 63/75 (84.0)
+Allogeneic stem cell
+transplantation, n/N (%)
+104/177 (58.8) 21/75 (28.0)
+See also Data S3.
+ll
+Article
+Cancer Cell 40, 301–317, March 14, 2022 303
+
+=== PAGE 5 ===
+(Figure S2D) (Ley et al., 2013). Because correlation between RNA
+and protein has been reported to be highly variable and to be
+dependent on the cellular models studied, we ﬁrst compared
+protein and RNA expression data in our cohort ( Chen et al.,
+2002; Ghazalpour et al., 2011). We found a signiﬁcant correlation
+(FDR < 1%) for 1,588 out of 5,702 gene-protein pairs that were
+measured in both the transcriptome and the proteome, conﬁrm-
+ing a large heterogeneity across genes in terms of the correlation
+between RNA and protein in AML blasts ( Figures S2E and S2F).
+Highly correlated gene-protein pairs were enriched for pathways
+related to immune response and microbial defense, while genes
+associated with the mitochondrion had a signiﬁcantly lower ab-
+solute correlation than other genes did (p = 0.005, Wilcoxon
+rank-sum test; Figure S2G).
+Kinase Family
+AGC
+Atypi
+cal
+CAMK
+CK1
+CMGCOtherST
+E TKTKL
+C-Mito
+C3
+C4
+C5
+C6
+Kinases
+Z-Score
+−1
+0
+1
+2
+Spearman Rho
+−0.5
+0
+0.5
+C-Mito
+Clust
+er 3
+Clus
+ter 4
+Cluster 5Cluste
+r 6
+Cluster
+ANTIMICROBIAL HUMORAL RESPONSE
+DEFENSE RESPONSE TO BACTERIUM
+BLOOD MICROPARTICLE
+COAGULATION
+ACTIN FILAMENT ORGANIZATION
+PHAGOCYTOSIS
+SECRETION
+LEUKOCYTE MIGRATION
+LEUKOCYTE MEDIATED IMMUNITY
+MYELOID LEUKOCYTE ACTIVATION
+RNA EXPORT FROM NUCLEUS
+RNA PROCESSING
+VIRAL GENE EXPRESSION
+mRNA BINDING
+ncRNA METABOLIC PROCESS
+CHROMATIN
+MITOCHONDRIAL MATRIX
+AEROBIC RESPIRATION
+MITOCHONDRIAL PROTEIN COMPLEX
+DBD
+bH
+LHbZIP
+C2H
+2 Z
+FEts
+ForkheadGATA
+HMG
+/So
+x
+Homeodomain
+Nuc
+lea
+r receptorOther
+s*
+STATT−
+box
+Transcription Factors
+C-Mito
+C3
+C4
+C5
+C6
++++++
++++++++++++++++++++++
+++ ++++++ ++++++++++++ + ++ ++
+++++++++
++
+++++++++++++++ ++ +++++++ +++++++ + + ++++
++
++
++
+++++
+++ +
++
+++ +
+p = 0.00028
+0.00
+0.25
+0.50
+0.75
+1.00
+02 5 5 0 7 5 1 0 0
+Months
+Probability of Overall Survival
+84 41 16 4 0
+57 37 22 7 0
+36 12 5 2 0Adverse
+Favorable
+Intermediate
+02 5 5 0 7 5 1 0 0
+No. at risk
++++
+++++++++++++++ +++++++++++++ + + +
+++
++
++
++++
+++++++++++
++++++ ++ + + +++ + +
++
+++ +
+p = 0.0033
+0.00
+0.25
+0.50
+0.75
+1.00
+02 5 5 0 7 5 1 0 0
+Months
+Probability of Relapse−free Survival
+57 27 13 2 0
+50 25 14 6 01 7 5000Adverse
+Favorable
+Intermediate
+02 5 5 0 7 5 1 0 0
+No. at risk
++++
+++++++++++++++ +++++++++++++ + + +
+++
++++++
+++++++++++ +++++ ++ + + +++ + +
++
+++ +
+p < 0.0001
+0.00
+0.25
+0.50
+0.75
+1.00
+0 25 50 75 100
+Months
+Probability of Event−free Survival
+84 27 13 2 0
+57 25 14 6 0
+36 5000Adverse
+FavorableIntermediate
+0 25 50 75 100
+No. at risk
+A
+B
+C
+D
+E
+TKDAdverseNPM1mut/FLT3 ITDhigh*
+NPM1WT/FLT3WT
+NPM1WT/FLT3 ITDlow*
+NPM1WT/FLT3 ITDhigh*
+5
+t(8;21)(q22;q22.1)
+inv(16)
+NPM1
+FLT3
+FLT3 ITD VAF
+NPM1/FLT3 ITD
+ELN 2017
+Cluster
+Distance
+60
+80
+100
+120
+NPM1
+WT
+Mut
+FLT3
+WT
+ITD
+FLT3 ITD 
+VAF < 0.5
+VAF ≥ 0.5
+ELN 2017
+Intermediate
+Favorable
+NPM1mut/FLT3WT
+NPM1mut/FLT3 ITDlow*
+NPM1/FLT3
+64321 5
+FAB
+M0
+M1
+M2
+M4
+M4Eo
+M5
+M5a
+M5b
+M6
+FAB
+Figure 1. Proteomic AML subtypes
+Mass-spectrometry-based label-free quantiﬁcation of proteins in bone marrow-derived AML blasts from 177 untreated AML patients.
+(A) Survival probability stratiﬁed by ELN classiﬁcation of cytogenetic risk. Overall, relapse-free, and event-free survival are shown for the 177 patients belonging to
+the discovery cohort.
+(B) Unsupervised, hierarchical clustering of patient-patient distances. Rows and columns correspond to patients, with each entry in the heatmap qu antifying the
+distance between two patients. The clustering is used to deﬁne six distinct clusters (C1–C6, color-coded). Annotations at the top of the heatmap show patient risk
+category according to the ELN and FAB classiﬁcation, mutations, and cytogenetic aberrations.
+(C) Cluster-wise up- and downregulation of gene set variation analysis (GSVA) scores based on differentially regulated Gene Ontology (GO) pathways (left
+heatmap; shown as red and blue, respectively). Cluster-wise Spearman correlation coefﬁcient of the proteome and the transcriptome for the annotated pathways
+(right heatmap, dots mark signiﬁcantly correlated pathways with p < 0.05, Benjamini-Hochberg-corrected).
+(D) Cluster-wise up- and downregulation of transcription factors. The top annotation color-codes DNA-binding domains (DBD, others including unkn own, THAP
+ﬁnger, C2H2 ZF; Homeodomain, MBD, BED ZF, CENPB, SMAD, Homeodomain; POU, CSD, AT hook, Rel, RFX, SAND, CxxC, CUT; Homeodomain, MBD; AT hook,
+GTF2l-like, HSF, Runt, CxxC; AT hook, CSL, IRF, MADS box, Myb/SANT, ARID/BRIGHT; RFX, TCR/CxC, C2H2 ZF; BED ZF, ARID/BRIGHT, MBD; CxxC ZF).
+(E) Cluster-wise up- and downregulation of human kinases. The top annotation color-codes the kinase family.
+See also Figures S1 and S2, Tables S1 and S2, and Data S1, S2, and S3.
+ll
+Article
+304 Cancer Cell 40, 301–317, March 14, 2022
+
+=== PAGE 6 ===
+To investigate whether the cluster-speciﬁc proteomic pathway
+proﬁles were reﬂected in the transcriptome, we repeated a GSVA
+for the transcriptomic data and quantiﬁed the intra-cluster corre-
+lation of enrichment scores between proteome and transcrip-
+tome. For most pathways and clusters, except for a few pro-
+cesses such as those related to antibacterial and antimicrobial
+defense mechanisms, proteomic enrichment scores were not
+signiﬁcantly correlated with transcriptomic enrichment scores
+(Figure 1C), highlighting that RNA and protein expression seem
+to be largely uncoupled in AML.
+Because AML cells originate from hematopoietic stem and
+progenitor cells, we next proﬁled protein expression in CD34-
+positive bone marrow cells from 13 healthy donors to identify po-
+tential disease-speciﬁc proteomic features that differentiate
+both cell types (Data S3). After batch correction and data integra-
+tion, we performed a single-sample gene set enrichment anal-
+ysis of the proteins differentially expressed between the AML
+and the CD34
++ cells ( Figures S2 H and S2I). Notably, regulation
+of stem cell differentiation and the Toll-like receptor 2 (TLR2)/
+CD282 pathway were among the top differentially regulated
+pathways, which is in line with published literature ( Brenner
+and Bruserud, 2019; Eriksson et al., 2017 ). Other terms included
+SMAD signaling and protein deglycation ( Blank and Karlsson,
+2011; Blank et al., 2006 ; Utsugisawa et al., 2006 ), indicating
+that disease-speciﬁc changes in the proteome are orthogonal
+to the inter-patient variation identiﬁed between patients in the
+discovery cohort.
+Multi-omics integration reveals the proteogenomic
+landscape of AML
+To disentangle inter-patient variability more comprehensively
+and to understand the relationships between the different molec-
+ular layers, we next performed an integrated multi-omics factor
+analysis (MOFA). This analysis determined coordinated biolog-
+ical processes that were driving variation in several data layers
+(i.e., protein and gene expression, mutations, cytogenetics).
+Moreover, it also identiﬁed biological processes that were re-
+ﬂected only in a single data layer. In brief, MOFA jointly decom-
+poses all data layers into distinct sources of variation in an
+interpretable linear model. These sources of variation are repre-
+sented by latent factors (LFs) in the sense of generalized prin-
+cipal components. We referred to LFs that explain variance in
+at least one data layer as being active in that layer, and we or-
+dered LFs by overall variance explained akin to principal compo-
+nents. MOFA identiﬁed a total of 28 LFs driving variation between
+patients (Figure 2A), with LF1 explaining most variance and LF28
+explaining least variance across all data layers. Although most
+LFs explained variance in several data layers in a coordinated
+fashion, MOFA also identiﬁed a set of 17 unique factors that
+were active in only a single data layer, namely, 12 in the prote-
+ome and 5 in the transcriptome.
+The most dominant factor (LF1) was active in all data layers and
+represents the well-characterized dimension of AML heterogene-
+ity related to NPM1 mutations and HOX gene signatures, in turn
+indicating that NPM1 mutations and strongly expressed HOX-
+dependent genes co-occur in a signiﬁcant number of AML cases.
+NPM1 mutations have previously been reported to dysregulate
+the HOX-gene transcription network, and MOFA here linked the
+identiﬁed NPM1 mutations to theHOX-gene transcriptome signa-
+ture (Figures 2B and 2C) ( Armstrong et al., 2002; Bernt and Arm-
+strong, 2011; Huang et al., 2012). We therefore refer to this factor
+as LF1-NPM1/HOX. Notably, LF1-NPM1/HOX also detected co-
+ordinated variation related to the major histocompatibility com-
+plex in the proteome and the transcriptome. An HLA class I
+bias has recently been described for NPM1-mutant AML, and
+our data suggest that there may be a molecular connection
+between NPM1 mutations and speciﬁc HLA-related RNA and
+protein proﬁles ( Ku/C20zelova´ et al., 2018 )( Figure 2B; Figures S3A–
+S3C; Table S2 ). Importantly, MOFA identiﬁed positive associa-
+tions between different data layers and also inverse couplings.
+For example, LF1- NPM1/HOX revealed a mutually exclusive
+pattern for
+NPM1 mutations and cytogenetic characteristics of
+CBF leukemia (t(8; 21) and inv(16)). This conﬁrms previous ﬁnd-
+ings that NPM1 mutations occur almost exclusively in AML with
+normal karyotype and are rarely found in patients with reciprocal
+translocations, especially the CBF-AML-deﬁning aberrations
+inv(16) and t(8; 21) ( Thiede et al., 2006 ). MOFA revealed this link
+through a high weight of these CBF features in the cytogenetic
+data view ( Figure S3D; Table S2).
+Similarly, LF4- RUNX1-RUNX1T1 and LF12- TET2 uncovered
+coordinated variation driven by common genomic aberrations
+that are also reﬂected in the transcriptome and the proteome.
+Inspection of the content of LF4 revealed that the RUNX1-
+RUNX1T1 translocation was driving cytogenetic variation.
+Although RUNX1 was the gene with the highest weight in the
+transcriptome, variation in the proteome was driven by CEBPa
+and MAFG, both of which have been linked to the RUNX1-
+RUNX1T1-positive AML (Figure S3E; Table S2)( Pabst and Muel-
+ler, 2009 ; Ptasinska et al., 2019 ). Content for LF12- TET2 linked
+TET2 in the mutation data layer to caspase-3 in the proteome
+and PRDM16 in the transcriptome data layers, respectively,
+again revealing a known association ( Figure S3 F; Table S2 )
+(Guo et al., 2019 ; Ko et al., 2013 ).
+We next used MOFA to focus on the inter-patient variability re-
+ﬂected in the proteome only. Here the most dominant factor was
+LF6; its content revealed that genes associated with the mito-
+chondrion drive variation in LF6-Mito ( Figure 2 D). Remarkably,
+the intrinsic order of patients along LF6-mito showed that LF6-
+Mito largely detected patients assigned to C-Mito ( Figure 2 E).
+We further conﬁrmed the mitochondrial signature of LF6 by quan-
+tifying the association between LF6-Mito and a mitochondrial
+principal component (PC1-Mito) that was computed on the basis
+of proteins annotated to the mitochondrion, revealing a signiﬁcant
+correlation (Spearman’s rho = 0.88; Figure 2F). In contrast, no LF
+that was active in a data layer other than the proteome was able to
+identify those C-Mito patients (Figure S3G; Table S2). To provide
+further conﬁrmation that patients with a proteomic C-Mito signa-
+ture could not be detected through the transcriptome, we per-
+formed independent principal-component analyses (PCAs)
+based on genes annotated to the mitochondrion for the proteome
+and the transcriptome ( Figure 2 G). C-Mito patients were again
+detected only by the proteome data. Similarly, the proteomic
+mitochondrial signature could not be detected in the transcrip-
+tome of CD34-positive and -negative leukemic stem cells, which
+were puriﬁed from Mito-AML bulk samples from our cohort ( Fig-
+ures S4A and S4B). This illustrates that post-transcriptional regu-
+lation can lead to a substantial uncoupling of transcript and pro-
+tein expression levels.
+ll
+Article
+Cancer Cell 40, 301–317, March 14, 2022 305
+
+=== PAGE 7 ===
+LF12
+LF1
+LF3
+LF4
+LF28
+LF27
+LF26
+LF25
+LF23
+LF21
+LF16
+LF14
+LF11
+LF8
+LF7
+LF20
+LF10
+LF9
+LF2
+LF5
+LF24
+LF22
+LF19
+LF18
+LF17
+LF13
+LF15
+Mutations
+Proteins
+RNA
+Cytogenetics
+Latent Factors
+ve
+Active
+Score
+−1−0.5
+0 0.5 1
+NPM1
+Mut
+WT
+LF6 - Mito Score
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●●●
+●●
+●●●
+●
+●
+●
+●
+●
+●
+●
+● ●●
+●
+●●
+● ●●
+●
+●●● ●
+●
+●● ●●
+●
+●
+●
+● ●
+●●
+●
+●
+●●
+●
+●
+●●●●
+●
+●●
+●●●
+●●
+●
+●
+●●
+●● ●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●●
+● ●
+●
+●
+●
+●
+●
+●●
+●
+● ●●
+●
+●●● ●●●●
+●●●
+● ●
+●●
+●
+●●● ●
+●
+●
+●
+●
+●
+●●●●
+● ●●
+●
+●
+●●●
+●●
+●● ●
+●
+●
+●
+●
+●●
+●
+●
+●
+● ●
+●●
+●●
+●● ●●●
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+●●
+●
+●
+−2 −1 0 1 2 3
+C−MitoCluster 3Cluster 4Cluster 5Cluster 6
+MHC 
+Proteome
+MHC 
+Transcriptome
+HOX 
+Signaling
+Nucleolus
+Mitochondrial inner
+Membrane
+Actin cytoskeleton
+90s preribosome
+Mitochondrial matrix
+Small−subunit processome
+Mitochondrion
+Mitochondrial part
+rRNA modification in the
+nucleus and cytosol
+Preribosome
+91 0 1 1 1 2 1 3
+20
+25
+30
+NPM1
+C-Mito
+Mito
+Non-Mito−2
+−1
+0
+1
+2
+−2 −1 0 1 2 3
+PC1−Mito Proteome
+PC1−Mito Transcriptome
+Spearman‘s rho = 0.88
+−2
+−1
+0
+1
+2
+3
+−2 −1 0 1 2 3
+PC1−Mito Proteome
+LF6 Score
+AB
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+● ●
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+●
+●●
+●
+●
+●
+●
+●●
+●
+●
+● ●●
+●
+●
+●
+●
+●
+●
+●
+●●
+●
+●
+●
+●●
+●
+●
+●
+●
+●
+●● ●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+● ● ●
+●
+●
+●
+●
+●
+●●
+●
+●
+●
+●
+●●●
+●
+●
+●●
+●
+●
+●●
+●
+●
+●
+● ●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+● ●●
+●
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+● ●
+●
+●
+● ●
+●●
+●
+●
+●
+●
+●
+●
+−2 −1 0 1 2
+LF1 Score
+C
+-log(P-Value)
+LF6
+Test statistic
+D
+E F
+G
+Figure 2. The proteogenomic characteristics of AML
+Multi-omics data analysis integrating proteome, transcriptome, mutations, and cytogenetics.
+(A) 28 factors drive variation in all data layers. Rows represent latent factors; columns represent data modalities. Each square color-codes whethe r a factor is
+active in a speciﬁc data layer (red marks active, blue marks inactive).
+(B) Patient-speciﬁc enrichment scores for LF1- NPM1/HOX, where each line corresponds to a patient and color encodes the pathway- and patient-speciﬁc
+normalized enrichment score. MHC explains variation in a coordinated fashion for both proteome and transcriptome (top). HOX signaling is enriched in NPM1
+mutant patients in the transcriptome (bottom; annotated with NPM1 mutation status).
+(C) LF1-NPM1/HOX scores color-coded by NPM1 mutation status. Each symbol corresponds to a patient.
+(D) Pathway analysis for factor weights of LF6-Mito show that LF6-Mito is enriched for pathways related to mitochondrial processes.
+(E) LF6-Mito scores are shown for each proteomic cluster; LF6-Mito scores largely separate patients assigned to C-Mito and C5.
+(F) Scatterplot of the LF6-Mito score (y axis) versus the ﬁrst PC of the mitochondrial proteome (x axis) for each patient (Spearman’s rho of 0.88). Prot eomic cluster
+membership is color coded.
+(G) Principal-component analyses of the proteome and transcriptome for genes annotated to the mitochondrion only. C-Mito patients can be recovered from the
+proteome, but not the transcriptome, when considering mitochondrial genes only. Each symbol corresponds to a patient; patients assigned to C-Mito a re
+highlighted in red.
+See also Figures S3 and S4 and Table S2.
+ll
+Article
+306 Cancer Cell 40, 301–317, March 14, 2022
+
+=== PAGE 8 ===
++
+++
+++ +
++++
+++++++++
++++++++++++++++++++++++++++++++++++++++++++ ++++++++++ ++++ +++++++++++++++++++++ +++++++ + +++++
+p = 0.0034
+0.00
+0.25
+0.50
+0.75
+1.00
+0 25 50 75 100
+Months
+Probability of Overall Survival
+25 10 4 0 0
+152 80 39 13 0Non-Mito
+C-Mito
+0 25 50 75 100
+No.at risk
+Non-Mito
+C-Mito
+A
+Age
+ELN 2017
+Cluster
+<50
+>65
+50−65
+Adverse
+Favorable
+Intermediate
+Mito
+C-Mito
+(N=47)
+(N=53)
+(N=77)
+(N=36)
+(N=57)
+(N=84)
+(N=25)
+(N=152)
+0.34
+2.09
+reference
+2.39
+0.41
+reference
+3.57
+reference
+(0.15 − 0.78)
+(1.25 − 3.50)
+(1.35 − 4.24)
+(0.21 − 0.82)
+(1.92 − 6.62)
+0.011 
+0.005 
+0.003 
+0.011 
+<0.001 
+0.1 0.2 0.5 1 2 5
+B
+C-Mito
+Non-Mito0.0
+0.2
+0.4
+0.6
+FavorableIntermediate
+Adverse
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+Favo
+rable
+Intermedia
+te
+Adv
+erse
+Frequency
+Cluster 5
+Non-
+Cluster 5
++++++
++++++ +++++ ++++++ +++ + + +++++ ++++++ + +++ +++++
+++
+++++
+++++++ ++++++++++++++++++++++++ +++++++++++ ++++++++++ +++ +++
+p = 0.011
+0.00
+0.25
+0.50
+0.75
+1.00
+0 25 50 75 100
+Months
+64 38 21 10 0113 52 22 3 0Non-Cluster 5
+Cluster 5
+0 25 50 75 100
+No. at risk
+Probability of Overall Survival
+Non-Cluster 5
+Cluster 5
+Age
+ELN 2017
+Cluster
+<50
+>65
+50−65
+Adverse
+Favorable
+Intermediate
+Cluster 5
+Non-Cluster 5
+(N=47)
+(N=53)
+(N=77)
+(N=36)
+(N=57)
+(N=84)
+(N=64)
+(N=113)
+0.37
+2.17
+reference
+2.09
+0.49
+reference
+0.45
+reference
+(0.16 − 0.84)
+(1.29 − 3.64)
+(1.20 − 3.62)
+(0.25 − 0.95)
+(0.26 − 0.79)
+0.017 
+0.003 
+0.009 
+0.035 
+0.006 
+0.1 0.2 0.5 1 2
+D E
+C
+F
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+NPM1FLT3 ITD
+NPM1
+mut /FLT3 ITD
+high
+NPM1
+mut /FLT3
+WT
+DNMT3A    NRASRUNX1IDH1IDH2
+NPM1
+WT/FLT3
+ ITD
+low
+RUNX1
+−RUNX1T1SRSF2TET2ASXL1del(5)inv(16)
+NPM1
+WT /FLT3
+ ITD
+high
+NPM1
+mut /FLT3 ITD
+low
+TP53ASXL
+0.0
+0.1
+0.2
+0.3
+0.4
+DNMT3ANPM1FLT3 ITDTET2
+NPM1
+mut /FLT3
+ ITD
+WT
+IDH2RUNX1NRASASXL
+1
+NPM1
+WT /FLT3
+ ITD
+high
+SRS
+F2
+inv(16
+)
+NPM1
+WT/FLT3 ITD
+low
+NPM1
+mut /FLT3 ITD
+high
+NPM1
+mut/FLT3 ITD
+low
+del(5)IDH1ASXL
+RUNX
+1−RUNX1T
+1TP53
+Frequency
+Frequency Frequency
+(legend on next page)
+ll
+Article
+Cancer Cell 40, 301–317, March 14, 2022 307
+
+=== PAGE 9 ===
+Because Baccelli et al. (2019) have recently described a sub-
+set of AML characterized by high OXPHOS, we next examined
+whether the proteomic C-Mito subtype corresponds to this pre-
+viously described patient subset. Visualizing the patients in our
+discovery cohort based on the RNA signature from Baccelli
+et al. (2019) using a Uniform Manifold Approximation and Projec-
+tion (UMAP) (Becht et al., 2018 ) revealed two clusters, with most
+C-Mito patients being assigned to the top left UMAP cluster (Fig-
+ure S4C). However, this cluster is substantially less speciﬁc than
+our C-Mito and mainly driven by overexpression of HOX network
+genes (as discussed by Baccelli et al., 2019). This is also re-
+ﬂected by a weak absolute correlation between proteomic C-
+Mito scores and transcriptomic Baccelli signature scores of
+0.17 (Spearman’s rho, both computed as PC1; Figure S4 D).
+Only the proteomic approach was able to reveal the speciﬁc
+C-Mito population, whereas the RNA-based signature from Bac-
+celli et al. (2019) was only able to separate a much broader pa-
+tient population, including patients with HOX overexpression in
+the transcriptome, but no proteomic upregulation of mitochon-
+drial processes. Similarly, C-Mito was not detectable by a
+broader transcriptomic OXPHOS signature (GO term ‘‘oxidative
+phosphorylation’’) (Figure S4 E). Notably, using MOFA, we were
+furthermore able to independently recover the dimension of dis-
+ease heterogeneity discussed by Baccelli et al. (2019), namely,
+via LF1- NPM1/HOX (Figures 2 B and 2C). This LF is strongly
+correlated with the Baccelli et al. (2019) phenotype with a corre-
+lation coefﬁcient (Spearman’s rho) of 0.89 ( Figure S4F).
+Taken together, these results show that the subgroup of pa-
+tients assigned to C-Mito is reﬂected in the proteome only, high-
+lighting the importance of proteomics as a discovery tool. Simi-
+larly, LF7 and LF8 largely recover the clusters identiﬁed in the
+distance-based analysis of the proteome, because LF7 and
+LF8 identify patients in C3 and C4, respectively ( Figures S4 G
+and S4H). Individual weights for all 28 factors are presented in
+the supplemental information (Table S2).
+Clinical and genomic attributes of the proteomic AML
+subtypes
+After having identiﬁed ﬁve proteomic AML subtypes and their
+speciﬁc proteogenomic features, we explored their clinical rele-
+vance. Clinical correlation analyses revealed that two of the ﬁve
+proteomic AML subtypes identiﬁed have prognostic relevance.
+Patients belonging to C-Mito showed shorter overall survival
+(OS; log rank p = 0.0034; Figure 3 A), and both C-Mito subclus-
+ters (shown in Figure 1) have an independent and signiﬁcant sur-
+vival phenotype ( Figure S5 A). In a multivariate analysis that
+included patient age and the cytogenetic ELN risk categories,
+the distinction regarding the C-Mito subgroup contributed inde-
+pendently, as a poor risk factor, to OS (hazard ratio [HR], 3.6;
+95% conﬁdence interval [CI], 1.92–6.62; p < 0.001; Figure 3 B).
+Basic patient characteristics were similar in the Mito and non-
+Mito groups, because no signiﬁcant difference between the
+two groups was observed for age, sex distribution, or the rate
+of allogeneic stem cell transplantation (Table S3). In contrast, dif-
+ferences were observed regarding cytogenetic risk groups and
+mutation proﬁles ( Figure 3 C; Table S3 ). Surprisingly, although
+characterized by shorter OS, C-Mito was enriched for favorable
+risk disease characteristics according to the ELN risk classiﬁca-
+tion, while non-Mito AML showed an enrichment of adverse risk
+features, including an enrichment of secondary AML ( Figure 3C;
+Table S3). Genetically, we observed a trend toward a higher fre-
+quency of NPM1 mutations in the C-Mito group (12/25, 48%) as
+compared with the non-Mito group (44/152, 29.9%; Figure 3 C;
+Table S3 ). Clinically, the rate of ﬁrst complete remission (CR1)
+was signiﬁcantly lower in the C-Mito than in the non-Mito group
+(C-Mito: 13/25, 52%; non-Mito: 112/152, 73.7%; p < 0.05), while
+relapse-free survival did not differ between the two groups ( Fig-
+ure S5 B), indicating an immediate chemotherapy resistance
+phenotype in the C-Mito group ( Table S3).
+In contrast with C-Mito, OS was longer in C5 than in non-C5
+patients (log rank p = 0.011; Figure 3D), and the multivariate anal-
+ysis identiﬁed C5 as an independent favorable risk factor (HR,
+0.45; 95% CI, 0.26–0.79; p = 0.006; Figure 3 E). Basic patient
+characteristics, including age, sex distribution, and the rate of
+allogenic transplantation, as well as the cytogenetic risk groups,
+were balanced between these groups (Table S3). Genetically, C5
+showed an enhanced frequency of DNMT3A mutations, which
+might affect the proteome and disease outcome of the patients
+in the C5 group ( Figure 3F; Table S3). Overall, C5 was identiﬁed
+as the largest proteomic cluster, and it lacked, in contrast to
+C-Mito, a unique protein expression signature pointing toward
+a certain degree of heterogeneity within this cluster. To resolve
+this heterogeneity, we performed a more in-depth bioinformatic
+characterization of C5 and explored biological features of this
+Figure 3. Relationship between AML proteomic subtypes and survival after intensive induction therapy
+Clinical phenotypes of proteomic clusters C-Mito to C5.
+(A) Kaplan-Meier model of overall survival for the C-Mito and non-Mito patients.
+(B) Forest plot based on HRs of a multivariate Cox regression analysis for the overall survival of patients in the discovery cohort. Covariates used in the Cox
+regression are shown in the leftmost column. The second column lists all modeled levels of the covariates, with the top-most level being the reference level for
+each covariate. HR estimates with 95% CIs relative to these references are shown in the third column and visualized as boxes and horizontal lines, respectively, in
+the fourth column. The dotted vertical line marks an HR of 1. p values indicating signiﬁcance are shown on the right.
+(C) (Left panel) Group-wise frequency of cytogenetic and molecular genetic features in the C-Mito and non-Mito groups. (Right panel) Group-wise fre quency of
+ELN cytogenetic risk categories in the C-Mito and non-Mito groups.
+(D) Kaplan-Meier model of overall survival for the C5 and non-C5 patients.
+(E) Forest plot based on HRs of a multivariate Cox regression analysis for the overall survival of patients in the discovery cohort. Covariates used in the Cox
+regression are shown in the leftmost column. The second column lists all modeled levels of the covariates, with the top-most level being the reference level for
+each covariate. HR estimates with 95% CIs relative to these references are shown in the third column and visualized as boxes and horizontal lines, respectively, in
+the fourth column. The dotted vertical line marks an HR of 1. p values indicating signiﬁcance are shown on the right.
+(F) (Left panel) Group-wise frequency of cytogenetic and molecular-genetic features in the C5 and non-C5 groups. (Right panel) Group-wise frequenc y of ELN
+cytogenetic risk categories in the C5 and non-C5 groups.
+See also Figure S5 and Table S3.
+ll
+Article
+308 Cancer Cell 40, 301–317, March 14, 2022
+
+=== PAGE 10 ===
+Figure 4. Validation cohort and machine learning-based C-Mito prediction
+Super-SILAC-based quantiﬁcation of proteins in bone marrow-derived AML blasts from 75 untreated AML patients (validation cohort).
+(A) Unsupervised, hierarchical clustering of patient-patient distances. Rows and columns correspond to patients, with each entry in the heatmap qu antifying the
+distance between two patients. The clustering is used to deﬁne three distinct clusters (C1–C3; color-coded). Annotations at the top of the heatmap sh ow NPM1
+mutation status, FLT3-ITD status, FLT3-ITD allelic ratio, and NPM1/FLT3 status. Annotated at the bottom is a C-Mito class membership predicted by a classiﬁer
+trained on the discovery cohort (predicted C-Mito in red).
+(B) Characterization of the three proteomic clusters using a pathway analysis of differentially expressed proteins between each cluster and the remaining patients.
+Mitochondrial terms were the distinct features characterizing cluster 1.
+(C) Precision versus recall and receiver operating characteristic (ROC) curve of the C-Mito classiﬁer, which was trained on the discovery cohort and tested on the
+validation cohort. Metrics were computed based on unsupervised clustering of the validation cohort (C1 patients were considered as Mito). Areas und er both
+curves close to 1 indicate a high concordance between the unsupervised analysis of the validation cohort only and classiﬁcation supervised by the dis covery
+cohort.
+(legend continued on next page)
+ll
+Article
+Cancer Cell 40, 301–317, March 14, 2022 309
+
+=== PAGE 11 ===
+favorable risk patient subset. Further subclustering C5 in order to
+detect more biologically speciﬁc groups within this large cluster
+yielded three C5 subclusters, with two of them, subclusters C5.1
+and C5.3, having more favorable survival outcomes (Figure S5D).
+A multivariate survival analysis revealed that the survival pheno-
+type of subcluster C5.1 is confounded by ELN cytogenetic risk
+categories (HR, 0.53; 95% CI, 0.22–1.2; p = 0.143). In contrast,
+the multivariate analysis identiﬁed C5.3 as an independent favor-
+able risk factor (HR, 0.23; 95% CI, 0.055–0.93; p = 0.04). A gene
+set enrichment analysis revealed that C5.3 was characterized by
+a negative regulation of NOTCH4 signaling (Figure S5E). Interest-
+ingly, high levels of NOTCH4 expression were found to be an in-
+dependent prognostic factor for poorer survival in patients with
+AML (Kamga et al., 2019). Hence negative regulation of NOTCH4
+signaling could in part explain the favorable prognosis of C5.3
+patients. The remaining subcluster C5.2 showed no survival
+phenotype (Figure S5D), nor did clusters C3, C4, and C6 (Figures
+S5F–S5H).
+Validation of the Mito-AML subtype in an independent
+patient cohort
+Because our discovery analysis identiﬁed proteomic subtypes
+with clinical relevance, we next validated our results in an inde-
+pendent, genetically characterized cohort of 75 AML patients
+who, as in the discovery cohort, were uniformly treated by inten-
+sive induction therapy (Table 1; Data S3). Because AML is genet-
+ically heterogeneous, we restricted the smaller validation cohort
+to speciﬁc genomic subtypes (CBF leukemia and NPM1-
+mutated leukemia with and without FLT3-ITD) so that we re-
+tained statistical power for linking speciﬁc proteomic and clinical
+features to genetic characteristics ( Table 1 ). For quantitative
+analysis of the proteome of Ficoll-enriched pretherapeutic
+bone marrow blasts, an alternative, Super-SILAC-based, quan-
+titative mass spectrometric workﬂow was used ( Figure S1 B;
+Data S3 ). This method has high quantiﬁcation accuracy, and
+hence we used this alternative quantitative mass spectrometry
+approach to achieve a robust validation, particularly by ruling
+out any technology-related artifacts potentially related to our la-
+bel-free proteomic approach ( Bohnenberger et al., 2018 ; Geiger
+et al., 2010 ).
+In the validation cohort, a distance-based hierarchical clus-
+tering analysis of the quantitative proteome data revealed three
+independent clusters ( Figure 4A). A comparative cluster enrich-
+ment analysis validated C-Mito (frequency 20%) and an enrich-
+ment of NPM1 mutations in this cluster ( Figures 4A and 4B). To
+conﬁrm that the C-Mito in the validation cohort indeed corre-
+sponds to the C-Mito in the discovery cohort, we trained a pre-
+dictive model to classify C-Mito patients based on the proteome
+of the discovery cohort only, using a recursive feature selection
+approach. We then applied the trained model to the validation
+cohort, prospectively classifying all patients into ‘‘C-Mito’’ and
+‘‘non-Mito’’ on the basis of a set of 27 proteins ( Figure S6 A).
+Remarkably, 14 out of 15 patients in the validation cohort who
+had been identiﬁed as C-Mito by unsupervised clustering and
+pathway analysis were classiﬁed by our predictive model as
+C-Mito (recall of 93.3% with a precision of 100%; Figure 4 C).
+To elucidate further the predictive cross-cohort Mito-signature
+driving the Mito-classiﬁer, we computed the contribution of
+each protein in the signature to the classiﬁcations of all patients
+in the validation cohort. Of the ﬁve proteins with the largest con-
+tributions to C-Mito prediction, two proteins were related to the
+mitochondrion (CYFIB-related Rac1 interactor B [CYRIB]) and
+mitochondrial 39S ribosomal protein L19 (MRPL19) and two to
+a nuclear pore complex (nuclear pore complex protein 88
+[NUP88], nucleoprotein TPR), representing a condensed predic-
+tive signature of C-Mito and a ﬁrst step toward establishing a
+diagnostic marker panel ( Figure 4D).
+We further used the validation cohort to conﬁrm the poor
+outcome of C-Mito patients when treated with intensive induc-
+tion therapy. As for the discovery cohort, we found that OS
+was signiﬁcantly shorter for C-Mito patients compared with
+non-Mito patients, both for predicted C-Mito patients ( Figure 4
+E)
+and for those identiﬁed as C-Mito by unsupervised clustering
+(Figures 4F and 4G; Table S4).
+The Mito-AML-deﬁning proteome network
+To gain further insight into the biological characteristics of
+C-Mito, we extracted the top 100 proteins that showed a signiﬁ-
+cant expression difference when comparing C-Mito with all other
+proteomic clusters. The majority of these proteins belonged to
+one of three biological categories, namely, mitochondria, the nu-
+clear envelope, and chromatin regulators ( Figure 5A). The strong
+interconnectivity of these proteins was revealed by superimpos-
+ing previously published protein interactions to obtain a protein
+interaction network for the proteins that characterize C-Mito.
+With regard to mitochondria, C-Mito was characterized by high
+expression levels of almost all mitochondrial proteins, including
+the respiratory complexes I–V, and in accordance with our
+MOFA analysis this phenomenon was observed only at the level
+of protein and not of RNA ( Figures 5B–5E). Thus, our data point
+toward a post-transcriptional mechanism leading to the accumu-
+lation of mitochondrial proteins in C-Mito. Similarly, nuclear pore
+components were upregulated exclusively at the protein level
+(Figure S6 B). For further analysis of this phenotype, we per-
+formed a GSVA to generate a patient-level heatmap of mitochon-
+drial pathways based on the recently published Mitocarta 3.0
+(D) Bee swarm plot of the contributions of the ﬁve most relevant proteins to the classiﬁcation of patients to C-Mito in the validation cohort. Each symbol represents
+a patient in the validation cohort, and patients classiﬁed as C-Mito are shown in red and patients classiﬁed as non-Mito in gray.
+(E) Kaplan-Meier model of overall survival for the patients of the validation cohort predicted to be C-Mito and non-Mito by using the classiﬁer traine d on the
+discovery cohort. Patients classiﬁed as Mito have signiﬁcantly shorter overall survival.
+(F) Kaplan-Meier model of overall survival for the C-Mito and non-Mito patients of the validation cohort based on hierarchical clustering; Mito patients again have a
+signiﬁcantly shorter overall survival.
+(G) Forest plot based on HRs of a multivariate Cox regression analysis for the overall survival of patients in the validation cohort. Covariates used i n the Cox
+regression are shown in the leftmost column (hierarchical cluster-based C-Mito). The second column lists all modeled levels of the covariates, with the top-most
+level being the reference level for each covariate. HR estimates with 95% CIs relative to these references are shown in the third column and visualized as boxes
+and horizontal lines, respectively, in the fourth column. The dotted vertical line marks an HR of 1. p values indicating signiﬁcance are shown on the ri ght.
+See also Figure S6 and Table S4.
+ll
+Article
+310 Cancer Cell 40, 301–317, March 14, 2022
+
+=== PAGE 12 ===
+UQCRBUQCRBUQCRBUQCRB
+SAP18SAP18SAP18SAP18
+STX18STX18STX18STX18
+HSD17B10HSD17B10HSD17B10HSD17B10HSD17B10HSD17B10HSD17B10
+ATP5F1ATP5F1ATP5F1ATP5F1
+GBASGBASGBASGBAS
+ STT3BSTT3BSTT3BSTT3B
+DNAJA3DNAJA3DNAJA3DNAJA3
+ETFBETFBETFBETFB
+NUP37NUP37NUP37NUP37
+NUP54NUP54NUP54NUP54
+SF3B3SF3B3SF3B3SF3B3
+NDUFS1NDUFS1NDUFS1NDUFS1
+NUP85NUP85NUP85NUP85
+MRPS7MRPS7
+BAZ1BBAZ1BBAZ1BBAZ1B
+TBL3TBL3TBL3TBL3
+DPM3DPM3DPM3DPM3
+TRMT10CTRMT10CTRMT10CTRMT10C
+LEMD3LEMD3LEMD3LEMD3
+WDR43WDR43WDR43WDR43
+NUP160NUP160NUP160NUP160
+MTCH2MTCH2MTCH2MTCH2
+LEMD2LEMD2LEMD2LEMD2
+PAM16PAM16PAM16PAM16
+LPCAT3LPCAT3LPCAT3LPCAT3
+NUP98NUP98NUP98NUP98
+PHF14PHF14
+ATP5HATP5H
+NDUFA5NDUFA5
+MAFGMAFGMAFGMAFG
+MRPL3MRPL3
+NUP210NUP210
+COQ7COQ7COQ7COQ7
+MRPL15MRPL15MRPL15MRPL15
+NUP88NUP88NUP88NUP88
+LMNB2LMNB2LMNB2LMNB2
+LMNB1LMNB1LMNB1LMNB1
+YTHDC2YTHDC2YTHDC2YTHDC2
+AHCTF1AHCTF1AHCTF1AHCTF1
+ATP5BATP5BATP5BATP5B
+HADHBHADHBHADHBHADHB
+CSCSCSCS
+SLC25A3SLC25A3SLC25A3SLC25A3
+NUP35NUP35NUP35NUP35
+33
+CLPXCLPXCLPXCLPX
+PHB2PHB2PHB2PHB2
+NDUFA2NDUFA2
+NDUFA9NDUFA9
+ATP5IATP5IATP5IATP5I
+SMARCA5SMARCA5SMARCA5SMARCA5
+COX6B1COX6B1
+FUNDC2FUNDC2FUNDC2FUNDC2
+SLC25A20SLC25A20
+TMX1TMX1TMX1TMX1
+HMGA1HMGA1HMGA1HMGA1
+HIST1H1BHIST1H1BHIST1H1BHIST1H1B
+ATP5A1ATP5A1
+APOOLAPOOL
+NUP205NUP205NUP205NUP205
+IMMTIMMT
+DPM1DPM1DPM1DPM1
+3
+RPN1RPN1RPN1RPN1
+SMARCA2SMARCA2SMARCA2SMARCA2
+TMEM126ATMEM126A
+DNAJC19DNAJC19DNAJC19DNAJC19
+DLDDLDDLDDLD
+MAGT1MAGT1
+PHBPHB
+NDUFS3NDUFS3
+L2HGDHL2HGDHL2HGDHL2HGDH
+COX5BCOX5BCOX5BCOX5B
+SAMM50SAMM50SAMM50SAMM50
+GOT2GOT2GOT2GOT2
+NUP62NUP62NUP62NUP62
+TIMM50TIMM50TIMM50TIMM50
+SMARCC2SMARCC2SMARCC2SMARCC2
+NDUFB3NDUFB3
+SMPD4SMPD4SMPD4SMPD4
+ECI1ECI1ECI1ECI1
+NUP155NUP155NUP155NUP155
+COX4I1COX4I1
+MBD1MBD1MBD1MBD1
+PPPRPRPPPPPPPSRPP
+PP
+DDOSTDDOSTDDOSTDDOST
+SLC25A13SLC25A13SLC25A13SLC25A13
+TOP2BTOP2BTOP2BTOP2B
+NOL6NOL6NOL6NOL6
+H2AFYH2AFYH2AFYH2AFY
+MRPL19MRPL19MRPL19MRPL19
+ETFDHETFDHETFDHETFDH
+RSF1RSF1RSF1RSF1
+11
+ COX6CCOX6CCOX6CCOX6C
+DAD1DAD1DAD1DAD1
+NUP153NUP153NUP153NUP153
+PGRMC2PGRMC2PGRMC2PGRMC2
+HP1BP3HP1BP3HP1BP3HP1BP3
+BRD1BRD1BRD1BRD1
+TPRTPRTPRTPR
+Mitochondria
+ChromatinRegulators
+******** **** ******
+10
+15
+20
+25
+CI CII CIII CIV CV
+OXPHOS Complex
+Mito Protein Expression
+●
+●●
+●●●
+●
+●
+●●
+●
+●
+●
+●
+●●
+●
+●
+●
+●
+●
+●
+●●
+●●
+●
+●
+●
+●
+●
+●●
+●●
+●●
+●●
+●
+●
+●●●
+●
+●
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●●
+●
+●
+●
+●
+●
+●●●
+●
+●
+●●●
+●
+●
+●●●●
+●●●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●●
+●●
+●
+●
+●
+●●●
+●
+●
+●
+●
+●●
+●●
+●
+●●●●●
+●●
+●●
+●
+●
+●
+●
+●
+●●
+●●
+●
+●
+●●
+●●●●●
+●●
+●●
+●●
+●
+●●●●●●●●●●
+●●
+●
+●
+●●●
+●
+●
+●●●●
+●
+●
+●
+●
+●●●
+●
+●●
+●
+●
+●●●
+●
+●●
+●
+●
+●
+●
+●●
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+●●●●
+●
+●
+●
+●
+●
+●●●●
+●
+●
+●●●
+●
+●
+●●
+●
+●●●●●●●●●
+●
+●
+●●●
+●
+●
+●●●●●●●
+●
+●
+●●●●
+●
+nsnsns ns ns
+0
+5
+10
+15
+CI CII CIII CIV CV
+OXPHOS Complex
+****
+****
+**** ****
+12
+14
+16
+18
+20
+22
+C−MitoCluster 3Cluster 4Cluster 5Cluster 6
+Mito Protein Expression
+0
+5
+10
+15Mito mRNA Expression
+C−MitoCluster 3Cluster 4Cluster 5Cluster 6
+Mito mRNA Expression
+Nuclear Envelope
+ns
+ns
+ns ns
+A
+BC
+DE
+C-Mito
+Non-Mito
+C-Mito
+Non-Mito
+Figure 5. The Mito-AML-deﬁning proteomic network
+(A) StringDB network of the top 100 differentially (FDR < 0.01) upregulated proteins in C-Mito versus non-Mito patients. Each node represents a prote in, and
+edges indicate interaction type (purple = experimental evidence, light blue = database evidence, yellow = text-mining evidence, black = coexpressi on evidence).
+(legend continued on next page)
+ll
+Article
+Cancer Cell 40, 301–317, March 14, 2022 311
+
+=== PAGE 13 ===
+dataset (Rath et al., 2021 ). We then clustered the patients in an
+unsupervised way based on the pathway-level expression pro-
+ﬁles ( Figure S6 C). The ﬁrst cluster (left) mainly consists of
+C-Mito patients and is characterized by a marked upregulation
+of nearly all mitochondrial pathways. However, proteins related
+to mitophagy and autophagy were downregulated in comparison
+with the other clusters. Because these are key processes in
+the regulation of mitochondrial dynamics and surveillance,
+this ﬁnding suggests that dysregulated mitochondrial protein
+quality control could contribute to explaining the C-Mito pheno-
+type. Further mechanistic studies will be needed to investigate
+whether the high expression of mitochondrial proteins in Mito-
+AML is caused, for example, by altered mitophagy or other
+non-genomic, post-transcriptional mechanisms (Pei et al., 2018).
+Mitochondrial complex I dependence of Mito-AML
+Given that our proteomic approach has identiﬁed Mito-AML as a
+high-risk AML subtype, we investigated whether this subtype
+has speciﬁc pathomechanistic features. To this end, we proﬁled
+protein expression in 25 acute leukemia cell lines to investigate
+whether proteomic proﬁling can distinguish Mito from non-Mito
+AML cell lines and whether we could use these models for
+functional research. In these cell lines, protein expression was
+quantiﬁed by label-free mass spectrometry, leading to the iden-
+tiﬁcation of 8,573 proteins. Unsupervised clustering identiﬁed 14
+cell lines as Mito-high and 11 as Mito-low ( Figure 6 A; Data S2 ).
+Because differential expression of mitochondrial proteins was
+also observed in AML cell lines, we used them as models to
+investigate whether the proteomic Mito-feature has a functional
+relevance. As in patient blasts, mitochondrial mass was similar
+between Mito-high and Mito-low cell lines ( Figure S6D).
+We ﬁrst integrated functional genomic data from publicly avail-
+able CRISPR-Cas9 loss-of-function screens to elucidate the vul-
+nerabilities in Mito-high versus Mito-low cell lines. For 10 AML
+lines from the DepMap CRISPR dataset we had proteomic
+data available, and of those, 6 fell into the Mito-high and 4 into
+the Mito-low categories, respectively. The CRISPR screens
+showed that the dependency on mitochondrial complex I genes
+was much stronger in the Mito-high versus Mito-low lines ( Fig-
+ure 6 B), while genes belonging to complexes II–V showed
+no difference ( Figure 6 C). In line with these data, there was no
+signiﬁcant difference in the sensitivity of Mito-high versus -low
+cell lines to pharmacological inhibition of OXPHOS complexes
+II, III, and V ( Figures S6 E and S6F). In addition to complex I,
+genes involved in DNA repair, histone acetylation, and mamma-
+lian target of rapamycin (mTOR) signaling pathways were
+stronger dependencies in the Mito-high cell lines ( Figures 6 B
+and S6G).
+Targeting mitochondrial respiration has recently gained inter-
+est in AML because the high clinical efﬁcacy of venetoclax-
+based regimens has been attributed in part to its inhibitory effect
+on mitochondrial respiration ( Pollyea et al., 2018 ; Sharon et al.,
+2019). We therefore proﬁled the in vitro sensitivity of Mito-high
+and -low cell lines to the complex I inhibitors mubritinib and rote-
+none, as well as to venetoclax and to combined venetoclax/aza-
+citidine treatment, all of which also target mitochondrial respira-
+tion ( Baccelli et al., 2019 ; Pollyea et al., 2018 ). This revealed a
+signiﬁcant hypersensitivity of Mito-high AML lines to these drugs
+(Figures 6 D and S6H). Moreover, we conducted a Seahorse
+metabolic analysis and found that Mito-high AML lines showed
+a stronger complex I-dependent respiration ( Figure 6 E) and a
+higher spare respiratory capacity ( Figure S6I). In line with these
+results, venetoclax treatment led to a stronger reduction in the
+oxygen consumption rate in Mito-high compared with Mito-low
+cells ( Figure 6 F). Stronger complex I-dependent respiration
+was furthermore validated in primary samples from our discov-
+ery cohort (Figure 6G). Lastly, we conﬁrmed the increased sensi-
+tivity of Mito-AML patient blasts to venetoclax ex vivo by
+comparing the fraction of Annexin V
+/C0 /7-aminoactinomycin D /C0
+(7AAD/C0 ) cells by ﬂow cytometry after 24-h treatment ( Figure 6H).
+Together, these results indicate that Mito-AML cells have a spe-
+ciﬁc wiring of their mitochondrial respiration, which makes them
+more vulnerable to drugs that target this metabolic pathway.
+DISCUSSION
+Here we present a proteogenomic framework of AML that pro-
+vides insight into the pathogenesis of AML and that identiﬁes
+molecular features inﬂuencing therapy response. We discovered
+ﬁve distinct proteomic subgroups that differ from one another by
+speciﬁc protein expression patterns and hence provide a prote-
+omic classiﬁcation of AML.
+Our study builds on previous work that catalogued genetic ab-
+errations in AML and linked them to clinical outcome, ultimately
+resulting in a genomic classiﬁcation of the disease (Do¨ hner et al.,
+2017; Papaemmanuil et al., 2016 ) that showed no exclusive
+association with any genomic feature or category, be these
+mutations, cytogenetics, or mRNA transcripts. In contrast, previ-
+ous transcriptomic studies found at least 16 AML subgroups
+that were associated with speciﬁc cytogenetic features (for
+example, inv(16) and t(8; 21)) and speciﬁc mutations (for
+example, CEBPA)( Valk et al., 2004 ). This indicates that speciﬁc
+Three major protein hubs emerge, corresponding to mitochondria, chromatin regulators, and nuclear envelope, respectively. Node colors mark enriched pathway
+terms (red = mitochondrial protein complex and cellular respiration, yellow = chromatin remodeling, violet = nuclear envelope).
+(B) Expression of mitochondrial proteins (log2-intensity) stratiﬁed by proteomic cluster. Proteomic cluster C-Mito has signiﬁcantly higher expr ession of mito-
+chondrial proteins (GO:0,005,739) than C3–6 (Wilcoxon rank-sum test, outliers not shown).
+(C) Expression of OXPHOS complex subunits in the proteome (log2-intensity) stratiﬁed by C-Mito. Patients in C-Mito have a signiﬁcantly higher expre ssion of
+OXPHOS complex subunits in the proteome than the remaining patients.
+(D) mRNA expression of mitochondrial genes (GO:0,005,739), stratiﬁed by proteomic cluster (Wilcoxon rank-sum test, outliers not shown).
+(E) mRNA expression of OXPHOS complex subunits, stratiﬁed by C-Mito. All boxplots in the ﬁgure are deﬁned as follows: middle line corresponds to the me dian;
+the lower and upper hinges correspond to ﬁrst and third quartiles, respectively; the upper whisker extends from the hinge to the largest value no farth er than 1.53
+the interquartile range (or the distance between the ﬁrst and third quartiles) from the hinge, and the lower whisker extends from the hinge to the small est value at
+most 1.53 the interquartile range of the hinge. Data beyond the end of the whiskers are called ‘‘outlying’’ points and are plotted individually if not stated otherwise.
+ns, p > 0.05, *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001.
+See also Figure S6.
+ll
+Article
+312 Cancer Cell 40, 301–317, March 14, 2022
+
+=== PAGE 14 ===
+EOL1ME1SKM1
+OCIAML3Molm13OCIAML5
+MV411SIGM5
+OCIAML2HEL9217
+SD1MM1KG1
+PLB985
+ML2PL21
+Kasumi1
+Monomac6
+UT7
+RS4−11
+U937SET2NB4
+KG1alpha
+THP1
+Mito-high Mito-low
+-3 -1 1 3
+0
+1
+2
+3
+4
+5
+Normalized Enrichment Score (NES)-log10(P-value+0.0001)
+Complex I 
+CI CII CIII CIV CV
+-2
+-1
+0
+1
+2
+Mean difference
+rank normalized dependency
+ns ns ns ns****
+**
+60
+70
+80
+Mito-low Mito-high
+Cell lines
+CI-dependent respiraton
+(% of Base)
+**
+30
+50
+70
+Patients
+Non-Mito C-Mito
+10
+100
+1000
+OCR
+(pmol/min/cell count)
+***
+ns
+ns
+**
+Mito-low Mito-high
+Untreated
+Treated Untreated
+Treated
+Cell lines
+Histone acetylation
+mTOR signaling
+DNA repair 
+C
+****
+*
+Mubritinib
+Mito-low Mito-high
+0.01
+0.10
+1.00
+10.00
+****
+Ven/Aza
+Mito-low Mito-high
+1e−04
+1e−02
+1e+00
+****
+Venetoclax
+Mito-low Mito-high
+0.01
+0.10
+1.00
+10.00IC50 [μM]
+G
+0.001
+0.01
+0.1
+1.00
+Rotenone
+Mito-low Mito-high
+AnnexinV−/7AAD−
+[% of control]
+CI-dependent respiraton
+(% of Base)
+A B
+D
+E H
+***
+0
+25
+50
+75
+100
+Non−Mito C-Mito
+Patients
+F
+Figure 6. Metabolic wiring and therapeutically relevant vulnerabilities of Mito-AML
+(A) Hierarchical clustering of acute leukemia cell lines based on expression of 45 OXPHOS-related proteins. Columns correspond to cell lines; rows correspond to
+proteins. The clustering is used to split acute leukemia cell lines into two groups (Mito-high and Mito-low).
+(B) Volcano plot depicting the gene set enrichment for the genome-wide differential CERES dependency score in Mito-high versus Mito-low cell lines a vailable in
+the CRISPR (Avana) 21Q2 data. Signiﬁcance: abs (normalized enrichment score (NES)) > 1.3 and p < 0.1. Complex I gene sets are highlighted red.
+(C) Scatter mean ± SD dot plot depicting mean difference rank normalized CERES dependency scores in Mito-high versus Mito-low cell lines across OXPHO S
+complexes I–V (one-sample t-test, CRISPR [Avana] 21Q2 dependency data).
+(D) The half-maximum inhibitory concentration (IC
+50) of Mito-high AML cell lines (n = 9) and Mito-low AML cell lines (n = 10) is shown. Mito-high AML cell lines have
+increased sensitivity toward OXPHOS targeting drugs (Wilcoxon rank-sum test).
+(E) Respiratory chain complex I dependency is quantiﬁed in AML cell lines (Mito-high, n = 8; Mito-low, n = 9) using a Seahorse 96 extracellular ﬂux analy zer. Mito-
+high cell lines exhibit signiﬁcantly stronger complex I dependency (p < 0.01, Wilcoxon rank-sum test).
+(F) Oxygen consumption rate in cell lines measured after 24-h treatment with 2 mM venetoclax shows a marked decrease in Mito-high AML cell lines (n = 8;
+p < 0.001, Wilcoxon rank-sum test), but no signiﬁcant decrease is seen in Mito-low cell lines (n = 8, p = 0.13, Wilcoxon rank-sum test). The decrease is signiﬁcantly
+greater in Mito-high compared with Mito-low cell lines (p < 0.01, Wilcoxon rank-sum test).
+(legend continued on next page)
+ll
+Article
+Cancer Cell 40, 301–317, March 14, 2022 313
+
+=== PAGE 15 ===
+genomic aberrations more directly inﬂuence the transcriptome
+compared with the proteome, and that post-transcriptional
+mechanisms have a strong impact on the cellular proteome.
+Interestingly, we found that the individual proteomic AML sub-
+groups were characterized by protein expression patterns that
+reﬂect functionally related proteins and speciﬁc pathways rather
+than random expression patterns. RNA processing and splicing
+was one of the dominant proteomic themes that occurred in spe-
+ciﬁc proteomic subgroups similarly to what has been described in
+the genomic context (Papaemmanuil et al., 2016). In contrast, the
+mitochondria-related pathways, the key characteristic of C-Mito,
+have not been described in previous genomic studies, and we
+found this molecular feature to be reﬂected exclusively in the pro-
+teome. Our proteogenomic resource furthermore allows the
+investigation of protein expression, most importantly of protein
+drug targets, in proteomic and genomic AML subgroups.
+The clinical relevance of our proteomic classiﬁcation is further-
+more supported by the fact that two proteomic clusters differed
+in their outcomes after intensive induction therapy; outcomes
+were favorable in C5 and poor in C-Mito. Hence the proteomic
+classiﬁcation adds to the current genomic classiﬁcation by the
+identiﬁcation of independent proteomic risk groups that may
+further help to resolve the clinical heterogeneity of AML and
+thus to reﬁne the molecular classiﬁcation of the disease. Notably,
+Mito-AML showed a reduced CR1 after standard induction
+chemotherapy, which points to a certain degree of chemo-
+therapy resistance of this subgroup. This ﬁnding is in line with
+preclinical studies that showed an induction of OXPHOS in
+chemo-resistant AML blasts in vitro and in AML mouse models
+(Baccelli et al., 2019 ; Farge et al., 2017 ). However, Mito-high
+cell lines were not resistant to cytarabine treatment in vitro, indi-
+cating that the chemoresistance phenotype of AML patients
+might be mediated by either microenvironmental factors or by
+blast-speciﬁc features that are not relevant to AML cell lines.
+Our functional analyses in AML cell lines and primary AML blasts
+revealed a speciﬁc metabolic wiring of Mito-AML, i.e., their
+enhanced complex I-dependent respiration, already before any
+therapeutic intervention. This may have implications for the
+response to drugs, such as venetoclax, that interfere with mito-
+chondrial respiration ( Pollyea et al., 2018 ; Sharon et al., 2019 ).
+Hence it would be very interesting to validate in future prospec-
+tive trials the clinical utility of proteomic signatures deﬁning Mito-
+AML as predictive biomarkers for venetoclax-based therapies.
+In conclusion, our proteogenomics approach led to the dis-
+covery of proteomic AML subtypes with clinical relevance and
+thereby provides a proteomic nosology as a basis for an
+improved molecular understanding and clinical classiﬁcation of
+AML. Furthermore, our integrated analysis revealed the interrela-
+tionship between the AML proteome and genetic aberrations,
+providing insight into the pathogenesis of the disease and sug-
+gesting testable therapeutic interventions.
+STAR+METHODS
+Detailed methods are provided in the online version of this paper
+and include the following:
+d KEY RESOURCES TABLE
+d RESOURCE AVAILABILITY
+B Lead contact
+B Materials availability
+B Data and code availability
+d EXPERIMENTAL MODEL AND SUBJECT DETAILS
+B Patient samples
+B Cell lines
+B Primary cells
+d METHOD DETAILS
+B Proteomics
+B Genomics
+B mRNA extraction and transcriptome sequencing of
+LSC subpopulations
+B Targeted DNA panel sequencing
+B Cytogenetics
+B Mutation data analysis
+B In vitro assays
+B Gene set enrichment analysis (GSEA) for AML Mito de-
+pendencies
+d QUANTIFICATION AND STATISTICAL ANALYSIS
+B Clustering and proteomic cluster signature
+B Multi-omics data integration analysis and PCA
+B Statistical analysis of the proteome data from CD34-
+positive progenitor cells
+B Survival analysis
+B Transcription factor plot
+B Kinase plot
+B MitoCarta 3.0 heatmap
+B Machine learning-based patient classiﬁcation
+B AML cell line classiﬁcation
+B Data visualization
+SUPPLEMENTAL INFORMATION
+Supplemental information can be found online at https://doi.org/10.1016/j.
+ccell.2022.02.006.
+ACKNOWLEDGMENTS
+We thank H. Lang, S. Mohr, and D. Yepes from the Oellerich laboratory and M.
+Sohn from the Trumpp laboratory for their technical support. We thank all the
+(G) Complex I dependency is quantiﬁed in primary patient samples (C-Mito, n = 9; non-Mito, n = 11, all from the discovery cohort) using a Seahorse 96 extracellular
+ﬂux analyzer. Mito samples exhibit signiﬁcantly stronger complex I dependency (p < 0.01, Wilcoxon rank-sum test).
+(H) Flow-cytometry-based quantiﬁcation of Annexin V
+/C0 /7AAD/C0 patient-derived AML blasts after incubation with 100 nM venetoclax ex vivo reveals a signiﬁcant
+difference between Mito and non-Mito patients (C-Mito, n = 8, non-Mito, n = 17; p < 0.001, Wilcox rank-sum test). All boxplots in the ﬁgure are deﬁned as f ollows:
+middle line corresponds to the median; the lower and upper hinges correspond to ﬁrst and third quartiles, respectively; the upper whisker extends fro m the hinge
+to the largest value no farther than 1.53 the interquartile range (or the distance between the ﬁrst and third quartiles) from the hinge, and the lower whisker extends
+from the hinge to the smallest value at most 1.5 3 the interquartile range of the hinge. Data beyond the end of the whiskers are called ‘‘outlying’’ points and are
+plotted individually if not stated otherwise. ns, p > 0.05, *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001.
+See also Figure S6.
+ll
+Article
+314 Cancer Cell 40, 301–317, March 14, 2022
+
+=== PAGE 16 ===
+members of Proteomics and Signal Transduction Department at the Max
+Planck Institute for Biochemistry, particularly I. Paron, C. Deiml, J. M €uller, G.
+Sowa, N. Nagaraj, and F. Meier for their technical assistance. We thank the
+staff of the University Cancer Center (UCT) and the Study Alliance Leukemia
+(SAL) biobanks for the close collaboration, particularly K. Go ¨ tze, S. Jordan,
+M. Berger, and H. Altmann. Genomic sequencing was in parts done by MLL
+Dx, Munich and we thank particularly T. Haferlach, M. Meggendorfer and N.
+Nadarajah for expert technical assistance. A.K.J., B.Splettstoesser, and
+M.M. were supported by the Max Planck Society for the Advancement of Sci-
+ence and by the German Research Foundation (DFG/Gottfried Wilhelm Leibniz
+Prize). T.O. was supported by the German Research Foundation. S.Wolf was
+supported by the Else Kro ¨ ner-Fresenius-Stiftung and the Mildred-Scheel-
+Nachwuchszentrum (MSNZ, German Cancer Aid). K.S. was supported by
+NIH R35 CA210030 and NIH P50 CA206963. This work was supported by
+SPP2036, FOR2674, and SFB873 funded by the Deutsche Forschungsge-
+meinschaft (DFG); the DKTK joint funding project ‘‘RiskY-AML’’; and the Die-
+tmar Hopp Foundation (all to A.T.). The graphical abstract was created by Dor-
+otea Fracchiolla, Art&Science.
+AUTHOR CONTRIBUTIONS
+A.K.J. and S.Wolf performed the majority of experiments. A.K.J., S.Wolf, M.M.,
+and T.O. conceived and designed experiments. A.K.J., B.H., B.Splettstoesser,
+H.U., J.C., and T.O. performed mass spectrometry experiments and data anal-
+ysis. S.Wolf, C.S., A.T., J.L., B.C., E.D., C.A., D.H., and C.D. performed exper-
+iments and data analysis. F.B. performed MOFA analysis. F.B. and S.Wolf per-
+formed bioinformatic data analysis. S. Wagner, G.A. and K.S. contributed to
+analysis of genomic data. D.C.F., S.Wolf, U.P., S.M., K.A.E., P.M., F.A.,
+J.C.E., A.C., F.S., N.K., B.C., S.H., P.J.W., L.K., B.B., C.R., C.T., B.Steffen,
+M.B., H.S., and T.O. collected AML samples and clinical information and per-
+formed clinical data analysis. H.S. and T.O. supervised clinical data analysis.
+M.M. and T.O. directed and supervised the study. S.W., F.B., and T.O. wrote
+the manuscript. All the authors read, edited, and approved the manuscript.
+DECLARATION OF INTERESTS
+T.O. received research funding from Gilead (related to this work) and Merck
+KGaA (not related to this work). T.O. is a consultant for Roche and Merck
+KGaA (both not related to this work). K.S. receives grant funding as part of
+the DFCI/Novartis Drug Discovery Program, consults for and has stock options
+in Auron Therapeutics, and has consulted for Kronos Bio and AstraZeneca on
+topics not directly related to this manuscript. F.C. is a co-founder of enGene
+Statistics GmbH. The Max Planck institute and the Goethe University Frankfurt
+are ﬁling a patent application, on which T.O., A.K.J., S.Wolf, F.B., H.S., M.M.,
+and H.U. are listed as inventors.
+Received: April 21, 2021
+Revised: August 30, 2021
+Accepted: February 7, 2022
+Published: March 3, 2022
+REFERENCES
+Argelaguet, R., Velten, B., Arnol, D., Dietrich, S., Zenz, T., Marioni, J.C.,
+Buettner, F., Huber, W., and Stegle, O. (2018). Multi -Omics Factor
+Analysis—a framework for unsupervised integration of multi -omics data
+sets. Mol. Syst. Biol. 14.
+Armstrong, S.A., Staunton, J.E., Silverman, L.B., Pieters, R., Den Boer, M.L.,
+Minden, M.D., Sallan, S.E., Lander, E.S., Golub, T.R., and Korsmeyer, S.J.
+(2002). MLL translocations specify a distinct gene expression proﬁle that dis-
+tinguishes a unique leukemia. Nat. Genet. 30, 41–47.
+Ashburner, M., Ball, C.A., Blake, J.A., Botstein, D., Butler, H., Cherry, J.M.,
+Davis, A.P., Dolinski, K., Dwight, S.S., Eppig, J.T., et al. (2000). Gene
+Ontology: tool for the uniﬁcation of biology. Nat. Genet. 2000, 25–29.
+Baccelli, I., Gareau, Y., Lehnertz, B., Gingras, S., Spinella, J.F., Corneau, S.,
+Mayotte, N., Girard, S., Frechette, M., Blouin-Chagnon, V., et al. (2019).
+Mubritinib Targets the Electron Transport Chain Complex I and Reveals the
+Landscape of OXPHOS Dependency in Acute Myeloid Leukemia. Cancer
+Cell 36, 84–99, e8 .
+Becht, E., McInnes, L., Healy, J., Dutertre, C.A., Kwok, I.W.H., Ng, L.G.,
+Ginhoux, F., and Newell, E.W. (2018). Dimensionality reduction for visualizing
+single-cell data using UMAP. Nat. Biotechnol. 2018, 38–44.
+Bernt, K.M., and Armstrong, S.A. (2011). Targeting epigenetic programs in
+MLL-rearranged leukemias. Hematology Am. Soc. Hematol. Educ. Program
+2011, 354–360.
+Bhatt, S., Pioso, M.S., Olesinski, E.A., Yilma, B., Ryan, J.A., Mashaka, T.,
+Leutz, B., Adamia, S., Zhu, H., Kuang, Y., et al. (2020). Reduced
+Mitochondrial Apoptotic Priming Drives Resistance to BH3 Mimetics in
+Acute Myeloid Leukemia (Cancer Cell) .
+Blank, U., and Karlsson, S. (2011). The role of Smad signaling in hematopoiesis
+and translational hematology. Leuk 25, 1379–1388.
+Blank, U., Karlsson, G., Moody, J.L., Utsugisawa, T., Magnusson, M.,
+Singbrant, S., Larsson, J., and Karlsson, S. (2006). Smad7 promotes self-
+renewal of hematopoietic stem cells. Blood 108, 4246–4254.
+Blomen, V.A., Ma´ jek, P., Jae, L.T., Bigenzahn, J.W., Nieuwenhuis, J., Staring,
+J., Sacco, R., Van Diemen, F.R., Olk, N., Stukalov, A., et al. (2015). Gene essen-
+tiality and synthetic lethality in haploid human cells. Science 350, 1092–1096.
+Boddu, P.C., Kadia, T.M., Garcia-Manero, G., Cortes, J., Alfayez, M.,
+Borthakur, G., Konopleva, M., Jabbour, E.J., Daver, N.G., DiNardo, C.D.,
+et al. (2019). Validation of the 2017 European LeukemiaNet classiﬁcation for
+acute myeloid leukemia with NPM1 and FLT3-internal tandem duplication ge-
+notypes. Cancer 125, 1091–1100.
+Bohnenberger, H., Kaderali, L., Stro¨ bel, P., Yepes, D., Plessmann, U., Dharia,
+N.V., Yao, S., Heydt, C., Merkelbach -Bruse, S., Emmert, A., et al. (2018).
+Comparative proteomics reveals a diagnostic signature for pulmonary head-
+-and-neck cancer metastasis. EMBO Mol. Med. 10.
+Brenner, A.K., and Bruserud, Ø. (2019). Functional Toll-Like Receptors (TLRs)
+Are Expressed by a Majority of Primary Human Acute Myeloid Leukemia Cells
+and Inducibility of the TLR Signaling Pathway Is Associated with a More
+Favorable Phenotype. Cancers 11, 11973.
+Buettner, F., Natarajan, K.N., Casale, F.P., Proserpio, V., Scialdone, A., Theis,
+F.J., Teichmann, S.A., Marioni, J.C., and Stegle, O. (2015). Computational
+analysis of cell-to-cell heterogeneity in single-cell RNA-sequencing data re-
+veals hidden subpopulations of cells. Nat. Biotechnol. 33, 155–160.
+Calvo, S.E., Clauser, K.R., and Mootha, V.K. (2016). MitoCarta2.0: an updated
+inventory of mammalian mitochondrial proteins. Nucleic Acids Res 44,
+D1251–D1257.
+Capes-Davis, A., Reid, Y.A., Kline, M.C., Storts, D.R., Strauss, E., Dirks, W.G.,
+Drexler, H.G., MacLeod, R.A.F., Sykes, G., Kohara, A., et al. (2013). Match
+criteria for human cell line authentication: Where do we draw the line? Int. J.
+Cancer 132, 2510–2519.
+Carbon, S., Douglass, E., Good, B.M., Unni, D.R., Harris, N.L., Mungall, C.J.,
+Basu, S., Chisholm, R.L., Dodson, R.J., Hartline, E., et al. (2021). The Gene
+Ontology resource: enriching a GOld mine. Nucleic Acids Res 49, D325–D334.
+Chen, T., and Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System.
+Proc. ACM SIGKDD Int. Conf. Knowl. Discov. Data Min. 2016, 785–794.
+Chen, G., Gharib, T.G., Huang, C.C., Taylor, J.M.G., Misek, D.E., Kardia,
+S.L.R., Giordano, T.J., Iannettoni, M.D., Orringer, M.B., Hanash, S.M., et al.
+(2002). Discordant protein and mRNA expression in lung adenocarcinomas.
+Mol. Cell. Proteomics 1, 304–313.
+Chopra, S., Ramkissoon, K., and Anderson, D.C. (2013). A systematic quanti-
+tative proteomic examination of multidrug resistance in Acinetobacter bau-
+mannii. J. Proteomics 84, 17–39.
+Collod-Be´ roud, G., Le Bourdelles, S., Ades, L., Ala-Kokko, L., Booms, P.,
+Boxer, M., Child, A., Comeglio, P., De Paepe, A., Hyland, J.C., et al. (2003).
+Update of the UMD-FBN1 mutation database and creation of an FBN1 poly-
+morphism database. Hum. Mutat. 22, 199–208.
+Coscia, F., Lengyel, E., Duraiswamy, J., Ashcroft, B., Bassani-Sternberg, M.,
+Wierer, M., Johnson, A., Wroblewski, K., Montag, A., Yamada, S.D., et al.
+(2018). Multi-level Proteomics Identiﬁes CT45 as a Chemosensitivity
+ll
+Article
+Cancer Cell 40, 301–317, March 14, 2022 315
+
+=== PAGE 17 ===
+Mediator and Immunotherapy Target in Ovarian Cancer. Cell 175,
+159–170, e16.
+Cox, J., and Mann, M. (2008). MaxQuant enables high peptide identiﬁcation
+rates, individualized p.p.b.-range mass accuracies and proteome-wide pro-
+tein quantiﬁcation. Nat. Biotechnol. 26, 1367–1372.
+Cox, J., Hein, M.Y., Luber, C.A., Paron, I., Nagaraj, N., and Mann, M. (2014).
+Accurate proteome-wide label-free quantiﬁcation by delayed normalization
+and maximal peptide ratio extraction, termed MaxLFQ. Mol. Cell.
+Proteomics 13, 2513–2526.
+Dempster, J.M., Rossen, J., Kazachkova, M., Pan, J., Kugener, G., Root, D.E.,
+and Tsherniak, A. (2019). Extracting Biological Insights from the Project
+Achilles Genome-Scale CRISPR Screens in Cancer Cell Lines, BioRxiv
+720243.
+DiNardo, C.D., Stein, E.M., de Botton, S., Roboz, G.J., Altman, J.K., Mims,
+A.S., Swords, R., Collins, R.H., Mannis, G.N., Pollyea, D.A., et al. (2018).
+Durable Remissions with Ivosidenib in IDH1-Mutated Relapsed or Refractory
+AML. N. Engl. J. Med., NEJMoa1716984 .
+DiNardo, C.D., Jonas, B.A., Pullarkat, V., Thirman, M.J., Garcia, J.S., Wei,
+A.H., Konopleva, M., Do ¨ hner, H., Letai, A., Fenaux, P., et al. (2020).
+Azacitidine and Venetoclax in Previously Untreated Acute Myeloid
+Leukemia. N. Engl. J. Med. 383, 617–629.
+Dobin, A., and Gingeras, T.R. (2015). Mapping RNA-seq Reads with STAR.
+Curr. Protoc. Bioinforma. 51, 11.14.1-11.14.19.
+Doench, J.G., Fusi, N., Sullender, M., Hegde, M., Vaimberg, E.W., Donovan,
+K.F., Smith, I., Tothova, Z., Wilen, C., Orchard, R., et al. (2016). Optimized
+sgRNA design to maximize activity and minimize off-target effects of
+CRISPR-Cas9. Nat. Biotechnol. 34, 184–191.
+Do¨ hner, H., Estey, E., Grimwade, D., Amadori, S., Appelbaum, F.R., B €uchner,
+T., Dombret, H., Ebert, B.L., Fenaux, P., Larson, R.A., et al. (2017). Diagnosis
+and management of AML in adults: 2017 ELN recommendations from an inter-
+national expert panel. Blood 129, 424–447.
+Dolgalev, I. (2020). msigdbr: MSigDB gene sets for multiple organisms in a tidy
+data format.
+Eriksson, M., Pen˜ a-Martı´nez, P., Ramakrishnan, R., Chapellier, M., Ho ¨ gberg,
+C., Glowacki, G., Orsmark-Pietras, C., Velasco-Herna /C19ndez, T., Lazarevi /C19c,
+V.L.J., Juliusson, G., et al. (2017). Agonistic targeting of TLR1/TLR2 induces
+p38 MAPK-dependent apoptosis and NF kB-dependent differentiation of
+AML cells. Blood Adv 1, 2046.
+Farge, T., Saland, E., de Toni, F., Aroua, N., Hosseini, M., Perry, R., Bosc, C.,
+Sugita, M., Stuani, L., Fraisse, M., et al. (2017). Chemotherapy-Resistant
+Human Acute Myeloid Leukemia Cells Are Not Enriched for Leukemic Stem
+Cells but Require Oxidative Metabolism. Cancer Discov 7, 716–735.
+Frankish, A., Diekhans, M., Ferreira, A.M., Johnson, R., Jungreis, I., Loveland,
+J., Mudge, J.M., Sisu, C., Wright, J., Armstrong, J., et al. (2019). GENCODE
+reference annotation for the human and mouse genomes. Nucleic Acids Res
+47, D766–D773.
+Frost, H.R., Li, Z., and Moore, J.H. (2015). Principal component gene set
+enrichment (PCGSE). BioData Min 8,2 5.
+Geiger, T., Cox, J., Ostasiewicz, P., Wisniewski, J.R., and Mann, M. (2010).
+Super-SILAC mix for quantitative proteomics of human tumor tissue. Nat.
+Methods 7, 383–385.
+Ghazalpour, A., Bennett, B., Petyuk, V.A., Orozco, L., Hagopian, R., Mungrue,
+I.N., Farber, C.R., Sinsheimer, J., Kang, H.M., Furlotte, N., et al. (2011).
+Comparative Analysis of Proteome and Transcriptome Variation in Mouse.
+PLoS Genet 7, e1001393.
+Gu, Z., Eils, R., and Schlesner, M. (2016). Complex heatmaps reveal patterns
+and correlations in multidimensional genomic data. Bioinformatics .
+Guo, X., Zhong, W., Chen, Y., Zhang, W., Ren, J., and Gao, A. (2019). Benzene
+metabolites trigger pyroptosis and contribute to haematotoxicity via TET2
+directly regulating the Aim2/Casp1 pathway. EBioMedicine 47
+, 578–589.
+H€anzelmann, S., Castelo, R., and Guinney, J. (2013). GSVA: Gene set variation
+analysis for microarray and RNA-Seq data. BMC Bioinformatics 14, 1–15.
+Hart, T., Brown, K.R., Sircoulomb, F., Rottapel, R., and Moffat, J. (2014).
+Measuring error rates in genomic perturbation screens: gold standards for hu-
+man functional genomics. Mol. Syst. Biol. 10, 733.
+Hart, T., Chandrashekhar, M., Aregger, M., Steinhart, Z., Brown, K.R.,
+MacLeod, G., Mis, M., Zimmermann, M., Fradet-Turcotte, A., Sun, S., et al.
+(2015). High-Resolution CRISPR Screens Reveal Fitness Genes and
+Genotype-Speciﬁc Cancer Liabilities. Cell 163, 1515–1526.
+Hartmann, S., Agostinelli, C., Klapper, W., Korkolopoulou, P., Koch, K.,
+Maraﬁoti, T., Piccaluga, P.P., Patsouris, E., Pileri, S., and Hansmann, M.L.
+(2011). Revising the historical collection of epithelioid cell-rich lymphomas of
+the Kiel Lymph Node Registry: What is Lennert’s lymphoma nowadays?
+Histopathology 59, 1173–1182.
+Herold, T., Rothenberg-Thurley, M., Grunwald, V.V., Janke, H., Goerlich, D.,
+Sauerland, M.C., Konstandin, N.P., Dufour, A., Schneider, S., Neusser, M.,
+et al. (2020). Validation and reﬁnement of the revised 2017 European
+LeukemiaNet genetic risk stratiﬁcation of acute myeloid leukemia. Leuk 34,
+3161–3172.
+Huang, Y., Sitwala, K., Bronstein, J., Sanders, D., Dandekar, M., Collins, C.,
+Robertson, G., MacDonald, J., Cezard, T., Bilenky, M., et al. (2012).
+Identiﬁcation and characterization of Hoxa9 binding sites in hematopoietic
+cells. Blood 119, 388–398.
+Huber, W., Carey, V.J., Gentleman, R., Anders, S., Carlson, M., Carvalho, B.S.,
+Bravo, H.C., Davis, S., Gatto, L., Girke, T., et al. (2015). Orchestrating high-
+throughput genomic analysis with Bioconductor. Nat. Methods 12, 115–121.
+Jassal, B., Matthews, L., Viteri, G., Gong, C., Lorente, P., Fabregat, A.,
+Sidiropoulos, K., Cook, J., Gillespie, M., Haw, R., et al. (2020). The reactome
+pathway knowledgebase. Nucleic Acids Res 48, D498–D503.
+Jayavelu, A.K., Schno ¨ der, T.M., Perner, F., Herzog, C., Meiler, A.,
+Krishnamoorthy, G., Huber, N., Mohr, J., Edelmann-Stephan, B., Austin, R.,
+et al. (2020). Splicing factor YBX1 mediates persistence of JAK2-mutated neo-
+plasms. Nature 588, 157–163.
+Kamga, P.T., Collo, G.D., Resci, F., Bazzoni, R., Mercuri, A., Quaglia, F.M.,
+Tanasi, I., Delﬁno, P., Visco, C., Bonifacio, M., et al. (2019). Notch Signaling
+Molecules as Prognostic Biomarkers for Acute Myeloid Leukemia. Cancers
+11, 1958.
+Karczewski, K.J., Francioli, L.C., Tiao, G., Cummings, B.B., Alfo ¨ ldi, J., Wang,
+Q., Collins, R.L., Laricchia, K.M., Ganna, A., Birnbaum, D.P., et al. (2020).
+The mutational constraint spectrum quantiﬁed from variation in 141,456 hu-
+mans , Genome Aggregation Database Consortium. Nature 581,1 9.
+Kassambara, A., Kosinski, M., Biecek, P., and Scheipl, F. (2021). survminer:
+Drawing Survival Curves using ‘‘ggplot2’’. R package version 0.4.9 .
+Ko, M., An, J., Bandukwala, H.S., Chavez, L., A ¨ ijo¨ , T., Pastor, W.A., Segal,
+M.F., Li, H., Koh, K.P., L €ahdesm€aki, H., et al. (2013). Modulation of TET2
+expression and 5-methylcytosine oxidation by the CXXC domain protein
+IDAX. Nature 497, 122–126.
+Kulak, N.A., Pichler, G., Paron, I., Nagaraj, N., and Mann, M. (2014). Minimal,
+encapsulated proteomic-sample processing applied to copy-number estima-
+tion in eukaryotic cells. Nat. Methods 11, 319–324.
+Ku/C20zelova´ , K., Brodska´ , B., Schetelig, J., Ro¨ llig, C., Ra´ /C20cil, Z., Walz, J.S., Helbig,
+G., Fuchs, O., Vrana´ , M., Pecherkova
+´ , P., et al. (2018). Association of HLA class
+I type with prevalence and outcome of patients with acute myeloid leukemia
+and mutated nucleophosmin. PLoS One 13.
+Lachowiez, C.A., Loghavi, S., Kadia, T.M., Daver, N., Borthakur, G.,
+Pemmaraju, N., Naqvi, K., Alvarado, Y., Yilmaz, M., Short, N., et al. (2020).
+Outcomes of older patients with NPM1-mutated AML: Current treatments
+and the promise of venetoclax-based regimens. Blood Adv 4, 1311–1320.
+Lambert, S.A., Jolma, A., Campitelli, L.F., Das, P.K., Yin, Y., Albu, M., Chen, X.,
+Taipale, J., Hughes, T.R., and Weirauch, M.T. (2018). The Human Transcription
+Factors. Cell 172, 650–665.
+Landrum, M.J., Lee, J.M., Benson, M., Brown, G., Chao, C., Chitipiralla, S., Gu,
+B., Hart, J., Hoffman, D., Hoover, J., et al. (2016). ClinVar: public archive of in-
+terpretations of clinically relevant variants. Nucleic Acids Res 44, D862–D868.
+Leek, J.T., and Storey, J.D. (2007). Capturing Heterogeneity in Gene
+Expression Studies by Surrogate Variable Analysis. PLOS Genet 3, e161.
+ll
+Article
+316 Cancer Cell 40, 301–317, March 14, 2022
+
+=== PAGE 18 ===
+Leon, I.R., Schwammle, V., Jensen, O.N., and Sprenger, R.R. (2013).
+Quantitative assessment of in-solution digestion efﬁciency identiﬁes optimal
+protocols for unbiased protein analysis. Mol. Cell. Proteomics 12, 2992–3005.
+Ley, T.J., Miller, C., Ding, L., Raphael, B.J., Mungall, A.J., Robertson, G.,
+Hoadley, K., Triche, T.J., Laird, P.W., Baty, J.D., et al. (2013). Genomic and epi-
+genomic landscapes of adult de novo acute myeloid leukemia. N. Engl. J. Med.
+368, 2059–2074.
+Liberzon, A., Subramanian, A., Pinchback, R., Thorvaldsdo´ ttir, H., Tamayo, P.,
+and Mesirov, J.P. (2011). Molecular signatures database (MSigDB) 3.0.
+Bioinformatics 27, 1739–1740.
+Liberzon, A., Birger, C., Thorvaldsdo ´ ttir, H., Ghandi, M., Mesirov, J.P., and
+Tamayo, P. (2015). The Molecular Signatures Database Hallmark Gene Set
+Collection. Cell Syst 1, 417–425.
+Liu, X., Jian, X., and Boerwinkle, E. (2013). dbNSFP v2.0: A Database of Human
+Non-synonymous SNVs and Their Functional Predictions and Annotations.
+Hum. Mutat. 34, E2393–E2402.
+Liu, X., Wu, C., Li, C., and Boerwinkle, E. (2016). dbNSFP v3.0: A One-Stop
+Database of Functional Predictions and Annotations for Human
+Nonsynonymous and Splice-Site SNVs. Hum. Mutat. 37, 235–241.
+Love, M.I., Huber, W., and Anders, S. (2014). Moderated estimation of fold
+change and dispersion for RNA-seq data with DESeq2. Genome Biol 15.
+Manning, G., Whyte, D.B., Martinez, R., Hunter, T., and Sudarsanam, S. (2002).
+The protein kinase complement of the human genome. Science 298,
+1912–1934.
+Meier, J.A., and Larner, A.C. (2014). Toward a new STATe: The role of STATs in
+mitochondrial function. Semin. Immunol. 26, 20–28.
+Meyers, R.M., Bryan, J.G., Mcfarland, J.M., Weir, B.A., Sizemore, A.E., Xu, H.,
+Dharia, N.V., Montgomery, P.G., Cowley, G.S., Pantel, S., et al. (2017).
+Computational correction of copy number effect improves speciﬁcity of
+CRISPR – Cas9 essentiality screens in cancer cells. Nat. Publ. Gr.
+Pabst, T., and Mueller, B.U. (2009). Complexity of CEBPA dysregulation in hu-
+man acute myeloid leukemia. Clin. Cancer Res. 15, 5303–5307.
+Paczulla, A.M., Rothfelder, K., Raffel, S., Konantz, M., Steinbacher, J., Wang,
+H., Tandler, C., Mbarga, M., Schaefer, T., Falcone, M., et al. (2019). Absence of
+NKG2D ligands deﬁnes leukaemia stem cells and mediates their immune
+evasion. Nature 572, 254–259.
+Papaemmanuil, E., Gerstung, M., Bullinger, L., Gaidzik, V.I., Paschka, P.,
+Roberts, N.D., Potter, N.E., Heuser, M., Thol, F., Bolli, N., et al. (2016).
+Genomic Classiﬁcation and Prognosis in Acute Myeloid Leukemia. N. Engl.
+J. Med. 374, 2209–2221.
+Pei, S., Minhajuddin, M., Adane, B., Khan, N., Stevens, B.M., Mack, S.C., Lai,
+S., Rich, J.N., Inguva, A., Shannon, K.M., et al. (2018). AMPK/FIS1-Mediated
+Mitophagy Is Required for Self-Renewal of Human AML Stem Cells. Cell
+Stem Cell 23, 86–100, e6 .
+Phipson, B., Lee, S., Majewski, I.J., Alexander, W.S., and Smyth, G.K. (2016).
+Robust hyperparameter estimation protects against hypervariable genes and
+improves power to detect differential expression. Ann. Appl. Stat. 10, 946–963.
+Picelli, S., Faridani, O.R., Bjo ¨ rklund, A˚ .K., Winberg, G., Sagasser, S., and
+Sandberg, R. (2014). Full-length RNA-seq from single cells using Smart-
+seq2. Nat. Protoc. 9, 171–181.
+Pollyea, D.A., Stevens, B.M., Jones, C.L., Winters, A., Pei, S., Minhajuddin, M.,
+D’Alessandro, A., Culp-Hill, R., Riemondy, K.A., Gillen, A.E., et al. (2018).
+Venetoclax with azacitidine disrupts energy metabolism and targets leukemia
+stem cells in patients with acute myeloid leukemia. Nat. Med. 24, 1859–1866.
+Ptasinska, A., Pickin, A., Assi, S.A., Chin, P.S., Ames, L., Avellino, R., Gro¨ schel,
+S., Delwel, R., Cockerill, P.N., Osborne, C.S., et al. (2019). RUNX1-ETO
+Depletion in t(8;21) AML Leads to C/EBP a- and AP-1-Mediated Alterations
+in Enhancer-Promoter Interaction. Cell Rep 28, 3022–3031, e7 .
+R Core Team (2020). R: A Language and Environment for Statistical
+Computing.
+Rath, S., Sharma, R., Gupta, R., Ast, T., Chan, C., Durham, T.J., Goodman,
+R.P., Grabarek, Z., Haas, M.E., Hung, W.H.W., et al. (2021). MitoCarta3.0:
+An updated mitochondrial proteome now with sub-organelle localization and
+pathway annotations. Nucleic Acids Res 49, D1541–D1547.
+Ritchie, M.E., Phipson, B., Wu, D., Hu, Y., Law, C.W., Shi, W., and Smyth, G.K.
+(2015). {limma} powers differential expression analyses for {RNA}-sequencing
+and microarray studies. Nucleic Acids Res 43, e47.
+Ritz, C., Baty, F., Streibig, J.C., and Gerhard, D. (2015). Dose-Response
+Analysis Using R. PLoS One 10, e0146021.
+Sallman, D.A., Asch, A.S., Al Malki, M.M., Lee, D.J., Donnellan, W.B.,
+Marcucci, G., Kambhampati, S., Daver, N.G., Garcia-Manero, G., Komrokji,
+R.S., et al. (2019). The First-in-Class Anti-CD47 Antibody Magrolimab (5F9)
+in Combination with Azacitidine Is Effective in MDS and AML Patients:
+Ongoing Phase 1b Results. Blood 134, 569.
+Sanjana, N.E., Shalem, O., and Zhang, F. (2014). Improved vectors and
+genome-wide libraries for CRISPR screening. Nat. Methods 11, 783–784.
+Shafer, D., and Grant, S. (2016). Update on rational targeted therapy in AML.
+Blood Rev 30, 275–283.
+Sharon, D., Cathelin, S., Mirali, S., Di Trani, J.M., Yanofsky, D.J., Keon, K.A.,
+Rubinstein, J.L., Schimmer, A.D., Ketela, T., and Chan, S.M. (2019).
+Inhibition of mitochondrial translation overcomes venetoclax resistance in
+AML through activation of the integrated stress response. Sci. Transl. Med. 11.
+Sherry, S.T., Ward, M.H., Kholodov, M., Baker, J., Phan, L., Smigielski, E.M.,
+and Sirotkin, K. (2001). dbSNP: the NCBI database of genetic variation.
+Nucleic Acids Res 29, 308–311.
+Smyth, G.K. (2004). Linear models and empirical bayes methods for assessing
+differential expression in microarray experiments. Stat. Appl. Genet. Mol. Biol.
+3, Article3.
+Solh, M., Yohe, S., Weisdorf, D., and Ustun, C. (2014). Core-binding factor
+acute myeloid leukemia: Heterogeneity, monitoring, and therapy. Am. J.
+Hematol. 89, 1121–1131.
+Stone, R.M., Mandrekar, S.J., Sanford, B.L., Laumann, K., Geyer, S.,
+Bloomﬁeld, C.D., Thiede, C., Prior, T.W., Do ¨ hner, K., Marcucci, G., et al.
+(2017). Midostaurin plus Chemotherapy for Acute Myeloid Leukemia with a
+FLT3 Mutation. N. Engl. J. Med. 377, 454–464.
+Subramanian, A., Tamayo, P., Mootha, V.K., Mukherjee, S., Ebert, B.L.,
+Gillette, M.A., Paulovich, A., Pomeroy, S.L., Golub, T.R., Lander, E.S., et al.
+(2005). Gene set enrichment analysis: A knowledge-based approach for inter-
+preting genome-wide expression proﬁles. Proc. Natl. Acad. Sci. U. S. A. 102,
+15545–15550.
+Tate, J.G., Bamford, S., Jubb, H.C., Sondka, Z., Beare, D.M., Bindal, N.,
+Boutselakis, H., Cole, C.G., Creatore, C., Dawson, E., et al. (2019). COSMIC:
+the Catalogue Of Somatic Mutations In Cancer. Nucleic Acids Res 47,
+D941–D947.
+Therneau, Terry M., and Grambsch, Patricia M. (2000). Modeling Survival Data:
+Extending the {C}ox Model (Springer) .
+Thiede, C., Koch, S., Creutzig, E., Steudel, C., Illmer, T., Schaich, M., and
+Ehninger, G. (2006). Prevalence and prognostic impact of NPM1 mutations
+in 1485 adult patients with acute myeloid leukemia (AML). Blood 107,
+4011–4020.
+Tyanova, S., Temu, T., and Cox, J. (2016a). The MaxQuant computational plat-
+form for mass spectrometry-based shotgun proteomics. Nat. Protoc. 11,
+2301–2319.
+Tyanova, S., Temu, T., Sinitcyn, P., Carlson, A., Hein, M.Y., Geiger, T., Mann,
+M., and Cox, J. (2016b). The Perseus computational platform for comprehen-
+sive analysis of (prote)omics data. Nat. Methods 13, 731–740.
+Utsugisawa, T., Moody, J.L., Aspling, M., Nilsson, E., Carlsson, L., and
+Karlsson, S. (2006). A Road Map Toward Deﬁning the Role of Smad
+Signaling in Hematopoietic Stem Cells. Stem Cells 24, 1128–1136.
+Valk, P.J.M., Verhaak, R.G.W., Beijen, M.A., Erpelinck, C.A.J., van Doorn-
+Khosrovani, S.B. van W., Boer, J.M., Beverloo, H.B., Moorhouse, M.J., van
+der Spek, P.J., Lo ¨ wenberg, B., et al. (2004). Prognostically useful gene-
+expression proﬁles in acute myeloid leukemia. N. Engl. J. Med. 350,
+1617–1628.
+Yu, G., Wang, L.-G., Han, Y., and He, Q.-Y. (2012). clusterProﬁler: an R pack-
+age for comparing biological themes among gene clusters. Omi. A J. Integr.
+Biol. 16, 284–287.
+ll
+Article
+Cancer Cell 40, 301–317, March 14, 2022 317
+
+=== PAGE 19 ===
+STAR+METHODS
+KEY RESOURCES TABLE
+REAGENT or RESOURCE SOURCE IDENTIFIER
+Antibodies
+Monoclonal Mouse Anti-Human Ki-67 Antigen
+antibody (clone MIB-1)
+Agilent DAKO Cat#IR626; RRID: AB_2890068
+Brilliant Violet 510 Monoclonal Mouse Anti-Human
+CD3 Antigen antibody (clone UCHT1)
+BioLegend Cat#300447; RRID: AB_2563467
+Brilliant Violet 510 Monoclonal Mouse Anti-Human
+CD20 Antigen antibody (clone 2H7)
+BioLegend Cat#302339; RRID: AB_2561721
+Alexa Fluor 700 Monoclonal Mouse Anti-Human
+CD45 Antigen antibody (clone HI30)
+BD Biosciences Cat#560566; RRID: AB_1645452
+7-Aminoactinomycin D (7-AAD) BD Biosciences Cat#559925; RRID: AB_2869266
+FITC Monoclonal Mouse Anti-Human CD34
+Antigen antibody (clone 581)
+BioLegend Cat#343503; RRID: AB_1731923
+V500c Monoclonal Mouse Anti-Human CD45
+Antigen antibody (clone 2D1)
+BD Biosciences Cat#647450; RRID: AB_2814897
+PE-Cy7 Monoclonal Mouse Anti-Human CD33
+Antigen antibody (clone P67.6)
+BD Biosciences Cat#333949; RRID: AB_399964
+BV510 Monoclonal Mouse Anti-Human CD235a
+Antigen antibody (clone GA-R2)
+BD Biosciences Cat#740174; RRID: AB_2739927
+BUV395 Monoclonal Mouse Anti-Human CD34
+Antigen antibody
+BD Biosciences Cat#563778; RRID: AB_2738424
+PE/Cyanine7 Monoclonal Mouse Anti-Human
+GPR56 Antigen antibody (clone CG4)
+BioLegend Cat#358205; RRID: AB_2562089
+FITC Annexin V BioLegend Cat#640945
+BV421 Monoclonal Mouse Anti-Human CD34
+(clone 581)
+BD Biosciences Cat#562577; RRID: AB_2687922
+BV570 Monoclonal Mouse Anti-Human CD33
+(clone WM53)
+BioLegend Cat#303417; RRID: AB_10900071
+Biological samples
+Puriﬁed mononuclear cells of 177 AML patients
+(discovery cohort)
+UCT Biobank at the University
+Hospital Frankfurt, Germany
+N/A
+Puriﬁed mononuclear cells of 75 AML patients
+(validation cohort)
+Biobank of the Study Alliance
+Leukemia (SAL) in Dresden,
+Germany
+N/A
+FACS sorted CD34
++ cells of 13 healthy individuals Biobank of the Study Alliance
+Leukemia (SAL) in Dresden,
+Germany
+N/A
+Chemicals, peptides, and recombinant proteins
+ABT-199/Venetoclax Selleckchem Cat#S8048; CAS: 1257044-40-8
+TAK 165/Mubritinib Selleckchem Cat#S2216; CAS: 366017-09-6
+5-Azacytidine Selleckchem Cat#S1782; CAS: 320-67-2
+Rotenone Cayman Chemicals Cat#13995; CAS: 83-79-4
+3-(4,5-dimethylthiazol-2-yl)-
+2,5-diphenyltetrazolium bromide (MTT)
+Sigma-Aldrich Cat#M2128; CAS: 298-93-1
+0.5M TCEP Thermo Fisher Scientiﬁc Cat#77720
+Trypsin from porcine pancreas BioReagent,
+Proteomics Grade, Dimethylated
+Sigma-Aldrich T6567-1MG
+Lysyl Endopeptidase (LysC) Wako 129-02541
+Recombinant human GMCSF Immunotools Cat#11343125
+Recombinant human TPO PeproTech Cat#300-18
+(Continued on next page )
+ll
+Article
+e1 Cancer Cell 40, 301–317.e1–e12, March 14, 2022
+
+=== PAGE 20 ===
+Continued
+REAGENT or RESOURCE SOURCE IDENTIFIER
+Recombinant human Flt3-ligand PeproTech Cat#300-19
+Recombinant human SCF PeproTech Cat#300-07
+Recombinant human IL3 PeproTech Cat#200-03
+Recombinant human IL6 PeproTech Cat#200-06
+Human Insulin solution,1ml Sigma Cat#I0340
+Fetal Bovine Serum Thermo Fisher Scientiﬁc Cat#10500-064
+HyClone FCS Perbio Cat#SH30071.03HI
+Advanced RPMI ThermoFisher Scientiﬁc Cat#12633012
+X-vivo 10 medium Lonza Cat#BE04-380Q
+SMARTScribe Takara Bio Clonetech Cat#639538
+Oligomycin Cayman Chemicals Cat#11342
+FCCP Cayman Chemicals Cat#15218
+Antimycin A Sigma Cat#A8674
+MitoTracker
+TM Green FM ThermoFisher Scientiﬁc Cat#M7514
+IMDM ThermoFisher Scientiﬁc Cat#12440061
+DNase I Roche Cat#10104159001
+Mycoplasm Detection Kit Lonza Cat#LT07-710
+Critical commercial assays
+Envision-Flex Kit Agilent DAKO Cat#GV800
+TruSeq Total Stranded RNA kit Illumina Cat# 20020597
+Nextera DNA Flex library preparation kit Illumina Cat#20018705
+QIAseq Human Myeloid Neoplasms Panel Qiagen Cat#DHS-003Z
+QIAseq 96-Unique Dual Index Set A Qiagen Cat#333725
+Agilent High Sensitivity DNA Kit Agilent Cat#5067-4626
+NEBNext Multiplex Oligos for Illumina (Dual Index
+Set 1)
+New England Biolabs Cat#E7600S
+NEBNext Ultra II DNA Library Prep Kit for Illumina New England Biolabs Cat#E7645L
+KAPA HiFI HS RM Roche Cat#07958935001
+PicoPure RNA Isolation Kit BD Biosciences Cat#KIT0204
+Deposited data
+Proteomic data of AML cell lines This paper PRIDE: PXD022894
+Proteomic data of the 177 AML patients discovery
+cohort
+This paper PRIDE: PXD023201
+Proteomic data of the 75 patients validation cohort This paper PRIDE: PXD023090
+Proteomic data of CD34 cells This paper PRIDE: PXD028007
+Whole-transcriptome RNA-sequencing analysis of
+136 AML patients from the discovery cohort
+This paper EGA: EGAD00001008484
+Targeted DNA panel-sequencing of 173 AML
+patients from the discovery cohort
+This paper EGA: EGAD00001008501 (DKFZ),
+EGAD00001008485 (MLL)
+RNA-sequencing of sorted LSCs from 10 AML
+patients from the discovery cohort
+This paper EGA: EGAD00001008488
+Targeted DNA panel-sequencing of 75 AML
+patients from the validation cohort
+This paper EGA: EGAD00001008506
+TCGA LAML RNA-Seq data The Cancer Genome Atlas (TCGA) https://portal.gdc.cancer.gov/projects/TCGA-LAML
+Human reference proteome databases Uniprot https://www.uniprot.org/
+COSMIC (v91) Tate et al., 2019 https://cancer.sanger.ac.uk/cosmic
+ClinVar (2020-03) Landrum et al., 2016 https://www.ncbi.nlm.nih.gov/clinvar/
+gnomAd (non-cancer, v2.1.1) Karczewski et al., 2020 https://gnomad.broadinstitute.org/
+dbNSFP (v3.5) Liu et al., 2013 , 2016 https://sites.google.com/site/jpopgen/dbNSFP
+UMD TP53 (2017_R2) Collod-Be´ roud et al., 2003 https://p53.fr/tp53-database
+(Continued on next page )
+ll
+Article
+Cancer Cell 40, 301–317.e1–e12, March 14, 2022 e2
+
+=== PAGE 21 ===
+Continued
+REAGENT or RESOURCE SOURCE IDENTIFIER
+DbSNP Sherry et al., 2001 https://www.ncbi.nlm.nih.gov/snp/
+REACTOME database Jassal et al., 2020 https://reactome.org/
+GO Cellular Components Ashburner et al., 2000 ;
+Carbon et al., 2021
+http://geneontology.org/
+Gencode v31 Frankish et al., 2019 https://www.gencodegenes.org/human/release
+_31.html
+Human MitoCarta 2.0, 3.0 Calvo et al., 2016 ;
+Rath et al., 2021
+https://www.broadinstitute.org/mitocarta/
+mitocarta30-inventory-mammalian-mitochondrial-
+proteins-and-pathways
+Experimental models: Cell lines
+THP-1 DSMZ Cat#ACC16; RRID:CVCL_0006
+OCI-AML2 DSMZ Cat#ACC99; RRID:CVCL_1619
+OCI-AML3 DSMZ Cat#ACC582; RRID:CVCL_1844
+MOLM-13 DSMZ Cat#ACC554; RRID:CVCL_2119
+PL-21 DSMZ Cat#ACC536; RRID:CVCL_2161
+HL-60 DSMZ Cat#ACC3; RRID:CVCL_0002
+MV4-11 DSMZ Cat#ACC102; RRID:CVCL_0064
+SIG-M5 DSMZ Cat#ACC468; RRID:CVCL_1694
+ML-2 DSMZ Cat#ACC15; RRID:CVCL_1418
+NB4 DSMZ Cat#ACC207; RRID:CVCL_0005
+KG-1 DSMZ Cat#ACC14; RRID:CVCL_0374
+KG-1a DSMZ Cat#ACC421; RRID:CVCL_1824
+U-937 DSMZ Cat#ACC5; RRID:CVCL_0007
+Kasumi-1 DSMZ Cat#ACC220; RRID:CVCL_0589
+EOL-1 DSMZ Cat#ACC386; RRID:CVCL_0258
+OCI-AML5 DSMZ Cat#ACC247; RRID:CVCL_1620
+UT-7 DSMZ Cat#ACC137; RRID:CVCL_2233
+SET-2 DSMZ Cat#ACC608; RRID:CVCL_2187
+Mono-Mac6 DSMZ Cat#ACC124; RRID:CVCL_1426
+HEL DSMZ Cat#ACC11; RRID:CVCL_0001
+Software and algorithms
+MaxQuant (version 1.5.5.2) Cox and Mann, 2008 http://www.coxdocs.org/doku.php?id=maxquant:start
+MaxLFQ Cox et al., 2014 http://coxdocs.org/doku.php?id=maxquant:start
+Perseus (version 1.5.2.11) Tyanova et al., 2016a , 2016b http://www.coxdocs.org/doku.php?id=maxquant:start
+Spectronaut Pulsar (version 13.10.191212) Biognosys https://biognosys.com/new-spectronaut-pulsar-
+from-biognosys-enables-spectral-library-free-dia;
+Cat#Sw-3001
+R framework (version 4.0.2) R Core Team, 2020 https://www.r-project.org/
+ComplexHeatmap package Gu et al., 2016 http://www.bioconductor.org/packages/devel/bioc/
+html/ComplexHeatmap.html
+R package MOFA v1.6.1 Argelaguet et al., 2018 https://www.bioconductor.org/packages/release/
+bioc/html/MOFA.html
+R package pcgse v0.1. Frost et al., 2015 https://cran.r-project.org/web/packages/PCGSE/
+index.html
+R survival package v3.1-12 Therneau and
+Grambsch, 2000
+https://cran.r-project.org/web/packages/survival/
+index.html
+R survminer v0.4.8 package Kassambara et al., 2021 https://cran.r-project.org/web/packages/survminer/
+index.html
+limma R package (version 3.44.3) Ritchie et al., 2015 ; Phipson
+et al., 2016
+http://bioinf.wehi.edu.au/limma/
+(Continued on next page )
+ll
+Article
+e3 Cancer Cell 40, 301–317.e1–e12, March 14, 2022
+
+=== PAGE 22 ===
+RESOURCE AVAILABILITY
+Lead contact
+Further information and requests for resources and reagents should be directed to and will be fulﬁlled by the Lead Contact, Prof.
+Thomas Oellerich ( Thomas.oellerich@kgu.de).
+Materials availability
+This study did not generate new unique reagents
+Data and code availability
+Proteomic data sets that were generated during this project are accessible via the Proteomics Identiﬁcations Database (PRIDE)
+d AML cell lines proteome, accession number PRIDE: PXD022894
+d Discovery cohort proteome (177 AML patients), accession number PRIDE: PXD023201
+d Validation cohort proteome (75 patients), accession number PRIDE: PXD023090
+d CD34-positive progenitor cell proteome, accession number PRIDE: PXD028007
+Raw genomic data were uploaded to the European Genome-Phenome Archive (EGA) and are available under controlled access
+upon reasonable request.
+d Study accession ID EGA: EGAS00001005950
+d Whole transcriptome RNA sequencing data EGA: EGAD00001008484
+d Targeted myeloid panel DNA sequencing data EGA: EGAD00001008501 (DKFZ) and EGA: EGAD00001008485 (MLL)
+d Leukemic stem cells RNA sequencing data EGA: EGAD00001008488
+d Validation cohort targeted myeloid panel DNA sequencing data EGA: EGAD00001008506
+Publicly available data sets used for this project
+d The Cancer Genome Atlas (TCGA) LAML RNA sequencing data
+Continued
+REAGENT or RESOURCE SOURCE IDENTIFIER
+R package Dose-Response Curves (drc) v3.0-1 Ritz et al., 2015 https://cran.r-project.org/web/packages/drc/
+index.html
+STAR v2.6.1 Dobin and Gingeras, 2015 https://github.com/alexdobin/STAR/releases
+BioConductor v3.12 Huber et al., 2015 https://www.bioconductor.org/news/bioc_3_
+12_release/
+DESeq2 v1.28.1 Love et al. 2014 https://bioconductor.org/packages/release/bioc/
+html/DESeq2.html
+FastQC v0.11.9 Babraham Bioinformatics https://www.bioinformatics.babraham.ac.uk/projects/
+fastqc/
+Graphpad Prism (version 7.03) GraphPad https://www.graphpad.com/scientiﬁc-software/prism/
+CLC Genomics Workbench (version 12) Qiagen https://digitalinsights.qiagen.com/
+Xcalibur Software (version 3.0.63) ThermoFisher Scientiﬁc https://www.thermoﬁsher.com/de/de/home/industrial/
+mass-spectrometry/liquid-chromatography-mass-
+spectrometry-lc-ms/lc-ms-software/lc-ms-data-
+acquisition-software/xcalibur-data-acquisition-
+interpretation-software.html
+Pisces Variant Caller Illumina https://emea.illumina.com/products/by-type/
+informatics-products/basespace-sequence-hub/
+apps/pisces-variant-caller.html
+Pindel BaseSpace Labs Illumina https://emea.illumina.com/products/by-type/
+informatics-products/basespace-sequence-hub/
+apps/pindel.html
+Python 3.8.5 Python Software Foundation https://www.python.com
+xgBoost 1.3.0 Chen and Guestrin, 2016 https://github.com/dmlc/xgboost
+Msigdbr 7.2.1 Dolgalev, 2020 https://igordot.github.io/msigdbr/
+R package GSVA 1.36.3 H€anzelmann et al., 2013 https://www.bioconductor.org/packages/release/
+bioc/html/GSVA.html
+ll
+Article
+Cancer Cell 40, 301–317.e1–e12, March 14, 2022 e4
+
+=== PAGE 23 ===
+EXPERIMENTAL MODEL AND SUBJECT DETAILS
+Patient samples
+Bone marrow biopsies from AML patients were obtained and collected pre- and post-treatment. All patients gave informed consent
+according to the Declaration of Helsinki to participate in the collection of samples. The use of bone marrow aspirates was approved
+by the Ethics Committee of University Hospital Frankfurt (approval No. SHN-12-2016, amend 01 2021 and 02 2022) and the study
+alliance leukemia (SAL, approval No. EK98032010).
+See Table S5 ‘‘Study Participants’’ for details on the cohort.
+We obtained pre-therapeutic bone-marrow samples and clinical data from 252 AML patients aged from 18 to 79 years. Patients of
+the discovery cohort (n = 177) were admitted to the University Hospital Frankfurt between 2012 and 2019 and treated for newly diag-
+nosed acute myeloid leukemia with at least one cycle of intensive induction therapy (Ara-C (100 mg/m
+2) for 7 d and daunorubicin
+(60 mg/m2) for 3 d (‘‘7+3 regimen’’)). Bone marrow biopsies and aspirates were obtained according to the hospital’s standard pro-
+cedure. Mononuclear cells from pretherapeutic AML bone marrow were puriﬁed by Ficoll–Hypaque gradient centrifugation (Pancoll
+human, Pan Biotech) and cryopreserved at the institutional biobank (UCT Frankfurt, Germany). Patient samples with AML blast pu-
+rity >75% (as assessed by ﬂow cytometry, CD45
+dim/SSClow blast gate) after Ficoll puriﬁcation were included in this study. The median
+blast count after Ficoll enrichment was 84%. At the University Hospital Frankfurt patients are routinely advised to undergo a bone
+marrow biopsy at diagnosis, at day-15 of the induction therapy and after completion of induction therapy for response assessment.
+Eligible patients with day-15 blasts >5%, no complete remission after induction therapy, adverse risk cytogenetics and intermediate
+risk cytogenetics with matching donor undergo allogeneic stem cell transplantation. Remission criteria and cytogenetic risk groups
+were assessed according to the ELN guidelines ( Do¨ hner et al., 2017 ).
+Puriﬁed mononuclear cells (purity >75%) and clinical data from patients of the validation cohort (n = 75) were obtained from the
+biobank of the Study Alliance Leukemia (SAL, Dresden, Germany). Followed by a density gradient centrifugation step based on Bio-
+coll (Biochrom), isolated mononuclear cells were washed twice and resuspended in cryogenic medium. Patients included in this
+cohort were treated for newly diagnosed AML between 1997 and 2009 as explained above. All patients consented to the scientiﬁc
+analysis of their data and biomaterial that was obtained for diagnostic purposes. First complete remission (CR1) was deﬁned as bone
+marrow blast count < 5% and absence of circulating blasts and blasts with Auer rods 45 days after the last induction cycle with or
+without residual neutropenia (<1.0 3 10
+9/L [1000/mL]) or thrombocytopenia (<100 3 109/L [100 000/ mL]). Relapse-free survival (RFS)
+and remission duration were calculated only for patients that achieved complete remission (CR). Data availability is shown in
+Figure S1.
+Demographic and diagnostic variables were ascertained at the time of diagnosis by the University Hospital Frankfurt and additional
+trial centers of the SAL. The variables collected included: Age at diagnosis, gender, karyotype, cytogenetic risk, genetic risk accord-
+ing to the European LeukemiaNet (ELN) recommendations and AML type (AML:de novo AML, sAML: secondary AML, tAML: therapy-
+related AML for patients with prior chemotherapy). Peripheral blood counts included white blood cell (WBC) counts, platelet counts,
+hemoglobin levels (Hb) and bone marrow and peripheral blood blasts.
+Cell lines
+Human AML cell lines including THP-1 (DSMZ no. ACC16; FAB M6, sex male), OCI-AML2 (DSMZ No. ACC 99; FAB M4, sex male),
+OCI-AML3 (DSMZ No. ACC 582; FAB M4, sex male), Molm13 (DSMZ No. ACC 554; FAB M5a, sex male), PL-21 (DSMZ No. ACC 536;
+FAB M3, sex male), HL-60 (DSMZ No. ACC 3; FAB M2, sex female), MV4-11 (DSMZ No. ACC 102; FAB M5, sex male), SIG-M5 (DSMZ
+No. ACC 468; FAB M5a, sex male), ML2 (DSMZ No. ACC 15; FAB M4, sex male), NB4 (DSMZ No. ACC 207; FAB M3, sex female), KG1
+(DSMZ No. ACC 14; FAB not indicated, sex male), KG-1a (DSMZ No. ACC 421; FAB not indicated, sex male), U-937 (DSMZ No. ACC
+5, FAB not indicated, sex male), Kasumi-1 (DSMZ No. ACC 220, FAB M2, sex male), EOL-1 (DSMZ No. ACC 386, FAB not indicated,
+sex male), OCI-AML5 (DSMZ No. ACC 247, FAB M4, sex male) , UT-7 (DSMZ No. ACC 137, FAB M7, sex male), SET-2 (DSMZ No.
+ACC 608, FAB no indicated, sex female), MonoMac6 (DSMZ No. ACC 124; FAB M5, sex male) and HEL (DSMZ No. ACC 11; FAB M6,
+sex male) were obtained from DSMZ (Deutsche Sammlung von Mikroorganismen und Zellkulturen GmbH). THP-1, OCI-AML2, OCI-
+AML3, Molm13, PL-21, HL-60, MV4-11, SIG-M5, ML2, NB4, KG1, KG-1a, U-937, EOL-1, SET-2, MonoMac6 and HEL were cultured
+in RPMI 1640 (ThermoFisher, Cat. No. 11875093), supplemented with 20% FBS, 4 mM L-glutamine, 100 IU/ml penicillin and 100 mg/
+ml streptomycin. Kasumi-1 and OCI-AML5 were cultured in Advanced RPMI (ThermoFisher, Cat. No. 12633012) supplemented with
+5% FBS, 4 mM L-glutamine, 100 IU/ml penicillin and 100 mg/ml streptomycin. UT-7 were cultured in IMDM (ThermoFisher, Cat. No.
+12440061) supplemented with 10% FBS, 4 mM L-glutamine, 100 IU/ml penicillin, 100 mg/ml streptomycin and 5 ng/ml GM-CSF (Pe-
+brotech, Cat. No. 300-03). All cell lines were kept at 37
+/C14 C in a humidiﬁed 5% CO 2 incubator. Cells were routinely tested for myco-
+plasma contamination (LT07-710, Lonza) and authenticated by short-tandem-repeat proﬁling as reported ( Capes-Davis et al., 2013).
+Primary cells
+Patient-derived AML blasts were cultured ex vivo for Seahorse and toxicity assays ( Figures 6G and 6H). Cryovials were thawed and
+incubated in prewarmed IMDM with 20% FCS and 100 mg/ml DNAse I for 10 minutes. Cells were then washed twice with prewarmed
+IMDM, counted and viable cells was seeded according to the assay speciﬁcations. Cells were cultured in IMDM supplemented with
+20% FCS, 100 ng/ml recombinant human SCF (300-07), 100 ng/ml recombinant human FLT3-ligand (300-19), 20 ng/ml recombinant
+human IL3 (200-03) and 20 ng/ml recombinant human IL6 (200-06, all from Peprotech).
+ll
+Article
+e5 Cancer Cell 40, 301–317.e1–e12, March 14, 2022
+
+=== PAGE 24 ===
+METHOD DETAILS
+Proteomics
+Sample preparation for the discovery cohort
+Enriched AML blasts (5x10
+6 viable cells per sample) were directly lysed (without any prior ex vivo culture) in 1% SDC buffer (1% SDC,
+100mM Tris pH8.0, 10mM CAA, 40mM TCEP pH7.0), boiled at 95/C14 C for 5 minutes and cooled on ice for 20 mins, followed by 10 cycles
+of sonication for 10 minutes (Branson probe soniﬁer output 3-4, 50% duty cycle, 10x 30 sec) and ﬁnally heated again at 95 /C14 C for
+5 minutes. Notably, cell lysis using this buffer and immediate heating at 95 /C14 for 5 minutes achieves inactivation of all proteases in
+the sample, including neutral serine proteases as they are heat-labile proteases ( Leon et al., 2013 ). Furthermore, the presence of
+TCEP (protein disulﬁde bond reducing agent) and chloro-acetamide (protein thiol groups alkylation) leads to protein unfolding and
+irreversible enzyme inactivation. Protein concentration was estimated by BCA assay and 20 mg from each sample were digested
+with LysC (1:100) and Trypsin (1:100) overnight using a thermoshaker (1200 rpm at 37 /C14 C). To stop the digestion, 5x volume isopro-
+panol/1% TFA was added and vortexed vigorously. The peptides were desalted on SDB-RPS StageTips, washed once with isopro-
+panol/1%TFA and once with 0.2% TFA. The peptides were eluted with 60ml of elution buffer (80%, 1.25% NH4OH). The dried eluates
+were resuspended in MS loading buffer (3%ACN, 0.3% TFA) and stored at -20/C14 C until MS measurement. This procedure yielded 90%
+intact tryptic peptides which is in the range of previously published studies ( Jayavelu et al., 2020 ).
+Nano-ﬂow LC-MS/MS proteome measurements
+All the samples were analyzed on nanoﬂow HPLC coupled to a high-resolution mass spectrometer. Brieﬂy, peptides were loaded
+onto 50 cm reversed phase columns, packed in-house (75 mm inner diameter, ReproSil-Pur C18-AQ 1.9 mm resin Dr. Maisch
+GmbH). The column temperature was controlled at 60
+/C14 C using a homemade column oven. An Easy-nLC 1200 system was connected
+to the mass spectrometer (Q Exactive HF-X, Thermo Fisher Scientiﬁc) with a nano spray ion source, and binary buffer system, con-
+sisting of buffer A (0.1% formic acid) and buffer B (0.1% FA in 80% ACN), was utilized for low pH peptide separation at a ﬂow rate of
+300 nl/min. For individual measurements, 400ng of peptide material was loaded and eluted over 120 min for patient samples or
+140 min for cell lines. For a 120 min sample run, the gradient was stepwise increased from 5% to 30% buffer B over 105 min and
+stepped up to 60% over 5 min followed by wash in 95% over 10 min before re-equilibration in buffer A.
+Label-free LC-MS/MS data acquisition
+For experiments involving data-dependent data acquisition (DDA), the Thermo Xcalibur (3.0.63) software was used for the Q Exactive
+HF-X instrument. The Q Exactive HF-X was operated in Top15 mode with a full scan range of 300-1650 m/z at a resolution of
+R=60,000 at 200m/z. The automatic gain control (AGC) was set to 3e6 at a maximum injection time of 20 s. Precursor ion selection
+width was kept at 1.4 m/z and fragmentation was achieved by higher-energy collisional dissociation (HCD) (target 1e5 ions, maximum
+ﬁlling time 120ms, isolation window 1.6 m/z, and normalized collision energy 27%). Fragment ion scans were recorded at a resolution
+of 15,000, an AGC of 1e5 and a maximum ﬁll time of 60 ms. Dynamic exclusion was enabled and set to 30 s. Charge exclusion (unas-
+signed, 1,6, -8 & >8) was enabled.
+For experiments involving data-independent data acquisition (DIA), the Thermo Xcalibur (3.0.63) software was used for the Q Ex-
+active HF-X instrument. The Q Exactive HF-X was operated with scan range set to 350-1450 m/z at a resolution of 60,000. The AGC
+was set to 3e6 at a maximum injection time of 54 ms. HCD (NCD 27%) was used for precursor fragmentation and fragment ions were
+analyzed in 32 DIA windows at a resolution of 30,000, while the AGC was kept at 3e6.
+Super-SILAC-based LC-MS/MS
+Primary AML samples of the validation cohort were washed twice with PBS followed by cell number counting. One million cells were
+lysed in 30 ml of NP-40 buffer (50 mM TRIS-HCl, pH 7.5, 150 mM NaCl, 0.5% NP-40, 5 mM NaF, 1 mM Na
+3VO4, protease inhibitor
+cocktail) and protein concentration was determined using a BCA assay. Subsequently, 40mg of protein from each sample were mixed
+with 40 mg of protein from a SILAC reference standard. The SILAC standard consisted of equal protein amounts from 3 different AML
+cell lines (KG1, NB4, MV4-11), which had been subjected to SILAC with 13C6
+15N4 L-arginine and 13C6
+15N2 L-lysine before protein
+extraction with NP-40 buffer. The mixed sample was incubated with LDS sample buffer and reducing agent (NuPAGE, Thermo Fisher
+Scientiﬁc) according to the instructions of the manufacturer and subjected to polyacrylamide gel electrophoresis. The separated pro-
+teins were stained with Coomassie Brilliant Blue and the whole gel lane was excised as 23 individual bands, followed by in-gel protein
+digestion with trypsin.
+The peptide mixtures were analyzed on a Q Exactive Orbitrap mass spectrometer (Thermo Fisher Scientifc) coupled to an EASY-
+nLC 1200 HPLC system (Thermo Fisher Scientiﬁc) via a nano-ESI source (Nanospray Flex, Thermo Fisher Scientiﬁc). The peptides
+were ﬁrst trapped on a precolumn and then separated on an analytical column (ReproSil-Pur 120 C18-AQ, 3 ; Dr. Maisch GmbH; 200
+x 0.075 mm; self-packed) with a 90 min linear gradient of 2-40% solvent B (80% ACN, 0.08% FA) versus solvent A (0.1% FA). Eluting
+peptides were analyzed by data-dependent acquisition using a top 15 MS/MS method with a survey scan resolution setting of 70,000
+FWHM and an MS/MS resolution setting of 17,500 FWHM at m/z 200, respectively. The 15 most abundant ions within the m/z 350-
+1600 range were selected for HCD with an NCE setting of 28% and an isolation width of m/z 2.0, excluding singly charged ions and
+charge states >4. AGC target values and maximum ion injection times for MS and MS/MS were set to 1x10
+6 in 60 ms and 2x10 5 in
+60 ms, respectively. Selected precursor mass-to-charge ratio values were dynamically excluded from fragmentation for 15 s.
+DDA data analysis
+MS raw ﬁles were processed in MaxQuant ( Tyanova et al., 2016a ) (version 1.5.5.2) open software environment utilizing Andromeda
+search engine against the human UniProt reference proteome database (version 2014 containing 88993 entries) including variable
+ll
+Article
+Cancer Cell 40, 301–317.e1–e12, March 14, 2022 e6
+
+=== PAGE 25 ===
+modiﬁcations oxidation & acetylation at N-terminus and Carbamidomethyl cysteine as ﬁxed modiﬁcation. Enzyme digestion spec-
+iﬁcity was set to Trypsin and maximum two missed cleavages were allowed. Parent peptide mass tolerance and fragment peptide
+mass tolerance up to 4.5-20ppm were allowed. A cut-off 1% FRD was applied ﬁrst at the peptide level and second at the protein level.
+A minimum of 7 amino acids was required for peptide identiﬁcation. Each Super-SILAC-labeled AML sample was measured in 23
+fractions resulting in 23 raw ﬁles and these were combined for each individual patient sample. When sequence spectra were absent
+in speciﬁc samples, peptide identiﬁcation and quantiﬁcation in the remaining samples was facilitated through enabling the ‘match
+between runs’ option in MaxQuant. If proteins could not be distinguished on the basis of unique peptides, they were merged by Max-
+Quant into one protein group. For the relative quantiﬁcation of SILAC pairs the minimum ratio count in MaxQuant was set to 1 as
+default setting. Label-free protein quantiﬁcation was performed using the MaxLFQ ( Cox et al., 2014 ) algorithm and ‘match-be-
+tween-runs’ was enabled. For stringent ﬁltering a minimum peptide ratio count of 2 and at least 1 razor peptide for protein identiﬁ-
+cation were enabled. Further protein groups identiﬁed as common contaminants, reverse hits and site-modiﬁcations were
+ﬁltered out.
+DIA data analysis
+DIA raw ﬁles were analyzed using Spectronaut Pulsar (Biognosys, Cat. No. Sw-3001, version 13.10.191212) using the default settings
+for targeted DIA analysis. A project-speciﬁc spectral library from cell lines encompassing 170,667 precursors, corresponding to 8198
+protein groups or patient samples encompassing 65,914 precursors, corresponding to 6551 protein groups was generated utilizing
+pulser against the human Uniprot reference proteome database (version August 2018, containing 21,039 entries) and used. Data
+export was ﬁltered by ‘No Decoy’ and ‘Quantiﬁcation Data Filtering’ for peptide and protein quantiﬁcations.
+Proteome data imputation
+We performed the majority of bioinformatic analyses on unimputed data – this includes clustering, PCA analyses, correlation analyses
+and MOFA. For PCA and MOFA probabilistic implementations were used. Where imputed data is required, the expression data was
+ﬁrst ﬁltered to 80% valid values. We then performed data imputation using the in house open source Perseus environment
+(version1.5.2.11) ( Tyanova et al., 2016b ) with default parameters (Gaussian imputation with parameters width=0.5 and down-
+shift=1.5) - an approach that is widely used for proteomics data imputation. In brief, Perseus uses a normal distribution to model sig-
+nals for low abundant proteins under the assumption that the low signals are due to the detection limit of the MS measurement
+(missing not at random, MNAR). A transformed normal distribution with mean and standard deviation estimated from the samples
+from the dataset is used to represent MNAR values.
+Genomics
+mRNA extraction and whole transcriptome sequencing
+For transcriptome analysis the TruSeq Total Stranded RNA kit was used, starting with 250ng of total RNA, to generate RNA libraries
+following the manufacturer’s recommendations (Illumina, San Diego, CA, USA). 100bp paired-end reads were sequenced on the No-
+vaSeq 6000 (Illumina) with a median of 57 mio. reads per sample.
+RNA data analysis
+Data quality control was performed with FastQC v0.11.9. Reads were aligned to the human reference genome (Ensembl GRCh38
+release 82) using STAR v2.6.1. Gene count tables were generated while mapping, using Gencode v31 annotations. All downstream
+analyses were carried out using R v4.0 and BioConductor v3.12 ( Huber et al., 2015 ; R Core Team, 2020 ). Size-factor based normal-
+ization was performed using DESeq2 v1.28.1( Love et al., 2014 ).
+mRNA extraction and transcriptome sequencing of LSC subpopulations
+Flow cytometry
+For RNAseq experiments primary samples were FACS sorted using BD FACS Aria Fusion (BD Biosciences). Fluorescence conju-
+gated antibodies targeting human CD3, CD20 (Biolegend) and CD235a (BD Biosciences) were used for lineage positive cells exclu-
+sion. Antibodies targeting human CD45, CD38, CD34 (BD Biosciences), GPR56 (Biolegend) were used together with simultaneous
+staining of all NKG2D ligands using a recombinant biotinylated NKG2D-Fc chimera as described in (Paczulla et al., 2019), to enrich for
+stem cells. Detailed gating strategy will be described in Donato, Correia, Andresen and Trumpp et al., (manuscript in preparation).
+7-AAD (BD Biosciences) was used for dead cell exclusion.
+RNA extraction
+Between 1x10
+3 to 50x103 cells from each subpopulation were directly sorted into RNA lysis buffer (Arcturus PicoPure RNA Isolation
+Kit, Life Technologies, Invitrogen) and RNA was isolated according to the instructions.
+RNAseq library preparation
+cDNA was generated as in ( Picelli et al., 2014 ) with minor changes. Brieﬂy, cDNA was produced using SMARTScribe (Takara) and
+ampliﬁed using KAPA Mix (Roche). Ampliﬁed DNA was sonicated using Covaris E220 and libraries were generated using NEBNext
+Ultra II DNA Library Prep Kit for Illumina (New England Biolabs). Libraries were sequenced pair-end with read length of 75 bp using a
+NextSeq550 High Output (Illumina).
+Targeted DNA panel sequencing
+Targeted DNA panel sequencing was performed at the Genomics core facility, DKTK/DKFZ, Frankfurt, Germany, the Laboratory for
+Molecular Hematology at the University Hospital Carl Gustav Carus, Dresden, Germany and at MLL Dx GmbH, Munich, Germany.
+ll
+Article
+e7 Cancer Cell 40, 301–317.e1–e12, March 14, 2022
+
+=== PAGE 26 ===
+Workﬂow at MLL laboratory, Munich, Germany
+Targeted sequencing was performed using the Nextera DNA Flex library preparation kit, starting with 100ng of genomic DNA
+(Illumina, San Diego, CA, USA). The target regions were enriched by a custom xGen Lockdown panel using a hybridization capture
+workﬂow (IDT Integrated DNA Technologies, Coralville, IA, USA). All libraries were sequenced with 100bp paired-end reads on a No-
+vaSeq6000 (Illumina) with a mean coverage of 3206x. Somatic variant calling was performed with Pisces and a sensitivity cut off of
+2%. Large deletions and medium-sized insertions, as they are for example found in CALR and FLT3, were called with Pindel. Variant
+annotation considered the publicly available data bases Cosmic (v91), ClinVar (2020-03), gnomAd (non-cancer, v2.1.1), dbNSFP
+(v3.5) and UMD TP53 (2017_R2). Variants that are described as somatic, protein truncating or affecting splice sites were considered
+as mutations while variants with no or discrepant data base information were considered as variant of uncertain signiﬁcance.
+Workﬂow at DKFZ genomics core Facility, Heidelberg/Frankfurt, Frankfurt, Germany
+Libraries were prepared from 40 ng DNA using the QIASeq Human Myeloid Neoplasms Panel (Qiagen) according to the manufac-
+turer’s protocol. Samples were tagged with the QIAseq 96-Unique Dual Index Set A for Illumina platforms (Qiagen) to yield unique
+combinations of i5 and i7 barcodes for each sample. Sample fragment size distribution and concentration was estimated using
+the Agilent High Sensitivity DNA kit on a 2100 Bioanalyzer (Agilent). Samples were pooled in an equimolar fashion, denatured,
+and diluted to 1.5 pM according to Illumina’s recommendations. The diluted library was sequenced on a NextSeq 500 benchtop
+sequencer (Illumina) using NextSeq High Output cartridges. Demultiplexing was performed using the BaseSpace cloud platform
+(Illumina).
+Workﬂow at the Laboratory for Molecular Hematology, University Hospital Carl Gustav Carus, Dresden, Germany
+Proﬁling of co-mutations was done by targeted resequencing using the TruSight Myeloid assay (Illumina, Chesterford, UK) covering
+54 genes recurrently mutated in AML: BCOR, BCORL1, CDKN2A, CEBPA, CUX1, DNMT3A, ETV6, EZH2, IKZF1, KDM6A, PHF6,
+RAD21, RUNX1, STAG2, ZRSR2, ABL1, ASXL1, ATRX, BRAF, CALR, CBL, CBLB, CBLC, CDKN2A, CSF3R, FBXW7, FLT3,
+GATA1, GATA2, GNAS, HRAS, IDH1, IDH2, JAK2, JAK3, KIT, KRAS, MLL, MPL, MYD88, NOTCH1, NPM1,
+NRAS, PDGFRA,
+PTEN, PTPN11, SETBP1, SF3B1, SMC1A, SMC3, SRSF2, TET2, TP53, U2AF1 and WT1 . For each reaction, 50 ng of genomic
+DNA was used. Library preparation was done as recommended by the manufacturer (TruSight Myeloid Sequencing Panel Reference
+Guide 15054779 v02, Illumina). Samples were sequenced paired-end (150 bp PE) on NextSeq- (Illumina) or (300 bp PE) MiSeq-NGS
+platforms, with a median coverage of 3076 reads (range 824–30565). Sequence data alignment of demultiplexed FastQ ﬁles, variant
+calling and ﬁltering was done using the Sequence Pilot software package (JSI medical systems GmbH, Ettenheim, Germany) with
+default settings and a 5% variant allele frequency (VAF) mutation calling cut-off. Human genome build HG19 was used as reference
+genome for mapping algorithms.
+Cytogenetics
+Karyotypes were ascertained in accordance with the International System for Human Cytogenetic Nomenclature from diagnostic
+assessment.
+Mutation data analysis
+Raw reads (FASTQ) ﬁles were imported into the CLC Genomics Workbench (version 12, Qiagen) and analyzed using a modiﬁed
+Myeloid Neoplasms Panel (DHS-003Z) workﬂow. In brief, the raw reads were mapped to the hg19 draft of the human genome
+and duplicate reads were merged based on the similarity of the incorporated unique molecular identiﬁers (UMIs), which allowed
+for accurate identiﬁcation of variants at low allele frequencies. Variants were called using the proprietary variant caller included in
+the CLC Genomics Workbench. Called variants were annotated (dbSNP, COSMIC, ClinVar, and gnomAD). All variants appearing
+in more than 50% of the analyzed samples were considered as technical artefacts and ﬁltered out. Additionally, variants with a mutant
+allele frequency below 5% or a population frequency about 0.1% were remove from the dataset. Variants previously reported in
+COSMIC as somatic and variants annotated as protein truncating, frame shift or affecting a splice site were considered as clinically
+relevant.
+In vitro assays
+Cell viability assay
+The viability of AML cell lines that were treated with various drug concentrations was determined by the 3-(4,5-dimethylthiazol-2-yl)-
+2,5-diphenyltetrazolium bromide (MTT) dye reduction assay after 96 h of incubation, as described previously. IC
+50 values were deter-
+mined using the R package ‘‘drc’’ v3.0-1 ( Ritz et al., 2015 ). For venetoclax, a starting concentration of 10 mM and a 1:4 dilution was
+used. For venetoclax + azacitidine, a starting concentration of 1 mM azacitidine and 1 mM venetoclax was used with a 1:4 dilution for
+venetoclax. For mubritinib, a starting concentration of 40 mM was used with a 1:4 dilution. For rotenone, a starting concentration of
+2.5 mM was used with a 1:4 dilution. For TTFA, a starting concentration of 500 mM was used with a 1:4 dilution. For antimycin A, a
+starting concentration of 10 mM was used with a 1:4 dilution.
+Immunohistochemistry
+Immunohistochemical stainings were performed as previously described ( Hartmann et al., 2011 ). In brief, slides were deparafﬁnized
+and after heat induced antigen retrieval at pH9, slides were stained with the anti-Ki67 antibody (clone MIB-1, Agilent-DAKO) on an
+ll
+Article
+Cancer Cell 40, 301–317.e1–e12, March 14, 2022 e8
+
+=== PAGE 27 ===
+Autostainer (Agilent-DAKO). The Envision-Flex Kit (Agilent-DAKO) was used for detection. Slides were assessed for the number of
+positively stained AML blasts by an experienced hematopathologist who was blinded to the clinical history of the patients and their
+therapeutic response.
+Quantiﬁcation of mitochondrial mass
+Both AML cell lines in suspension culture and primary patient samples were analyzed. For patient samples, cryovials were thawed
+and incubated in prewarmed IMDM with 20% FCS and 100 mg/ml DNAse I for 10 minutes. Cells were then washed twice with pre-
+warmed IMDM and 0.5-1x10
+6 were seeded in 24 well plates. AML cell lines kept in suspension culture were washed twice in PBS and
+0.5-1x106 cells were seeded in 24 well plates. Samples were stained with MitoTracker TM green (50 nM) for 30 minutes according to
+manufacturers’ protocol. Cells were washed once in prewarmed PBS (cell lines) or IMDM (patient samples) and resuspended in FCS-
+supplemented PBS containing human FcR-blocking reagent and ﬂuorescence conjugated antibodies targeting human CD45. Cells
+were stained for 15 minutes in the dark. Cells were washed with prewarmed FCS-supplemented PBS and analyzed via ﬂow cytom-
+etry. Data acquisition was done in BD Diva (v8.0.1), data analysis was done in FlowJo (v10.7.0) and R (v. 4.1.2). Myeloblasts were
+identiﬁed in the SSC
+low/CD45dim compartment.
+Seahorse analysis
+25.000 AML cells (cell lines or patient samples) were seeded on Seahorse 96-well cell culture plates in RPMI (+P/S, +L-Glut, +20%
+FCS) and the oxygen consumption rate (OCR) was measured using a Seahorse 96 extracellular ﬂux analyzer (Agilent, Waldborn, Ger-
+many). To analyze the dependency of mitochondrial respiration on complex I, 500 nM rotenone (Cayman Chemicals, Michigan, US)
+was injected after measuring basal respiration. To calculate the complex I dependency, the basal respiration was set to 100%. After-
+wards the difference between basal OCR and OCR after Rotenone was calculated. Similarly, complex V dependency was calculated
+as percent of base OCR after injection of 2.5 mM oligomycin and spare respiratory capacity as percentage of base OCR after injection
+of 3 mM FCCP. Effects of venetoclax on mitochondrial respiration was performed by incubating AML cell lines for 24 h with 1 mM ven-
+etoclax and measuring respiration of 25.000 cells. For venetoclax incubation, cells were cultured in cytokine-supplemented media.
+Patient myeloblast ex vivo toxicity assay
+Cryovials were thawed and incubated in prewarmed IMDM with 20% FCS and 100 mg/ml DNAse I for 10 minutes. Cells were then
+washed twice with prewarmed IMDM and 1.5-2x10
+6 cells were seeded on 48 well plates. Cells were treated with either 100 nM ven-
+etoclax or DMSO (untreated control) for 24 hours. Cells were then harvested, washed twice with FCS-supplemented PBS and resus-
+pended in FCS-supplemented PBS for staining. After preincubation with human FcR-blocking reagent, ﬂuorescence conjugated an-
+tibodies targeting human CD45 and CD33 were added and cells were stained for 15 minutes in the dark. Cells were washed twice and
+resuspended in 1x Annexin binding buffer. Cells were stained with Annexin V-FITC for 15 minutes in the dark. Cells were washed with
+and resuspended in 1x Annexin binding buffer. Prior to analysis, 7AAD was added to each sample. A BD LSRFortessa Cell Analyzer
+was used for ﬂow cytometry. Data acquisition was done in BD Diva (v8.0.1), data analysis was done in FlowJo (v10.7.0) and R
+(v. 4.1.2). Myeloblasts were identiﬁed in the SSC
+low/CD45dim/CD33+ compartment. Live cells were identiﬁed in the Annexin
+V-/7AAD- quadrant and the fraction of live cells normalized to the untreated DMSO control is reported.
+CRISPR-Cas9 screening
+The analysis was performed on the 21Q2 version of the CRISPR-Cas9 gene effect level data for 859 cancer cell lines including 23
+AML, processed on the Avana library ( Doench et al., 2016 ; Sanjana et al., 2014 ) with the CERES algorithm ( Meyers et al., 2017 ).
+The Avana library contains 73,372 guides for 18,119 genes, with an average of 4 guides per gene. Out of the 23 AML cell lines avail-
+able in the CRISPR (Avana) 21Q2 data, ten cell lines were experimentally annotated in this study for the ‘‘Mito’’ status: six cell lines as
+‘‘Mito-high’’ (EOL1, HEL9217, MOLM13, MV411, OCIAML2, OCIAML3) and four cell lines as ‘‘Mito-low’’ (KASUMI1, NB4, THP1,
+U937). The CRISPR (Avana) dependency data are publicly available at the DepMap portal ( https://depmap.org/portal/download/).
+Initially, cancer cell lines were transduced with Cas9 using a lentiviral system. Cell lines that met criteria, including acceptable Cas9
+activity measuring ability to knockout transduced GFP, appropriate growth properties and other parameters, were then screened
+with the Avana library. A pool of guides was transduced into a population of cells. The cells were cultured for 21 days in vitro, and
+at the end of the assay, barcodes for each guide were sequenced for each cell line in replicate. The sgRNA read count data were
+deconvoluted from sequence reads by using the PoolQ tool available from the Genetic Perturbation Platform at the Broad Institute
+https://portals.broadinstitute.org/gpp/public/software/poolq.
+Several quality control pre-processing steps were performed to remove samples with poor replicate reproducibility, as well as
+guides that have low representation in the initial plasmid pool, as described in ( Dempster et al., 2019 ).
+The raw readcounts were summed up by replicate and guide and the log2-fold-change from pDNA counts for each replicate was
+computed. The sgRNAs with suspected off-target activity and the guides with pDNA counts less than one millionth of the pDNA pool
+were removed. The replicates that failed ﬁngerprinting and the replicates with less than 15 million reads were removed and then the
+replicate read counts were scaled to 1 million total reads per replicate. The replicates with the null-normalized mean difference
+(NNMD) greater than -1.0 were ﬁltered out. The replicates that did not have a Pearson coefﬁcient > 0.61 with at least one other repli-
+cate for the line when looking at genes with the highest variance (top 3%) in gene effect across cell lines were removed. Then NNMD
+was computed again for each cell line after averaging remaining replicates, and the cell lines with NNMD > -1.0 were ﬁltered out.
+For quality control and normalization, exogenously deﬁned nonessential genes ( Hart et al., 2014 ) were used as negative controls
+and common essential genes ( Blomen et al., 2015 ; Hart et al., 2015 ) were used as positive controls.
+The gene level dependency scores were inferred by running the computational tool CERES ( Meyers et al., 2017 ). CERES was
+developed to computationally correct the copy-number effect and to infer true underlying effect of gene knockout as described in
+ll
+Article
+e9 Cancer Cell 40, 301–317.e1–e12, March 14, 2022
+
+=== PAGE 28 ===
+(Meyers et al., 2017 ). The CERES algorithm models the observed normalized log-fold change for each sgRNA and cell line as the
+linear combination of gene-knockout and copy-number effects with coefﬁcients giving the guide activities. Copy-number effects
+are ﬁt with a linear piece-wise model in each cell line. Once all parameters have been ﬁt, the inferred gene scores and guide activity
+scores are extracted and reported.
+The CERES gene dependency data was further scaled to the -1 value of the median of common essential genes in each cell line,
+and then transformed into z-scores so each gene had mean 0 and variance 1. Next the ﬁrst ﬁve principal components of the resulting
+data were removed, the prior means of genes were restored, and the data were scaled again so the median of common essentials in
+each cell lines was -1.
+The pan-dependent genes were identiﬁed as those genes for whom 90% of cell lines rank the gene above a dependency cutoff
+determined from the central minimum in a histogram of gene ranks in their 90th percentile least dependent line. For each CERES
+gene score, the probability that the score represents a true dependency or not was inferred based on the expectation-maximization
+algorithm.
+The differential dependency gene level scores for the Mito-high vs. Mito low-cell lines were quantiﬁed based on the Empirical
+Bayes (eBayes) statistics available from the limma package ( Phipson et al., 2016 )(Bioconductor v3.12 repository) with the signiﬁ-
+cance cutoffs: abs(size effect) R 0.3, P-value % 0.05, adjusted P-value % 0.10.
+Gene set enrichment analysis (GSEA) for AML Mito dependencies
+The GSEA v4.1.0 software ( Subramanian et al., 2005 ) was utilized to identify the Gene Ontology gene sets that have a signiﬁcant
+overlap with the genes showing a differential dependency for the Mito-high vs. Mito-low AML cell lines in the CRISPR (Avana)
+21Q2 dependency data. GSEA was performed across the collection of more than 7,300 GO BP gene sets available in the MSigDB
+v7.2 (Liberzon et al., 2011 , 2015) database.
+QUANTIFICATION AND STATISTICAL ANALYSIS
+Clustering and proteomic cluster signature
+Clustering of patients based on the proteome was performed by computing the pairwise Euclidean distance between patients. To
+avoid biases due to imputation strategies, we performed a pairwise deletion of missing observations when computing dissimilarities.
+Proteomic patient subgroups were identiﬁed by hierarchically clustering patients using complete linkage. Clusters were then char-
+acterized by performing a comparative pathway enrichment based on signiﬁcantly upregulated proteins. To this end, we computed
+differentially regulated proteins between each cluster and the remaining patients using an empirical Bayesian approach, regularizing
+the protein-wise residual variances towards a common value ( Phipson et al., 2016; Ritchie et al., 2015; Smyth, 2004). This differential
+expression analysis was implemented using the eBayes method in the limma R package (version 3.44.3) and we ﬁltered for upregu-
+lated proteins (i.e. proteins with a positive fold change) at an FDR of 5%. We then jointly characterized the individual clusters in a
+comparative analysis by proﬁling the top ﬁve signiﬁcant terms (FDR<5%) enriched in the set of differentially upregulated proteins
+(Yu et al., 2012 ). To generate a more in-depth proﬁling of each cluster, we also performed a combined gene set enrichment analysis
+(GSEA) and gene set variation analysis (GSVA). First, a GSEA was performed based on the empirical Bayes moderated t-statistics
+computed with eBayes and for each cluster the top ﬁve signiﬁcantly up-regulated and top ﬁve signiﬁcantly down-regulated terms
+(FDR<0.05) were retrieved. After GSEA analysis, we performed a post-hoc pathway redundancy analysis and ﬁrst ranked enriched
+pathways by effect size. We then iteratively assessed whether a pathway had signiﬁcant overlap with a pathway that had a larger
+effect size (i.e. whether it was redundant; signiﬁcance via Fisher Test, FDR correction for multiple testing); we removed redundant
+pathways if normalized enrichment scores between the redundant pathway and its superseding pathway were consistent and broad-
+cast superseding pathways down the ranked list, again ensuring consistency in normalized enrichment scores.
+This set of signiﬁcantly enriched non-redundant pathways was then used to generate a pathway-by-patient representation of the
+data in form of gene set variation scores using GSVA. To derive a proteomic cluster signature, we computed the up- and down-regu-
+lation of signiﬁcantly variable pathways (FDR<5%, Kruskall-Wallis test). This up- and down-regulation was computed in from of a
+mean shift relative to the entire cohort using multiple regression analysis with GSVA scores as responses and one-hot-encoded clus-
+ter memberships as regressor.
+All pathway analyses were based on performed based on Gene Ontology annotations (C5, retrieved using msigdbr ( Liberzon et al.,
+2015)). Heatmaps were generated using the ‘‘ComplexHeatmap’’ package v2.4.3. ( Gu et al., 2016 ).
+Multi-omics data integration analysis and PCA
+We ﬁrst assessed associations between transcriptome and proteome via a correlation analysis. To this end, we computed Spearman
+rank correlation across patients for 5,702 gene-protein that were proﬁled in the proteome as well as the transcriptome. P-values were
+adjusted for multiple hypothesis testing using Benjamini-Hochberg and visualized with correlation coefﬁcients in a volcano plot. To iden-
+tify pathways enriched in gene-protein pairs with a high correlation, a GSEA was performed on the absolute correlation coefﬁcient.
+We ran a multi-omics factor analysis (MOFA) to jointly decompose variation in the proteome, transcriptome, cytogenetic data as
+well as mutation data. We refer to each data-layer as a view. MOFA is a group-factor-analysis-based statistical model that generates
+a joint representation of all data views via a weighted sum of latent factors. Latent factors are shared across data layers and each
+latent factor has a data-layer-speciﬁc set of weights. Let Y
+1,..,YM be data matrices of dimensions N 3 Dm representing M data views
+ll
+Article
+Cancer Cell 40, 301–317.e1–e12, March 14, 2022 e10
+
+=== PAGE 29 ===
+and where N is the number of patients and Dm the number of features (e.g proteins or genes) in data view m. MOFA then decomposes
+these matrices as a weighted sum:
+Ym = ZWmT + εm m = 1; .; M: (Equation 1)
+Z represents the factor matrix, shared among all data views and Wm denote the data-view speciﬁc weight matrices. εm is the view-
+speciﬁc residual noise term, with its form depending on the data-type. Factors, weights and noise parameters are inferred using
+approximate Bayesian inference ( Argelaguet et al., 2018 ).
+Since MOFA is able to account for missing values in the modelling process, we used the unimputed protein expression data as
+model input for the proteome view. The mRNA view consisted of the log-transfromed, DESeq2 size-factor normalized expression
+of the 10,000 most variable genes (sorted by variance). The mutation view contained a total of 45 mutations ( Figure S3) and the cy-
+togenetic view a total of 7 features, namely RUNX1-RUNX1T1, inv(16), CBF, KMT2A translocation, BCR/ABL, del(5) and inv(3). We
+performed a one-hot-encoding of mutations and cytogenetic features and modelled both views with a Bernoulli noise model. Pro-
+teome view and mRNA view were modelled using a Gaussian noise model. More speciﬁcally, for the Gaussian noise model,
+MOFA assumes i.i.d. heteroscedastic residuals for the m-th data view and d-th feature, i.e. ε
+m
+d /C24 Nð0; 1 =tm
+d Þ ; with Gamma prior
+on the precision parameters tm
+d . MOFA models binary data using a Bernoulli likelihood for binary observations ym
+nd for the n-th patient,
+d-th feature and m-th view. We ﬁtted 10 MOFA models using the R package MOFA v1.6.1 with different initializations until conver-
+gence and selected the model with the best evidence lower bound (measuring model ﬁt). For all hyperparameters, standard values as
+implemented in the MOFA package were used.
+For downstream analysis we directly inspected factors (via beeswarm plots) and factor weights. In addition, we performed pathway
+analyses using a two-stage competitive test based on factor weights as implemented in the R package pcgse v0.1 (Frost et al., 2015).
+We visualized factor-speciﬁc pathways by computing patient-wise normalized enrichment scores via a weighted sum of genes an-
+notated to a pathway.
+We assessed associations between genetic classes and all proteomic classes using an exact Fisher test for all mutations and cy-
+togenetic features described above. In addition, we quantiﬁed association to the chromatin/splicing class identiﬁed by Papaemma-
+nuil et al. as well as to ELN risk (Papaemmanuil et al., 2016). We corrected for multiple testing using the Benjamini & Hochberg method
+and performed post-hoc Fisher tests for signiﬁcant overall associations at an FDR of 5%.
+We performed PCA on the unimputed proteome using the R package pcaMethods 1.82.0 via the ppca function; for RNA-seq data
+we used the prcomp function (R package stats 4.0.4). We performed pathway analyses of the loadings using a two-stage competitive
+test based on PC loadings as implemented in the R package pcgse v0.1 ( Frost et al., 2015 ).
+Statistical analysis of the proteome data from CD34-positive progenitor cells
+To facilitate the integration and direct comparison with the AML samples, we ﬁrst modelled the batch effect that is inherent to DIA. To
+this end, we captured technical variation via a surrogate variable based on a principal component analysis (as described in ( Buettner
+et al., 2015) and (Leek and Storey, 2007)) and subsequently generated an integrated dataset by regressing out the batch effect using
+the R package limma (version 3.44.3). We visualized the integrated dataset using a probabilistic PCA ( Figure S2E). To quantify inter-
+sample variability, for both the CD34
++ samples and the AML samples, we ﬁrst performed a single-sample GSVA. Next, to identify
+pathways that are differentially regulated between both groups, we used an empirical Bayesian approach, regularizing the
+pathway-wise residual variances towards a common value with the eBayes method in the limma R package. After ﬁltering the differ-
+entially regulated pathways using a redundancy analysis as described above, we visualized the single-sample GSVA scores of the
+top 10 signiﬁcant pathways (ﬁltered by FDR) in a heatmap.
+Survival analysis
+Overall survival was measured from the date of diagnosis to the date of last follow-up or death. Kaplan-Meier univariate survival anal-
+ysis was performed using the ‘‘survival’’ package v3.1-12 with R v4.0.2 as previously described (Therneau and Grambsch, 2000). For
+the Cox proportional hazard regression model, the same package was used after testing for the proportional hazard assumption. The
+‘‘survminer’’ v0.4.8 package was used for visualization of the Kaplan-Meier and Cox proportional hazard models.
+Transcription factor plot
+A list of human transcription factors with DBD annotation was retrieved from http://humantfs.ccbr.utoronto.ca/download.php
+(Lambert et al., 2018 ).
+Kinase plot
+A list of human kinases was retrieved from the human kinome project at https://kinase.com/human/kinome (Manning et al., 2002 ).
+MitoCarta 3.0 heatmap
+Version 3.0 of the human MitoCarta was retrieved from https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-
+mammalian-mitochondrial-proteins-and-pathways. Gene-set variation analysis was used to transform the p-protein by n-sample
+log2 intensity matrix into a g-geneset by n-sample pathway enrichment matrix. Method = ‘‘gsva’’ with a gaussian kernel was used.
+ll
+Article
+e11 Cancer Cell 40, 301–317.e1–e12, March 14, 2022
+
+=== PAGE 30 ===
+Machine learning-based patient classiﬁcation
+We derived a predictive model classifying patients into Mito or Non-Mito using supervised machine learning. To this end, a binary
+classiﬁer was trained based on the proteome of the discovery cohort. In order to generate a classiﬁer that is robust to technical biases
+in the generation of proteomic expression data and can generalize across patient cohorts, we normalized the protein expression data
+of the discovery cohort using a global min-max normalization. We trained an ensemble of gradient boosted decision trees (xgboost
+v1.2.0) as interpretable classiﬁer with high predictive power. In order to derive a small proteomic signature, we performed a nested
+10-fold cross-validation with recursive feature selection in steps of 10 features, optimizing the f1-score of the inner folds of the nested
+cross-validation. The ﬁnal signature consisted of 31 proteins that were selected in at least 3 out of 10 outer folds. We applied the
+classiﬁer to the validation cohort, where 28 of the 31 proteins were quantiﬁed with 1 protein (O75694) having a feature contribution
+of 0 in the validation cohort. Min-max normalization was performed based on the proteins in the signature only and classiﬁer perfor-
+mance was evaluated using receiver-operator characteristics and precision-recall analysis.
+To explain predictions, we computed the contribution of each protein in the signature towards a classiﬁcation by following the de-
+cision paths in all trees of the ensemble and computing the output scores in the leaves of each tree as well as expected scores of the
+leaves’ parent nodes; the contribution of a protein was then quantiﬁed as how much the expected score changes from parent to child
+using the eli5 v0.10.1 python package.
+AML cell line classiﬁcation
+To identify Mito-high AML cell lines, the unimputed proteome of 25 acute leukemia cell lines measured in triplicates was ﬁltered based
+on the REACTOME term R-HSA-611105 which includes 101 gene members (R package ReactomeDb, SOURCEDATE: 2019-10-24).
+Of those, 45 proteins were quantiﬁed in all cell lines. Hierarchical clustering based on Euclidean distance and complete linkage was
+used to split between Mito-high (n = 14) and -low (n = 11) acute leukemia cell lines.
+Data visualization
+Plots were generated using the ggplot2 (v3.3.5) package. Boxplots are deﬁned as follows: the middle line corresponds to the median;
+the lower and upper hinges correspond to ﬁrst and third quartiles, respectively; the upper whisker extends from the hinge to the
+largest value no further than 1.5 3 the interquartile range (or the distance between the ﬁrst and third quartiles) from the hinge and
+the lower whisker extends from the hinge to the smallest value at most 1.5 3 the interquartile range of the hinge. Data beyond the
+end of the whiskers are called ‘outlying’ points and are plotted individually.
+ll
+Article
+Cancer Cell 40, 301–317.e1–e12, March 14, 2022 e12

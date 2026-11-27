@@ -1,0 +1,12 @@
+﻿model,weight,outer_folds
+clinical_forest,none,15
+clinical_linear,none,15
+mito_forest,none,15
+mito_linear,none,15
+pathways_forest,none,15
+pathways_linear,none,15
+pca_forest,none,15
+pca_linear,none,15
+previous_clinical,none,15
+therapeutic_forest,none,15
+therapeutic_linear,none,15

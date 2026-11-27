@@ -1,0 +1,18 @@
+{
+  "seed": 20261104,
+  "patients": 252,
+  "proteins": 3823,
+  "external_validation": false,
+  "code": "f6e18ae0c9bc618f6e425647a737016c8fdad39ab9b706ae892e90c4554a04ba",
+  "protocol": "1a42672d53844a994a378079be49cb5f57286973190dc2b9c36e81bc62c94dcd",
+  "inputs": {
+    "prepared.joblib": "e2d45a32bec16b2c5743e9c58389483f40d7050f558f876b99455af5eb28eeef",
+    "clinique_validation_evaluation.csv": "af00969bc93ad8ab57ddd30d96eeb422a0b1d2c340c16472e3d9e9c693bf01d5"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scikit-survival": "0.28.0"
+  }
+}

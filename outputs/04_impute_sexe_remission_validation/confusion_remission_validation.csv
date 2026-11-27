@@ -1,0 +1,5 @@
+model,true_no_CR1,false_CR1,false_no_CR1,true_CR1
+clinical,0,5,0,70
+proteomic,0,5,0,70
+combined,0,5,0,70
+null,0,5,0,70

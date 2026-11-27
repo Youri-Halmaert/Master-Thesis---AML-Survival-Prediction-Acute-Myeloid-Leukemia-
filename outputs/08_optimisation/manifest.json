@@ -1,0 +1,1363 @@
+{
+  "seed": 20261104,
+  "repeats": 3,
+  "outer": 5,
+  "inner": 3,
+  "patients": 252,
+  "sha256": {
+    "src/aml_optimisation.py": "9ca22a24451a45290d4e0d0be097f34801da42896f5d9a58142c5d71c7eda347",
+    "src/aml_pool.py": "f6e18ae0c9bc618f6e425647a737016c8fdad39ab9b706ae892e90c4554a04ba",
+    "src/aml_imputed_validation.py": "cbc71153e29561a4f9b886e957641257455ce9ea97f0a27b5415a1cd977750d7",
+    "src/aml_targets.py": "6c471123a38dbf17d1f98d3270665985264541e5d28ccdc0b8ce61bdebd8660c",
+    "src/aml_associations.py": "166109e0a2125c3e3440bf97df09d3b1179eebba3d8ebe93614f8ca5b5a83668",
+    "data/references/ReactomePathways.gmt.zip": "8c1dbc8578431da5d2d5118262718c60b553a9be3398e93658daa069e4a9afd4",
+    "PROTOCOLE_08_OPTIMISATION.md": "025c356bde6d3794d1705f0c20adf482ffdc9a16581f69a0a595360795267ed8",
+    "outputs/04_impute_sexe_remission_validation/prepared.joblib": "e2d45a32bec16b2c5743e9c58389483f40d7050f558f876b99455af5eb28eeef",
+    "outputs/04_impute_sexe_remission_validation/clinique_validation_evaluation.csv": "af00969bc93ad8ab57ddd30d96eeb422a0b1d2c340c16472e3d9e9c693bf01d5"
+  },
+  "grids": {
+    "survival": {
+      "previous_clinical": [
+        {
+          "alpha": 0.0001
+        }
+      ],
+      "clinical_linear": [
+        {
+          "alpha": 100.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 0.01
+        }
+      ],
+      "clinical_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0
+        }
+      ],
+      "mito_linear": [
+        {
+          "alpha": 100.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 0.01
+        }
+      ],
+      "mito_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0
+        }
+      ],
+      "therapeutic_linear": [
+        {
+          "alpha": 100.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 0.01
+        }
+      ],
+      "therapeutic_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0
+        }
+      ],
+      "pathways_linear": [
+        {
+          "alpha": 100.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 0.01
+        }
+      ],
+      "pathways_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0
+        }
+      ],
+      "pca_linear": [
+        {
+          "alpha": 100.0,
+          "components": 2
+        },
+        {
+          "alpha": 10.0,
+          "components": 2
+        },
+        {
+          "alpha": 1.0,
+          "components": 2
+        },
+        {
+          "alpha": 0.1,
+          "components": 2
+        },
+        {
+          "alpha": 0.01,
+          "components": 2
+        },
+        {
+          "alpha": 100.0,
+          "components": 5
+        },
+        {
+          "alpha": 10.0,
+          "components": 5
+        },
+        {
+          "alpha": 1.0,
+          "components": 5
+        },
+        {
+          "alpha": 0.1,
+          "components": 5
+        },
+        {
+          "alpha": 0.01,
+          "components": 5
+        },
+        {
+          "alpha": 100.0,
+          "components": 10
+        },
+        {
+          "alpha": 10.0,
+          "components": 10
+        },
+        {
+          "alpha": 1.0,
+          "components": 10
+        },
+        {
+          "alpha": 0.1,
+          "components": 10
+        },
+        {
+          "alpha": 0.01,
+          "components": 10
+        },
+        {
+          "alpha": 100.0,
+          "components": 15
+        },
+        {
+          "alpha": 10.0,
+          "components": 15
+        },
+        {
+          "alpha": 1.0,
+          "components": 15
+        },
+        {
+          "alpha": 0.1,
+          "components": 15
+        },
+        {
+          "alpha": 0.01,
+          "components": 15
+        },
+        {
+          "alpha": 100.0,
+          "components": 25
+        },
+        {
+          "alpha": 10.0,
+          "components": 25
+        },
+        {
+          "alpha": 1.0,
+          "components": 25
+        },
+        {
+          "alpha": 0.1,
+          "components": 25
+        },
+        {
+          "alpha": 0.01,
+          "components": 25
+        }
+      ],
+      "pca_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "components": 2
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "components": 5
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "components": 10
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "components": 15
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "components": 25
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "components": 5
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "components": 10
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "components": 15
+        }
+      ]
+    },
+    "remission": {
+      "previous_clinical": [
+        {
+          "C": 0.01,
+          "weight": null
+        },
+        {
+          "C": 0.1,
+          "weight": null
+        },
+        {
+          "C": 1.0,
+          "weight": null
+        }
+      ],
+      "clinical_linear": [
+        {
+          "C": 0.001,
+          "weight": null
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced"
+        },
+        {
+          "C": 0.01,
+          "weight": null
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced"
+        },
+        {
+          "C": 0.1,
+          "weight": null
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced"
+        },
+        {
+          "C": 1.0,
+          "weight": null
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "C": 10.0,
+          "weight": null
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced"
+        }
+      ],
+      "clinical_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced"
+        }
+      ],
+      "mito_linear": [
+        {
+          "C": 0.001,
+          "weight": null
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced"
+        },
+        {
+          "C": 0.01,
+          "weight": null
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced"
+        },
+        {
+          "C": 0.1,
+          "weight": null
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced"
+        },
+        {
+          "C": 1.0,
+          "weight": null
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "C": 10.0,
+          "weight": null
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced"
+        }
+      ],
+      "mito_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced"
+        }
+      ],
+      "therapeutic_linear": [
+        {
+          "C": 0.001,
+          "weight": null
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced"
+        },
+        {
+          "C": 0.01,
+          "weight": null
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced"
+        },
+        {
+          "C": 0.1,
+          "weight": null
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced"
+        },
+        {
+          "C": 1.0,
+          "weight": null
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "C": 10.0,
+          "weight": null
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced"
+        }
+      ],
+      "therapeutic_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced"
+        }
+      ],
+      "pathways_linear": [
+        {
+          "C": 0.001,
+          "weight": null
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced"
+        },
+        {
+          "C": 0.01,
+          "weight": null
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced"
+        },
+        {
+          "C": 0.1,
+          "weight": null
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced"
+        },
+        {
+          "C": 1.0,
+          "weight": null
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "C": 10.0,
+          "weight": null
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced"
+        }
+      ],
+      "pathways_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced"
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced"
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": null
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced"
+        }
+      ],
+      "pca_linear": [
+        {
+          "C": 0.001,
+          "weight": null,
+          "components": 2
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced",
+          "components": 2
+        },
+        {
+          "C": 0.01,
+          "weight": null,
+          "components": 2
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced",
+          "components": 2
+        },
+        {
+          "C": 0.1,
+          "weight": null,
+          "components": 2
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced",
+          "components": 2
+        },
+        {
+          "C": 1.0,
+          "weight": null,
+          "components": 2
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced",
+          "components": 2
+        },
+        {
+          "C": 10.0,
+          "weight": null,
+          "components": 2
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced",
+          "components": 2
+        },
+        {
+          "C": 0.001,
+          "weight": null,
+          "components": 5
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced",
+          "components": 5
+        },
+        {
+          "C": 0.01,
+          "weight": null,
+          "components": 5
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced",
+          "components": 5
+        },
+        {
+          "C": 0.1,
+          "weight": null,
+          "components": 5
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced",
+          "components": 5
+        },
+        {
+          "C": 1.0,
+          "weight": null,
+          "components": 5
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced",
+          "components": 5
+        },
+        {
+          "C": 10.0,
+          "weight": null,
+          "components": 5
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced",
+          "components": 5
+        },
+        {
+          "C": 0.001,
+          "weight": null,
+          "components": 10
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced",
+          "components": 10
+        },
+        {
+          "C": 0.01,
+          "weight": null,
+          "components": 10
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced",
+          "components": 10
+        },
+        {
+          "C": 0.1,
+          "weight": null,
+          "components": 10
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced",
+          "components": 10
+        },
+        {
+          "C": 1.0,
+          "weight": null,
+          "components": 10
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced",
+          "components": 10
+        },
+        {
+          "C": 10.0,
+          "weight": null,
+          "components": 10
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced",
+          "components": 10
+        },
+        {
+          "C": 0.001,
+          "weight": null,
+          "components": 15
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced",
+          "components": 15
+        },
+        {
+          "C": 0.01,
+          "weight": null,
+          "components": 15
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced",
+          "components": 15
+        },
+        {
+          "C": 0.1,
+          "weight": null,
+          "components": 15
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced",
+          "components": 15
+        },
+        {
+          "C": 1.0,
+          "weight": null,
+          "components": 15
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced",
+          "components": 15
+        },
+        {
+          "C": 10.0,
+          "weight": null,
+          "components": 15
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced",
+          "components": 15
+        },
+        {
+          "C": 0.001,
+          "weight": null,
+          "components": 25
+        },
+        {
+          "C": 0.001,
+          "weight": "balanced",
+          "components": 25
+        },
+        {
+          "C": 0.01,
+          "weight": null,
+          "components": 25
+        },
+        {
+          "C": 0.01,
+          "weight": "balanced",
+          "components": 25
+        },
+        {
+          "C": 0.1,
+          "weight": null,
+          "components": 25
+        },
+        {
+          "C": 0.1,
+          "weight": "balanced",
+          "components": 25
+        },
+        {
+          "C": 1.0,
+          "weight": null,
+          "components": 25
+        },
+        {
+          "C": 1.0,
+          "weight": "balanced",
+          "components": 25
+        },
+        {
+          "C": 10.0,
+          "weight": null,
+          "components": 25
+        },
+        {
+          "C": 10.0,
+          "weight": "balanced",
+          "components": 25
+        }
+      ],
+      "pca_forest": [
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null,
+          "components": 2
+        },
+        {
+          "leaf": 3,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced",
+          "components": 2
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null,
+          "components": 5
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced",
+          "components": 5
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": null,
+          "components": 10
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": "sqrt",
+          "weight": "balanced",
+          "components": 10
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null,
+          "components": 15
+        },
+        {
+          "leaf": 3,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced",
+          "components": 15
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null,
+          "components": 25
+        },
+        {
+          "leaf": 5,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced",
+          "components": 25
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": null,
+          "components": 5
+        },
+        {
+          "leaf": 15,
+          "depth": 3,
+          "features": 1.0,
+          "weight": "balanced",
+          "components": 5
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": null,
+          "components": 10
+        },
+        {
+          "leaf": 5,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced",
+          "components": 10
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": null,
+          "components": 15
+        },
+        {
+          "leaf": 15,
+          "depth": null,
+          "features": 1.0,
+          "weight": "balanced",
+          "components": 15
+        }
+      ]
+    }
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scikit-survival": "0.28.0"
+  }
+}

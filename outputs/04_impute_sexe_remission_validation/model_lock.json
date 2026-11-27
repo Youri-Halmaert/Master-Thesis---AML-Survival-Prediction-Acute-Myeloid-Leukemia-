@@ -1,0 +1,21 @@
+{
+  "locked_utc": "2026-10-31T13:42:52.814988+00:00",
+  "protocol_sha256": "b86ce0eaae1fc08e25d08fdbb96dc49048637d50a89e87d867ae2e6762372cc1",
+  "code_sha256": "cbc71153e29561a4f9b886e957641257455ce9ea97f0a27b5415a1cd977750d7",
+  "model_sha256": "08f41f028d8ecdffa07fd02603926c591ae1cd331c76a5ffab4b988b511c2a4a",
+  "choices": {
+    "survival": {
+      "proteomic": 0.5,
+      "combined": 1.0
+    },
+    "remission": {
+      "clinical": 0.1,
+      "proteomic": 0.001,
+      "combined": 0.001
+    }
+  },
+  "n_train": 177,
+  "n_proteins": 3823,
+  "external_outcomes_accessed": false,
+  "warnings_final_fit": []
+}

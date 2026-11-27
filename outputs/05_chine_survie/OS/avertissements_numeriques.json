@@ -1,0 +1,383 @@
+[
+  {
+    "stage": "outer_1_tuning",
+    "context": "inner1/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_1_tuning",
+    "context": "recovery1/combined/0.2",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_1_tuning",
+    "context": "recovery1/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_1_tuning",
+    "context": "recovery1/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_1_tuning",
+    "context": "inner2/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_1_tuning",
+    "context": "recovery2/combined/0.2",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_1_tuning",
+    "context": "recovery2/combined/0.2",
+    "error": "Numerical warning: recovery2/combined/0.2"
+  },
+  {
+    "stage": "outer_1_tuning",
+    "context": "recovery2/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_1_tuning",
+    "context": "recovery2/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_2_tuning",
+    "context": "inner1/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_2_tuning",
+    "context": "recovery1/combined/0.2",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_2_tuning",
+    "context": "recovery1/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_2_tuning",
+    "context": "recovery1/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_2_tuning",
+    "context": "inner2/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_2_tuning",
+    "context": "recovery2/combined/0.2",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_2_tuning",
+    "context": "recovery2/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_2_tuning",
+    "context": "recovery2/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "inner1/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery1/combined/0.2",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery1/combined/0.2",
+    "error": "Numerical warning: recovery1/combined/0.2"
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery1/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery1/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "inner2/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery2/combined/0.2",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery2/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery2/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "inner3/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery3/combined/0.2",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery3/combined/0.2",
+    "error": "Numerical warning: recovery3/combined/0.2"
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery3/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_3_tuning",
+    "context": "recovery3/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "inner2/combined",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "inner2/combined",
+    "error": "Numerical warning: inner2/combined"
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "recovery2/combined/0.1",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "recovery2/combined/0.1",
+    "error": "Numerical warning: recovery2/combined/0.1"
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "recovery2/combined/0.05",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "recovery2/combined/0.05",
+    "error": "Numerical warning: recovery2/combined/0.05"
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "inner3/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "recovery3/combined/0.2",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "recovery3/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_4_tuning",
+    "context": "recovery3/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "inner1/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery1/combined/0.2",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery1/combined/0.2",
+    "error": "Numerical warning: recovery1/combined/0.2"
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery1/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery1/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "inner2/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery2/combined/0.2",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery2/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery2/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "inner3/proteomic",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "inner3/proteomic",
+    "error": "Numerical warning: inner3/proteomic"
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/proteomic/1.0",
+    "category": "UserWarning",
+    "message": "all coefficients are zero, consider decreasing alpha."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/proteomic/0.1",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/proteomic/0.1",
+    "error": "Numerical warning: recovery3/proteomic/0.1"
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/proteomic/0.05",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/proteomic/0.05",
+    "error": "Numerical warning: recovery3/proteomic/0.05"
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "inner3/combined",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "inner3/combined",
+    "error": "Numerical warning: inner3/combined"
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/combined/0.1",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/combined/0.1",
+    "error": "Numerical warning: recovery3/combined/0.1"
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/combined/0.05",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "outer_5_tuning",
+    "context": "recovery3/combined/0.05",
+    "error": "Numerical warning: recovery3/combined/0.05"
+  },
+  {
+    "stage": "final_tuning",
+    "context": "inner1/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "final_tuning",
+    "context": "recovery1/combined/0.2",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "final_tuning",
+    "context": "recovery1/combined/0.2",
+    "error": "Numerical warning: recovery1/combined/0.2"
+  },
+  {
+    "stage": "final_tuning",
+    "context": "recovery1/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "final_tuning",
+    "context": "recovery1/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "final_tuning",
+    "context": "inner2/combined",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "final_tuning",
+    "context": "recovery2/combined/0.2",
+    "category": "ConvergenceWarning",
+    "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=10000)."
+  },
+  {
+    "stage": "final_tuning",
+    "context": "recovery2/combined/0.2",
+    "error": "Numerical warning: recovery2/combined/0.2"
+  },
+  {
+    "stage": "final_tuning",
+    "context": "recovery2/combined/0.1",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  },
+  {
+    "stage": "final_tuning",
+    "context": "recovery2/combined/0.05",
+    "error": "Numerical error, because weights are too large. Consider increasing alpha."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "status": "cible_temporelle_non_documentee",
+  "models_trained": 0,
+  "metrics_generated": 0,
+  "source_sha256": {
+    "données allemandes/Data S1 Discovery Cohort.xlsx": "8f0cef2622696bf220a10facffe18f7ef56bf75ec1bd966397ccd821218fc2b8",
+    "données allemandes/Data S3 Validation Cohort.xlsx": "fe60999b4f5c610a17eb7e460ee13a2c1ee51a7528dd87e62823ba4af34af8ae",
+    "données chinoises/blood_bld-2024-027692-mmc2.xlsx": "96e7f43e2da068abf3b6665f0a9c3a7ce347cb678b5dbe3c0af5b43b1660d4ce",
+    "nouvelles données\\BeatAML\\BeatAML\\PNNL_clinical_summary_12_08_2021_updated_OS_4patients_02_28_2022.xlsx": "c4b68899a99f00cceebed8724416b9ac2ba77dd7bd5cdaaa9010d38f1e85748d",
+    "nouvelles données\\Nature Cancer 2026 OneDrive_2026-07-15\\Nature Cancer 2026\\43018_2026_1175_MOESM3_ESM.xlsx": "7ae9206557034e57f147dc24df2ab80a792688331fb33752dd446a4da5a9ae82",
+    "données allemandes/Study participants.xlsx": "721cf433042968ca7d36d41fc28ecd791c9a36b9c3a704c96b9f8fc6d4b14e1b",
+    "outputs/11_analyse_nouveaux_20261112/results/beataml_clinique_preparee.csv": "593fbb44cbc1dc876a581122872e81c092478401853dae42ad7047880c2db4ac"
+  },
+  "clinical_fields_inspected": 166,
+  "sheets_inspected": 62,
+  "beataml_population": 127,
+  "beataml_response_counts": {
+    "Complete Response": 68,
+    "Manquant": 27,
+    "Refractory": 22,
+    "Unknown": 5,
+    "UNKNOWN": 3,
+    "Complete Response i": 2
+  },
+  "beataml_treatment_duration_present": 100,
+  "beataml_treatment_duration_minus_one": 24
+}

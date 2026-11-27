@@ -1,0 +1,4 @@
+﻿ID,acquisition,date_acquisition,instrument,n_groupes_observes,pct_manquants,mediane_intensite_log2
+F86,[194] 20191126_QX0_AsJa_SA_AMLpatientsLFQProteome_DIA_sample293.raw.EG.TotalQuantity (Settings),20191126,QX0,603,90.77417380660955,20.09447
+F11,[286] 20200218_QX4_AsJa_SA_AMLpatientsLFQproteome_DIA_AML334.raw.EG.TotalQuantity (Settings),20200218,QX4,2447,62.56119951040392,18.07272
+F132,[202] 20191126_QX0_AsJa_SA_AMLpatientsLFQProteome_DIA_sample301.raw.EG.TotalQuantity (Settings),20191126,QX0,3068,53.059975520195835,17.239595

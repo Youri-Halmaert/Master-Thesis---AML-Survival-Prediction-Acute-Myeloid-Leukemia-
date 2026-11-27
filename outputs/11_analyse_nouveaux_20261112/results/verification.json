@@ -1,0 +1,23 @@
+[
+  {
+    "cohort": "BeatAML",
+    "patients": 127,
+    "outer_folds": 5,
+    "model_fold_evaluations": 40,
+    "all_checks": "OK"
+  },
+  {
+    "cohort": "CPTAC",
+    "patients": 159,
+    "outer_folds": 5,
+    "model_fold_evaluations": 40,
+    "all_checks": "OK"
+  },
+  {
+    "cohort": "CPTAC_sensitivity",
+    "patients": 159,
+    "outer_folds": 5,
+    "model_fold_evaluations": 15,
+    "all_checks": "OK"
+  }
+]

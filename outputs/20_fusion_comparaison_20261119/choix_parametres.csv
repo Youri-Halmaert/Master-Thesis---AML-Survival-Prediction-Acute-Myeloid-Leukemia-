@@ -1,0 +1,276 @@
+﻿model,params,inner_macro_uno36,genes,gradient,scope,fold
+clinical_linear,{'alpha': 0.1},0.5831320589018066,3597,1.0728151060845903e-06,Allemagne,1
+clinical_forest,{'leaf': 5},0.6149170150943494,3597,,Allemagne,1
+pca_combined,"{'components': 15, 'alpha': 10.0}",0.6050078481355746,3597,3.6691697346213914e-05,Allemagne,1
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.6172329223402947,3597,5.612888504202829e-05,Allemagne,1
+therapeutic_linear,{'alpha': 0.1},0.6005845793217607,3597,1.6573602916736263e-06,Allemagne,1
+therapeutic_forest,{'leaf': 5},0.6476918230622286,3597,,Allemagne,1
+pathways_linear,{'alpha': 100.0},0.6268727847057244,3597,4.563132836477024e-06,Allemagne,1
+pathways_forest,{'leaf': 5},0.622885189241898,3597,,Allemagne,1
+linear_combined,{'fraction': 0.5},0.640668610827995,3597,,Allemagne,1
+linear_proteomic,{'fraction': 0.5},0.6367284305018237,3597,,Allemagne,1
+forest_proteomic,{'leaf': 15},0.6582163298360622,3597,,Allemagne,1
+clinical_linear,{'alpha': 100.0},0.6548936776856652,3597,5.121749491188154e-07,Allemagne,2
+clinical_forest,{'leaf': 15},0.6258857842200952,3597,,Allemagne,2
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6369101863934746,3597,4.5633512321785474e-05,Allemagne,2
+pca_proteomic,"{'components': 5, 'alpha': 1.0}",0.5275950935630158,3597,6.5799537765087734e-06,Allemagne,2
+therapeutic_linear,{'alpha': 1.0},0.6628992974806006,3597,2.5639375067498804e-07,Allemagne,2
+therapeutic_forest,{'leaf': 5},0.6529820747956423,3597,,Allemagne,2
+pathways_linear,{'alpha': 100.0},0.6559112052069221,3597,1.9441887966209492e-07,Allemagne,2
+pathways_forest,{'leaf': 15},0.5957406370793895,3597,,Allemagne,2
+linear_combined,{'fraction': 0.5},0.5742316521480951,3597,,Allemagne,2
+linear_proteomic,{'fraction': 0.5},0.5626300392849063,3597,,Allemagne,2
+forest_proteomic,{'leaf': 15},0.5764940393604183,3597,,Allemagne,2
+clinical_linear,{'alpha': 100.0},0.6706635273193086,3597,2.6597899349667387e-07,Allemagne,3
+clinical_forest,{'leaf': 15},0.6728333111402626,3597,,Allemagne,3
+pca_combined,"{'components': 15, 'alpha': 1.0}",0.6783217663636661,3597,0.0006374249002760735,Allemagne,3
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.5746093524790613,3597,0.0002154581827653601,Allemagne,3
+therapeutic_linear,{'alpha': 10.0},0.6633968207470736,3597,5.0767546611041325e-08,Allemagne,3
+therapeutic_forest,{'leaf': 15},0.644644243120397,3597,,Allemagne,3
+pathways_linear,{'alpha': 10.0},0.6975887540918381,3597,1.685504821546946e-06,Allemagne,3
+pathways_forest,{'leaf': 5},0.6703491916206185,3597,,Allemagne,3
+linear_combined,{'fraction': 0.5},0.6121094460469151,3597,,Allemagne,3
+linear_proteomic,{'fraction': 0.1},0.5968485670993179,3597,,Allemagne,3
+forest_proteomic,{'leaf': 15},0.57372636205089,3597,,Allemagne,3
+clinical_linear,{'alpha': 10.0},0.6389600015831108,3597,1.6348642795094293e-06,Allemagne,4
+clinical_forest,{'leaf': 15},0.654736876676323,3597,,Allemagne,4
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6658776466551739,3597,4.837471050933573e-05,Allemagne,4
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.5969090173586928,3597,0.00010392971859118916,Allemagne,4
+therapeutic_linear,{'alpha': 100.0},0.647396513653112,3597,1.423286724033801e-07,Allemagne,4
+therapeutic_forest,{'leaf': 15},0.6681313157305064,3597,,Allemagne,4
+pathways_linear,{'alpha': 100.0},0.6469246123144533,3597,6.66468969345857e-07,Allemagne,4
+pathways_forest,{'leaf': 15},0.6185294216607661,3597,,Allemagne,4
+linear_combined,{'fraction': 0.5},0.5929379666481474,3597,,Allemagne,4
+linear_proteomic,{'fraction': 0.5},0.5792573873027836,3597,,Allemagne,4
+forest_proteomic,{'leaf': 5},0.6162891293468306,3597,,Allemagne,4
+clinical_linear,{'alpha': 1.0},0.6692388969198291,3597,1.373169321894352e-05,Allemagne,5
+clinical_forest,{'leaf': 15},0.6436884229528524,3597,,Allemagne,5
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6703436950157561,3597,0.00011593799939646487,Allemagne,5
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.5794138064163415,3597,0.0002567467046787897,Allemagne,5
+therapeutic_linear,{'alpha': 100.0},0.6664567645698877,3597,3.721533596845461e-07,Allemagne,5
+therapeutic_forest,{'leaf': 5},0.6518494567274846,3597,,Allemagne,5
+pathways_linear,{'alpha': 1.0},0.6742244603339064,3597,1.6068183974482508e-06,Allemagne,5
+pathways_forest,{'leaf': 5},0.6188684339351549,3597,,Allemagne,5
+linear_combined,{'fraction': 0.2},0.597565427513667,3597,,Allemagne,5
+linear_proteomic,{'fraction': 0.2},0.5732843418358033,3597,,Allemagne,5
+forest_proteomic,{'leaf': 5},0.611411454943329,3597,,Allemagne,5
+clinical_linear,{'alpha': 1.0},0.7120517728535102,3597,1.7141410069143603e-08,Chine,1
+clinical_forest,{'leaf': 15},0.694814232818698,3597,,Chine,1
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.7003466874100117,3597,2.6709123375212585e-05,Chine,1
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.5588619344418198,3597,6.019079887664702e-05,Chine,1
+therapeutic_linear,{'alpha': 0.1},0.7137144583434804,3597,3.007042792546599e-07,Chine,1
+therapeutic_forest,{'leaf': 15},0.6972115176912342,3597,,Chine,1
+pathways_linear,{'alpha': 1.0},0.70628564094216,3597,1.568806423435376e-06,Chine,1
+pathways_forest,{'leaf': 15},0.6720422353529999,3597,,Chine,1
+linear_combined,{'fraction': 0.5},0.6593091256834179,3597,,Chine,1
+linear_proteomic,{'fraction': 0.5},0.6030985894099711,3597,,Chine,1
+forest_proteomic,{'leaf': 15},0.5941485923942876,3597,,Chine,1
+clinical_linear,{'alpha': 100.0},0.6898446737238612,3597,3.0567133029180127e-06,Chine,2
+clinical_forest,{'leaf': 15},0.6927621321410046,3597,,Chine,2
+pca_combined,"{'components': 5, 'alpha': 10.0}",0.6865045691468833,3597,0.00017820603855511763,Chine,2
+pca_proteomic,"{'components': 5, 'alpha': 1.0}",0.5737450454808993,3597,3.896887542964578e-05,Chine,2
+therapeutic_linear,{'alpha': 1.0},0.69106022824241,3597,1.7362809021648218e-06,Chine,2
+therapeutic_forest,{'leaf': 15},0.6990636375996018,3597,,Chine,2
+pathways_linear,{'alpha': 1.0},0.6936245740331746,3597,3.3164361745718907e-06,Chine,2
+pathways_forest,{'leaf': 15},0.6472766744794037,3597,,Chine,2
+linear_combined,{'fraction': 0.5},0.6746104497097952,3597,,Chine,2
+linear_proteomic,{'fraction': 0.5},0.5916787398245459,3597,,Chine,2
+forest_proteomic,{'leaf': 15},0.530596097857078,3597,,Chine,2
+clinical_linear,{'alpha': 1.0},0.7255565243380174,3597,3.601580758072487e-07,Chine,3
+clinical_forest,{'leaf': 15},0.6838009140056273,3597,,Chine,3
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.7054014965213834,3597,0.00017762614645278063,Chine,3
+pca_proteomic,"{'components': 5, 'alpha': 10.0}",0.5566153524761551,3597,1.9005445039965707e-07,Chine,3
+therapeutic_linear,{'alpha': 0.1},0.7228358097544705,3597,2.1444323294872447e-07,Chine,3
+therapeutic_forest,{'leaf': 15},0.6817814698143755,3597,,Chine,3
+pathways_linear,{'alpha': 10.0},0.7085599592662596,3597,1.7376565537574606e-06,Chine,3
+pathways_forest,{'leaf': 15},0.6454077922216844,3597,,Chine,3
+linear_combined,{'fraction': 0.5},0.6575819746525214,3597,,Chine,3
+linear_proteomic,{'fraction': 0.5},0.578807393468845,3597,,Chine,3
+forest_proteomic,{'leaf': 15},0.5914773919133105,3597,,Chine,3
+clinical_linear,{'alpha': 0.1},0.7236368030664897,3597,2.9246581512154535e-07,Chine,4
+clinical_forest,{'leaf': 15},0.7181463087632763,3597,,Chine,4
+pca_combined,"{'components': 15, 'alpha': 1.0}",0.7213368776223761,3597,6.873226891457307e-05,Chine,4
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.6283338192078785,3597,7.6693861728927e-05,Chine,4
+therapeutic_linear,{'alpha': 10.0},0.7276602827573645,3597,1.3399751175313668e-06,Chine,4
+therapeutic_forest,{'leaf': 15},0.7159651030154895,3597,,Chine,4
+pathways_linear,{'alpha': 1.0},0.7219954163688187,3597,4.127725347302658e-06,Chine,4
+pathways_forest,{'leaf': 5},0.7066285227481327,3597,,Chine,4
+linear_combined,{'fraction': 0.5},0.7019682397770829,3597,,Chine,4
+linear_proteomic,{'fraction': 0.5},0.6401439911098555,3597,,Chine,4
+forest_proteomic,{'leaf': 15},0.6108062552998786,3597,,Chine,4
+clinical_linear,{'alpha': 10.0},0.7320497312505577,3597,1.4465811659647443e-08,Chine,5
+clinical_forest,{'leaf': 5},0.7101261965664122,3597,,Chine,5
+pca_combined,"{'components': 15, 'alpha': 1.0}",0.7242576639442903,3597,0.0008394155408382176,Chine,5
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.5758136048146257,3597,8.353784420478405e-05,Chine,5
+therapeutic_linear,{'alpha': 10.0},0.7296881216078255,3597,1.3311332498489037e-06,Chine,5
+therapeutic_forest,{'leaf': 15},0.7118217735617027,3597,,Chine,5
+pathways_linear,{'alpha': 10.0},0.7221409670407765,3597,3.3385698383625595e-06,Chine,5
+pathways_forest,{'leaf': 5},0.6727271447014092,3597,,Chine,5
+linear_combined,{'fraction': 0.5},0.6749885094933936,3597,,Chine,5
+linear_proteomic,{'fraction': 0.2},0.615632715399161,3597,,Chine,5
+forest_proteomic,{'leaf': 15},0.6041715014557165,3597,,Chine,5
+clinical_linear,{'alpha': 1.0},0.7691121810222352,3587,1.6203282804383434e-07,BeatAML,1
+clinical_forest,{'leaf': 5},0.7605138492401803,3587,,BeatAML,1
+pca_combined,"{'components': 15, 'alpha': 1.0}",0.7679936158119663,3587,0.00014348386173423933,BeatAML,1
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.6681938451071928,3587,8.678284198282427e-05,BeatAML,1
+therapeutic_linear,{'alpha': 100.0},0.7625743948807049,3587,9.235117147676775e-07,BeatAML,1
+therapeutic_forest,{'leaf': 5},0.7451281890066124,3587,,BeatAML,1
+pathways_linear,{'alpha': 0.1},0.7623997158634913,3587,3.4963853217107044e-06,BeatAML,1
+pathways_forest,{'leaf': 5},0.7370759074790932,3587,,BeatAML,1
+linear_combined,{'fraction': 0.5},0.7566941490651558,3587,,BeatAML,1
+linear_proteomic,{'fraction': 0.5},0.6572812665294764,3587,,BeatAML,1
+forest_proteomic,{'leaf': 5},0.5884646804454138,3587,,BeatAML,1
+clinical_linear,{'alpha': 10.0},0.7589251265894728,3587,2.0452194604558827e-08,BeatAML,2
+clinical_forest,{'leaf': 5},0.7505445085462269,3587,,BeatAML,2
+pca_combined,"{'components': 15, 'alpha': 1.0}",0.7715917690751392,3587,6.220261921752179e-05,BeatAML,2
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.6411111717205756,3587,5.289652003170886e-05,BeatAML,2
+therapeutic_linear,{'alpha': 10.0},0.7536349260720009,3587,4.833756861444272e-07,BeatAML,2
+therapeutic_forest,{'leaf': 5},0.7165421699711634,3587,,BeatAML,2
+pathways_linear,{'alpha': 1.0},0.7797460660981664,3587,4.824109138823474e-07,BeatAML,2
+pathways_forest,{'leaf': 5},0.7262473804315799,3587,,BeatAML,2
+linear_combined,{'fraction': 0.2},0.7635408743498724,3587,,BeatAML,2
+linear_proteomic,{'fraction': 0.2},0.6837480561339948,3587,,BeatAML,2
+forest_proteomic,{'leaf': 5},0.5653561327212192,3587,,BeatAML,2
+clinical_linear,{'alpha': 100.0},0.7561125580131723,3587,9.375502019182136e-08,BeatAML,3
+clinical_forest,{'leaf': 5},0.7498420890043135,3587,,BeatAML,3
+pca_combined,"{'components': 5, 'alpha': 10.0}",0.7553261398610758,3587,0.0008203502798629358,BeatAML,3
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.6282448632981462,3587,2.055584502613783e-05,BeatAML,3
+therapeutic_linear,{'alpha': 100.0},0.755928647157119,3587,5.503188060806963e-07,BeatAML,3
+therapeutic_forest,{'leaf': 5},0.7110747547849957,3587,,BeatAML,3
+pathways_linear,{'alpha': 0.1},0.77035752935326,3587,9.78941900986463e-07,BeatAML,3
+pathways_forest,{'leaf': 5},0.696170730735601,3587,,BeatAML,3
+linear_combined,{'fraction': 0.2},0.7342011188944216,3587,,BeatAML,3
+linear_proteomic,{'fraction': 0.1},0.6073970009792351,3587,,BeatAML,3
+forest_proteomic,{'leaf': 5},0.6223534206710105,3587,,BeatAML,3
+clinical_linear,{'alpha': 10.0},0.7367602226204043,3587,8.031324161272835e-08,BeatAML,4
+clinical_forest,{'leaf': 5},0.7011855825171173,3587,,BeatAML,4
+pca_combined,"{'components': 15, 'alpha': 1.0}",0.7622609409688569,3587,6.194859843589029e-05,BeatAML,4
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.6773277154078511,3587,0.00010760433775658385,BeatAML,4
+therapeutic_linear,{'alpha': 100.0},0.7483490369698101,3587,2.511515908576456e-07,BeatAML,4
+therapeutic_forest,{'leaf': 5},0.6844836589260558,3587,,BeatAML,4
+pathways_linear,{'alpha': 0.1},0.7503493624656445,3587,4.356620004308809e-06,BeatAML,4
+pathways_forest,{'leaf': 5},0.6971966918037351,3587,,BeatAML,4
+linear_combined,{'fraction': 0.1},0.7275852913321272,3587,,BeatAML,4
+linear_proteomic,{'fraction': 0.2},0.6344819760610085,3587,,BeatAML,4
+forest_proteomic,{'leaf': 5},0.6247009103910985,3587,,BeatAML,4
+clinical_linear,{'alpha': 100.0},0.7579291925638953,3587,2.474926166229352e-07,BeatAML,5
+clinical_forest,{'leaf': 5},0.7451430250113679,3587,,BeatAML,5
+pca_combined,"{'components': 15, 'alpha': 10.0}",0.7455091078636328,3587,4.6856627719193966e-05,BeatAML,5
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.7174696062772467,3587,0.00014068863090699324,BeatAML,5
+therapeutic_linear,{'alpha': 10.0},0.7441017298141933,3587,5.607014265329724e-06,BeatAML,5
+therapeutic_forest,{'leaf': 5},0.7179249647181855,3587,,BeatAML,5
+pathways_linear,{'alpha': 0.1},0.7736639769441916,3587,2.3032727725080804e-07,BeatAML,5
+pathways_forest,{'leaf': 5},0.7231192719305377,3587,,BeatAML,5
+linear_combined,{'fraction': 0.1},0.7329925119707678,3587,,BeatAML,5
+linear_proteomic,{'fraction': 0.1},0.6699114305797621,3587,,BeatAML,5
+forest_proteomic,{'leaf': 5},0.6146162691975907,3587,,BeatAML,5
+clinical_linear,{'alpha': 10.0},0.5988323473684484,3590,6.160390153553408e-08,CPTAC,1
+clinical_forest,{'leaf': 15},0.6012908093571397,3590,,CPTAC,1
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6268269009711864,3590,0.0003411487186415485,CPTAC,1
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.5717077510268641,3590,4.421538729815211e-05,CPTAC,1
+therapeutic_linear,{'alpha': 100.0},0.5810137556921391,3590,3.26778546888562e-07,CPTAC,1
+therapeutic_forest,{'leaf': 15},0.6032300255485695,3590,,CPTAC,1
+pathways_linear,{'alpha': 0.1},0.6264446361217992,3590,1.7969789034566475e-06,CPTAC,1
+pathways_forest,{'leaf': 15},0.644197046096147,3590,,CPTAC,1
+linear_combined,{'fraction': 0.2},0.5891296555162383,3590,,CPTAC,1
+linear_proteomic,{'fraction': 0.2},0.5698041052800148,3590,,CPTAC,1
+forest_proteomic,{'leaf': 15},0.5824077469403018,3590,,CPTAC,1
+clinical_linear,{'alpha': 1.0},0.6016640893617148,3590,3.354218414131083e-08,CPTAC,2
+clinical_forest,{'leaf': 15},0.5998186661262075,3590,,CPTAC,2
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6213125842547287,3590,0.00020033165904465022,CPTAC,2
+pca_proteomic,"{'components': 5, 'alpha': 1.0}",0.5402444242448833,3590,1.3233195339523718e-07,CPTAC,2
+therapeutic_linear,{'alpha': 1.0},0.6069102540996377,3590,1.5494873562005296e-07,CPTAC,2
+therapeutic_forest,{'leaf': 15},0.6226860927186871,3590,,CPTAC,2
+pathways_linear,{'alpha': 10.0},0.6020573334160354,3590,2.007263524284042e-06,CPTAC,2
+pathways_forest,{'leaf': 15},0.6206436849343494,3590,,CPTAC,2
+linear_combined,{'fraction': 0.5},0.5634045762682875,3590,,CPTAC,2
+linear_proteomic,{'fraction': 0.2},0.5484943074141052,3590,,CPTAC,2
+forest_proteomic,{'leaf': 5},0.5364283957705497,3590,,CPTAC,2
+clinical_linear,{'alpha': 0.1},0.5639791754438868,3590,3.260888874478951e-07,CPTAC,3
+clinical_forest,{'leaf': 5},0.5529895606330275,3590,,CPTAC,3
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6180619966230821,3590,7.519394887367525e-05,CPTAC,3
+pca_proteomic,"{'components': 5, 'alpha': 1.0}",0.592420947471532,3590,8.264151645676066e-06,CPTAC,3
+therapeutic_linear,{'alpha': 0.1},0.5601299325899031,3590,2.440892599153699e-08,CPTAC,3
+therapeutic_forest,{'leaf': 15},0.5594015863816924,3590,,CPTAC,3
+pathways_linear,{'alpha': 0.1},0.5511973633470647,3590,1.1220311009196848e-06,CPTAC,3
+pathways_forest,{'leaf': 5},0.5890540378177219,3590,,CPTAC,3
+linear_combined,{'fraction': 0.5},0.602302254646662,3590,,CPTAC,3
+linear_proteomic,{'fraction': 0.5},0.5943346867964449,3590,,CPTAC,3
+forest_proteomic,{'leaf': 15},0.5940192621692305,3590,,CPTAC,3
+clinical_linear,{'alpha': 100.0},0.6187551976121183,3590,9.520985795319348e-07,CPTAC,4
+clinical_forest,{'leaf': 15},0.6106742622177593,3590,,CPTAC,4
+pca_combined,"{'components': 5, 'alpha': 10.0}",0.6195399935426892,3590,0.00013228060076109216,CPTAC,4
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.5615413702709268,3590,6.261757634717924e-05,CPTAC,4
+therapeutic_linear,{'alpha': 100.0},0.61061304601834,3590,5.423312448016304e-07,CPTAC,4
+therapeutic_forest,{'leaf': 15},0.605873987670342,3590,,CPTAC,4
+pathways_linear,{'alpha': 100.0},0.6260552967160495,3590,1.1216716577777675e-06,CPTAC,4
+pathways_forest,{'leaf': 5},0.6476523984586,3590,,CPTAC,4
+linear_combined,{'fraction': 0.1},0.5954402271793849,3590,,CPTAC,4
+linear_proteomic,{'fraction': 0.1},0.5927976487233944,3590,,CPTAC,4
+forest_proteomic,{'leaf': 5},0.5991596756979622,3590,,CPTAC,4
+clinical_linear,{'alpha': 0.1},0.6407793612960099,3590,4.5444312313236424e-08,CPTAC,5
+clinical_forest,{'leaf': 15},0.6266880184526111,3590,,CPTAC,5
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6207171781678201,3590,0.0002324987709130255,CPTAC,5
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.5851165718699868,3590,3.313532914717143e-05,CPTAC,5
+therapeutic_linear,{'alpha': 0.1},0.6019560802543914,3590,4.202669963149219e-07,CPTAC,5
+therapeutic_forest,{'leaf': 15},0.6009171427276865,3590,,CPTAC,5
+pathways_linear,{'alpha': 100.0},0.6507812195335125,3590,1.5874360768108886e-06,CPTAC,5
+pathways_forest,{'leaf': 15},0.6535895044705465,3590,,CPTAC,5
+linear_combined,{'fraction': 0.2},0.6142964431840565,3590,,CPTAC,5
+linear_proteomic,{'fraction': 0.2},0.5828799462243864,3590,,CPTAC,5
+forest_proteomic,{'leaf': 15},0.5982640437289866,3590,,CPTAC,5
+clinical_linear,{'alpha': 0.1},0.6778976096454787,3582,2.5022406013874843e-06,Regroupe,1
+clinical_forest,{'leaf': 15},0.6680299952956398,3582,,Regroupe,1
+pca_combined,"{'components': 15, 'alpha': 10.0}",0.683068177502474,3582,0.00016505405827160757,Regroupe,1
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.6019675647523043,3582,0.00021686294849132537,Regroupe,1
+therapeutic_linear,{'alpha': 1.0},0.6759321491904636,3582,9.205306596982155e-07,Regroupe,1
+therapeutic_forest,{'leaf': 15},0.6538020523486202,3582,,Regroupe,1
+pathways_linear,{'alpha': 1.0},0.6894238507759508,3582,9.927872454795761e-06,Regroupe,1
+pathways_forest,{'leaf': 15},0.6668247302488096,3582,,Regroupe,1
+linear_combined,{'fraction': 0.2},0.6734943699853263,3582,,Regroupe,1
+linear_proteomic,{'fraction': 0.2},0.6235298825072748,3582,,Regroupe,1
+forest_proteomic,{'leaf': 15},0.5990809236477971,3582,,Regroupe,1
+clinical_linear,{'alpha': 0.1},0.6714058421418905,3582,1.8581746452639436e-05,Regroupe,2
+clinical_forest,{'leaf': 15},0.6700099480089663,3582,,Regroupe,2
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6806083080323436,3582,0.0007454700400311154,Regroupe,2
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.5563362089766123,3582,0.00029267767808960343,Regroupe,2
+therapeutic_linear,{'alpha': 100.0},0.6743247485424583,3582,8.088525495608678e-06,Regroupe,2
+therapeutic_forest,{'leaf': 15},0.6578423529583138,3582,,Regroupe,2
+pathways_linear,{'alpha': 0.1},0.6848832754913395,3582,7.929858725219674e-06,Regroupe,2
+pathways_forest,{'leaf': 5},0.6512347697677693,3582,,Regroupe,2
+linear_combined,{'fraction': 0.2},0.674981038588626,3582,,Regroupe,2
+linear_proteomic,{'fraction': 0.2},0.6052529657995674,3582,,Regroupe,2
+forest_proteomic,{'leaf': 5},0.5615307291672932,3582,,Regroupe,2
+clinical_linear,{'alpha': 0.1},0.677068840301685,3582,5.668707672157325e-07,Regroupe,3
+clinical_forest,{'leaf': 15},0.671509916637194,3582,,Regroupe,3
+pca_combined,"{'components': 15, 'alpha': 1.0}",0.6870263346216398,3582,0.000615172313871426,Regroupe,3
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.5918815357990819,3582,0.0008303831455975796,Regroupe,3
+therapeutic_linear,{'alpha': 1.0},0.6728859262655128,3582,1.7819303490540506e-06,Regroupe,3
+therapeutic_forest,{'leaf': 15},0.659641428233396,3582,,Regroupe,3
+pathways_linear,{'alpha': 1.0},0.6854968597334103,3582,1.0249373563198105e-05,Regroupe,3
+pathways_forest,{'leaf': 15},0.677530476949329,3582,,Regroupe,3
+linear_combined,{'fraction': 0.1},0.6867140422946082,3582,,Regroupe,3
+linear_proteomic,{'fraction': 0.1},0.6391849066276772,3582,,Regroupe,3
+forest_proteomic,{'leaf': 5},0.6001314568214844,3582,,Regroupe,3
+clinical_linear,{'alpha': 100.0},0.6681664382252935,3582,6.02045417741337e-07,Regroupe,4
+clinical_forest,{'leaf': 15},0.6577565665494023,3582,,Regroupe,4
+pca_combined,"{'components': 5, 'alpha': 10.0}",0.6782033477580968,3582,0.0007070143417990948,Regroupe,4
+pca_proteomic,"{'components': 15, 'alpha': 1.0}",0.5883077888542245,3582,0.00022898437237017788,Regroupe,4
+therapeutic_linear,{'alpha': 0.1},0.6695761416251051,3582,4.2420121504349595e-06,Regroupe,4
+therapeutic_forest,{'leaf': 15},0.6549608551596793,3582,,Regroupe,4
+pathways_linear,{'alpha': 1.0},0.6792850129127931,3582,3.2470786395233375e-06,Regroupe,4
+pathways_forest,{'leaf': 5},0.6646579209015417,3582,,Regroupe,4
+linear_combined,{'fraction': 0.2},0.6820731481462263,3582,,Regroupe,4
+linear_proteomic,{'fraction': 0.5},0.6169189014465073,3582,,Regroupe,4
+forest_proteomic,{'leaf': 15},0.6018878577259469,3582,,Regroupe,4
+clinical_linear,{'alpha': 1.0},0.692221526349636,3582,7.749505670062717e-06,Regroupe,5
+clinical_forest,{'leaf': 15},0.6848233888308526,3582,,Regroupe,5
+pca_combined,"{'components': 5, 'alpha': 1.0}",0.6967289437924896,3582,0.00023087221945239378,Regroupe,5
+pca_proteomic,"{'components': 15, 'alpha': 10.0}",0.5480925444218325,3582,8.904361232231484e-05,Regroupe,5
+therapeutic_linear,{'alpha': 0.1},0.6857197887209199,3582,7.695204287117008e-07,Regroupe,5
+therapeutic_forest,{'leaf': 15},0.675375325111931,3582,,Regroupe,5
+pathways_linear,{'alpha': 0.1},0.7038073672557159,3582,3.4195464397868136e-06,Regroupe,5
+pathways_forest,{'leaf': 15},0.6787210865775367,3582,,Regroupe,5
+linear_combined,{'fraction': 0.2},0.6930182172597803,3582,,Regroupe,5
+linear_proteomic,{'fraction': 0.1},0.6223289726716221,3582,,Regroupe,5
+forest_proteomic,{'leaf': 15},0.5819024653763352,3582,,Regroupe,5

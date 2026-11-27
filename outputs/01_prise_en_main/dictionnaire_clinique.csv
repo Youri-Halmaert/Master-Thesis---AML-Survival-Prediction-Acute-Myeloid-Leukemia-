@@ -1,0 +1,22 @@
+﻿variable,definition,moment,unite_codage,role,type_charge,n_manquants,pct_manquants,n_valeurs_distinctes
+ID,Identifiant pseudonymisé du patient,Identifiant,Sans unité,Clé d'appariement,object,0,0.0,177
+Sex,Sexe renseigné dans le classeur,Diagnostic,f / m,Covariable descriptive,object,0,0.0,2
+Age at Diagnosis [Years],Âge au diagnostic,Diagnostic,Années,Référence clinique,float64,0,0.0,177
+Peripheral Blasts [%],Proportion de blastes dans le sang périphérique,Diagnostic,%,Covariable clinique,float64,0,0.0,77
+Bone marrow Blasts [%],Proportion de blastes dans la moelle,Diagnostic,%,Covariable clinique,float64,0,0.0,57
+Precursor,"Origine de la LAM : de novo, secondaire ou liée au traitement",Diagnostic,Catégorie,Covariable clinique,object,0,0.0,3
+Karyotype,Description cytogénétique,Diagnostic,Texte,Annotation clinique,object,4,2.2598870056497176,78
+NPM1,Statut NPM1,Diagnostic,WT / Mut,Covariable génomique,object,0,0.0,2
+FLT3,Statut FLT3,Diagnostic,WT / ITD / TKD,Covariable génomique,object,0,0.0,3
+FLT3ITD VAF,Mesure associée à FLT3-ITD ; définition de VAF/ratio à confirmer,Diagnostic,À confirmer,Absence conditionnelle possible ; valeurs > 1 à vérifier,float64,140,79.09604519774011,32
+ELN2017,Classe de risque ELN publiée avec la cohorte,Diagnostic,Favorable / Intermediate / Adverse,Référence clinique,object,0,0.0,3
+FAB,Classe morphologique French-American-British,Diagnostic,Catégorie,Covariable descriptive,object,0,0.0,9
+Induction cycles [n],Nombre de cycles effectivement reçus,Après traitement,Nombre,Exclure d'une prédiction au diagnostic,float64,0,0.0,2
+Day 15 bone marrow blasts,Statut de clairance des blastes à J15,Après traitement,Catégorie,Exclure d'une prédiction au diagnostic,object,3,1.694915254237288,2
+CR1,Obtention d'une première rémission complète,Après traitement,CR1 / no CR1,Exclure d'une prédiction au diagnostic,object,0,0.0,2
+Allogeneic HSCT,Greffe allogénique réalisée pendant la prise en charge,Après traitement,Transplant / non Transplant,Exclure d'une prédiction au diagnostic,object,0,0.0,2
+Death Event,"Décès observé (1), observation censurée (0)",Issue,0 / 1,Cible de survie ; jamais une entrée,int64,0,0.0,2
+OS [months],Du diagnostic au décès ou au dernier suivi,Issue,Mois,Durée observée ; cible de survie,float64,0,0.0,168
+Relapse Event,Indicateur de rechute publié,Issue,0 / 1,Issue secondaire ; vérifier la population éligible,float64,5,2.824858757062147,2
+Relapse Date,Date de rechute si une rechute a été observée,Issue,Date,Absence souvent structurelle,datetime64[ns],107,60.451977401129945,68
+RFS [months],Survie sans rechute des patients ayant obtenu une rémission,Issue,Mois,Issue secondaire ; absences souvent structurelles,float64,53,29.943502824858758,119

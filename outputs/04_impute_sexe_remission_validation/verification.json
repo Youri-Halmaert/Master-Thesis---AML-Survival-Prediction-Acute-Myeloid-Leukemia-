@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "input/model/code/prediction hashes",
+    "chronology of freezes",
+    "patient separation in all folds",
+    "all 177 OOF and 75 target predictions per model",
+    "sex included",
+    "probability bounds and survival monotonicity",
+    "independent remission Brier and survival concordance"
+  ],
+  "internal_predictions_per_task": 708,
+  "external_predictions_per_task": 300
+}

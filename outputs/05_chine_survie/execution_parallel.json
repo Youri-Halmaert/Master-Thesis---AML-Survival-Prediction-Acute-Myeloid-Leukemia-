@@ -1,0 +1,7 @@
+{
+  "started_utc": "2026-11-02T21:51:01.182882+00:00",
+  "driver_sha256": "4ab34d33aeaa357f6921fa3c4864f5d29198eebf4f669d9bd217d30b7aef7cab",
+  "workers": 4,
+  "protocol_sha256": "e065c0f71edf1a2dc57a676f526c3684e13444cf5a189ea81b6b272e1159a5d2",
+  "note": "Execution scheduling only; same split seeds, functions and frozen hyperparameters as serial runner."
+}

@@ -1,0 +1,29 @@
+﻿stage,model,candidate,inner,error,scope,fold
+inner,linear_combined,2,2,"Numerical error, because weights are too large. Consider increasing alpha.",Allemagne,3
+inner,linear_combined,3,2,"Numerical error, because weights are too large. Consider increasing alpha.",Allemagne,3
+inner,linear_combined,2,3,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,1
+inner,linear_combined,3,3,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,1
+inner,linear_proteomic,2,3,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,1
+inner,linear_proteomic,3,3,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,1
+inner,linear_proteomic,3,3,"Optimization terminated early, you might want to increase the number of iterations (max_iter=100000).",Chine,2
+inner,linear_combined,2,1,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,3
+inner,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,3
+inner,linear_combined,2,2,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,3
+inner,linear_combined,3,2,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,3
+inner,linear_proteomic,2,2,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,3
+inner,linear_proteomic,3,2,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,3
+inner,linear_combined,3,3,"Optimization terminated early, you might want to increase the number of iterations (max_iter=100000).",Chine,3
+inner,linear_proteomic,3,3,"Optimization terminated early, you might want to increase the number of iterations (max_iter=100000).",Chine,3
+inner,linear_combined,2,1,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,4
+inner,linear_combined,3,1,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,4
+inner,linear_proteomic,2,1,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,4
+inner,linear_proteomic,3,1,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,4
+inner,linear_combined,2,2,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,5
+inner,linear_combined,3,2,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,5
+inner,linear_proteomic,3,3,"Numerical error, because weights are too large. Consider increasing alpha.",Chine,5
+inner,linear_combined,3,2,"Optimization terminated early, you might want to increase the number of iterations (max_iter=100000).",Regroupe,1
+inner,linear_combined,3,1,"Optimization terminated early, you might want to increase the number of iterations (max_iter=100000).",Regroupe,2
+inner,linear_combined,3,1,"Optimization terminated early, you might want to increase the number of iterations (max_iter=100000).",Regroupe,4
+inner,linear_combined,3,3,"Optimization terminated early, you might want to increase the number of iterations (max_iter=100000).",Regroupe,4
+inner,linear_proteomic,2,3,"Numerical error, because weights are too large. Consider increasing alpha.",Regroupe,4
+inner,linear_proteomic,3,3,"Numerical error, because weights are too large. Consider increasing alpha.",Regroupe,4

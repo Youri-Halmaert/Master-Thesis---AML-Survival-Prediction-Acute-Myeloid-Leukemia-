@@ -1,0 +1,33 @@
+{
+  "seed": 20261104,
+  "patients": 252,
+  "panels": {
+    "mito_panel_5": [
+      "FAM49B",
+      "CSK",
+      "NUP88",
+      "TPR",
+      "MRPL19"
+    ],
+    "therapeutic_targets_2": [
+      "BCL2",
+      "CD47"
+    ]
+  },
+  "external_validation": false,
+  "prior_manifest": "293046ab8a7676023170cde46025faf48f1d69c1211b2a5870a5202a32c02875",
+  "prior_audit": "979d313700f17df39412a9f396f15506727c31f934a779e77e0cf17669041f5f",
+  "article": "df0e2ad3bdacca33edefa9ae5bc559cac66a56b5365f7dbdbb399bb3aba83300",
+  "protocol": "4cf0a7c608ca27922048e2a763faba577de378d14ae7f42ed19c35de1ed6cd9e",
+  "code": {
+    "src/aml_targets.py": "42b5d99eb349fb7ce18ebf9d6e5ec9c2b8635d3a4ba30181fe9f9082ce876133",
+    "src/aml_pool.py": "f6e18ae0c9bc618f6e425647a737016c8fdad39ab9b706ae892e90c4554a04ba",
+    "src/aml_imputed_validation.py": "cbc71153e29561a4f9b886e957641257455ce9ea97f0a27b5415a1cd977750d7"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scikit-survival": "0.28.0"
+  }
+}

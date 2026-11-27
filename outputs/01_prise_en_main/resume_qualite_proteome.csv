@@ -1,0 +1,13 @@
+﻿Indicateur,Valeur
+Groupes non imputés,6536.0
+Groupes imputés publiés,5207.0
+Valeurs manquantes dans le non-imputé (%),14.987569929949036
+Absences minimum par patient (%),6.395348837209303
+Absences médianes par patient (%),12.714198286413708
+Absences maximum par patient (%),90.77417380660955
+Patients à plus de 50 % de mesures absentes,3.0
+Groupes sans mesure observée,6.0
+Groupes à variance observée nulle,0.0
+Groupes sans symbole de gène,14.0
+Groupes avec plusieurs symboles (séparateur ;),87.0
+Groupes à au moins 80 % de valeurs observées,5023.0

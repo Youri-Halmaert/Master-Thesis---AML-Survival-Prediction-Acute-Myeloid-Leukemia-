@@ -1,0 +1,19 @@
+{
+  "source_files_unchanged": true,
+  "class_probabilities_verified": true,
+  "xlsx_horizon_rows_verified": 88,
+  "xlsx_class_rows_verified": 22,
+  "confusion_totals_verified": true,
+  "xlsx_error_cells": 0,
+  "code_sha256": {
+    "C:\\Users\\youri\\.codex\\visualizations\\2026\\11\\18\\01a1ef51-cb5b-76e0-8a66-97cb2e3db7be\\outputs\\chantier3\\run_horizons.py": "a955c8c5c3204d70d5eb1965a4296133610d00d9a23a0b4c495eb073cb6f1a3e",
+    "C:\\Users\\youri\\.codex\\visualizations\\2026\\11\\18\\01a1ef51-cb5b-76e0-8a66-97cb2e3db7be\\outputs\\chantier3\\prepare_confusions.py": "cfda19a8c1cb508a6200f7af5cd09aa7fd3ff4716b502146b127b7939e1f3b5b",
+    "C:\\Users\\youri\\.codex\\visualizations\\2026\\11\\18\\01a1ef51-cb5b-76e0-8a66-97cb2e3db7be\\outputs\\chantier3\\build_horizons.mjs": "902ee97a9d2e0a65b38ea9af77f967621942762d259653859813b2afa7f992da",
+    "C:\\Users\\youri\\.codex\\visualizations\\2026\\11\\18\\01a1ef51-cb5b-76e0-8a66-97cb2e3db7be\\outputs\\chantier3\\verify_horizons.py": "be26dc8fee8d90faec41e33478a453424213410eb4ad0df61b91566f763c34e9",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\src\\aml_optimisation.py": "9ca22a24451a45290d4e0d0be097f34801da42896f5d9a58142c5d71c7eda347",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\src\\aml_china_models.py": "ccdccde8aa0f5eec1421c2e7369ba1ab607cacb1c6bb0b2cb85c6f57ec8b2485",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\src\\aml_pool.py": "f6e18ae0c9bc618f6e425647a737016c8fdad39ab9b706ae892e90c4554a04ba",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\src\\aml_imputed_validation.py": "cbc71153e29561a4f9b886e957641257455ce9ea97f0a27b5415a1cd977750d7",
+    "C:\\Users\\youri\\Downloads\\Cohort1-Germany\\Projet de recherche\\outputs\\11_analyse_nouveaux_20261112\\model.py": "467672c6dd3acb44be2ece4f70fbf0cb56a8801cb9e1cebc2d6296c92d03446b"
+  }
+}

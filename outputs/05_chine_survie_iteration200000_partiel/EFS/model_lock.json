@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-02T21:48:44.636881+00:00",
+  "protocol_sha256": "d306328d8265c2931c2e2ca0f636a56e7978ee265dc5c598300155ce6c5fd0f2",
+  "model_sha256": "890d39b19defe3c9eae4ebf9a96934bc9baee3480457e48c626e66dfb45b055a",
+  "choices": {
+    "proteomic": 0.5,
+    "combined": 1.0
+  },
+  "n": 374,
+  "external_validated": false
+}

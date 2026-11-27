@@ -1,0 +1,5 @@
+﻿fold,cohort,model,n,events,harrell,uno36,brier12,brier24
+1,CPTAC,null,159,104,0.5,,,
+1,CPTAC,clinical,159,104,0.5919563875745731,,,
+1,CPTAC,pca_proteomic,159,104,0.4984571075910307,,,
+1,CPTAC,pca_combined,159,104,0.5984365356922444,,,

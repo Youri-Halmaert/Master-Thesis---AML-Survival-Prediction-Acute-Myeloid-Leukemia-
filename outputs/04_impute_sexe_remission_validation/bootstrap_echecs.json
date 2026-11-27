@@ -1,0 +1,14 @@
+[
+  {
+    "iteration": 319,
+    "error": "Only one remission class in resample; paired metrics omitted"
+  },
+  {
+    "iteration": 404,
+    "error": "Only one remission class in resample; paired metrics omitted"
+  },
+  {
+    "iteration": 468,
+    "error": "Only one remission class in resample; paired metrics omitted"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "patients": 174,
+  "outer_partitions": 15,
+  "predictions": 2088,
+  "bootstrap_fits": 1050,
+  "embedded_figures": 5,
+  "source_sha256": "8f0cef2622696bf220a10facffe18f7ef56bf75ec1bd966397ccd821218fc2b8",
+  "engine_sha256": "8ee3de895b53c59cef76138a162936b67e9870bb0c950000b9d62a26ff481248"
+}

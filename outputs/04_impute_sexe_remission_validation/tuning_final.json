@@ -1,0 +1,1010 @@
+{
+  "survival": {
+    "proteomic": [
+      {
+        "fold": 1,
+        "fraction": 1.0,
+        "score": 0.5,
+        "proteins": 0
+      },
+      {
+        "fold": 1,
+        "fraction": 0.5,
+        "score": 0.5675422557609267,
+        "proteins": 39
+      },
+      {
+        "fold": 1,
+        "fraction": 0.2,
+        "score": 0.5286958953603297,
+        "proteins": 102
+      },
+      {
+        "fold": 1,
+        "fraction": 0.1,
+        "score": 0.5315219827716602,
+        "proteins": 139
+      },
+      {
+        "fold": 1,
+        "fraction": 0.05,
+        "score": 0.5358062141753723,
+        "proteins": 184
+      },
+      {
+        "fold": 2,
+        "fraction": 1.0,
+        "score": 0.5,
+        "proteins": 0
+      },
+      {
+        "fold": 2,
+        "fraction": 0.5,
+        "score": 0.6210265138882151,
+        "proteins": 24
+      },
+      {
+        "fold": 2,
+        "fraction": 0.2,
+        "score": 0.5654088436442046,
+        "proteins": 105
+      },
+      {
+        "fold": 2,
+        "fraction": 0.1,
+        "score": 0.6140377658407987,
+        "proteins": 166
+      },
+      {
+        "fold": 2,
+        "fraction": 0.05,
+        "score": 0.6307408892928252,
+        "proteins": 219
+      },
+      {
+        "fold": 3,
+        "fraction": 1.0,
+        "score": 0.5,
+        "proteins": 0
+      },
+      {
+        "fold": 3,
+        "fraction": 0.5,
+        "score": 0.6350844037169658,
+        "proteins": 41
+      },
+      {
+        "fold": 3,
+        "fraction": 0.2,
+        "score": 0.5855274881347348,
+        "proteins": 110
+      },
+      {
+        "fold": 3,
+        "fraction": 0.1,
+        "score": 0.5646570154348013,
+        "proteins": 154
+      }
+    ],
+    "combined": [
+      {
+        "fold": 1,
+        "fraction": 1.0,
+        "score": 0.7178227521992571,
+        "proteins": 0
+      },
+      {
+        "fold": 1,
+        "fraction": 0.5,
+        "score": 0.6774837373881019,
+        "proteins": 37
+      },
+      {
+        "fold": 2,
+        "fraction": 1.0,
+        "score": 0.65190167291507,
+        "proteins": 0
+      },
+      {
+        "fold": 2,
+        "fraction": 0.5,
+        "score": 0.6669207638136813,
+        "proteins": 32
+      },
+      {
+        "fold": 2,
+        "fraction": 0.2,
+        "score": 0.6667311115452945,
+        "proteins": 93
+      },
+      {
+        "fold": 2,
+        "fraction": 0.1,
+        "score": 0.6727975107374788,
+        "proteins": 142
+      },
+      {
+        "fold": 2,
+        "fraction": 0.05,
+        "score": 0.680210495036397,
+        "proteins": 181
+      },
+      {
+        "fold": 3,
+        "fraction": 1.0,
+        "score": 0.7746504447798583,
+        "proteins": 0
+      },
+      {
+        "fold": 3,
+        "fraction": 0.5,
+        "score": 0.789558918511459,
+        "proteins": 38
+      }
+    ]
+  },
+  "remission": {
+    "clinical": [
+      {
+        "fold": 1,
+        "C": 0.001,
+        "score": 0.2046353905863436
+      },
+      {
+        "fold": 1,
+        "C": 0.01,
+        "score": 0.2015493225489049
+      },
+      {
+        "fold": 1,
+        "C": 0.1,
+        "score": 0.2001828090662953
+      },
+      {
+        "fold": 1,
+        "C": 1.0,
+        "score": 0.20341307524124672
+      },
+      {
+        "fold": 1,
+        "C": 10.0,
+        "score": 0.20423823766433818
+      },
+      {
+        "fold": 2,
+        "C": 0.001,
+        "score": 0.20362449601415586
+      },
+      {
+        "fold": 2,
+        "C": 0.01,
+        "score": 0.19378446452087217
+      },
+      {
+        "fold": 2,
+        "C": 0.1,
+        "score": 0.17648648295087377
+      },
+      {
+        "fold": 2,
+        "C": 1.0,
+        "score": 0.17401619997250825
+      },
+      {
+        "fold": 2,
+        "C": 10.0,
+        "score": 0.17444827065473656
+      },
+      {
+        "fold": 3,
+        "C": 0.001,
+        "score": 0.2105796948937294
+      },
+      {
+        "fold": 3,
+        "C": 0.01,
+        "score": 0.19870627000990665
+      },
+      {
+        "fold": 3,
+        "C": 0.1,
+        "score": 0.168597088871493
+      },
+      {
+        "fold": 3,
+        "C": 1.0,
+        "score": 0.1567231349831274
+      },
+      {
+        "fold": 3,
+        "C": 10.0,
+        "score": 0.15532616181369122
+      }
+    ],
+    "proteomic": [
+      {
+        "fold": 1,
+        "C": 0.001,
+        "score": 0.22125948086670094
+      },
+      {
+        "fold": 1,
+        "C": 0.01,
+        "score": 0.2578558569654153
+      },
+      {
+        "fold": 1,
+        "C": 0.1,
+        "score": 0.28823066713100715
+      },
+      {
+        "fold": 1,
+        "C": 1.0,
+        "score": 0.30787647284033864
+      },
+      {
+        "fold": 1,
+        "C": 10.0,
+        "score": 0.32110248993396934
+      },
+      {
+        "fold": 2,
+        "C": 0.001,
+        "score": 0.21008428229134213
+      },
+      {
+        "fold": 2,
+        "C": 0.01,
+        "score": 0.24604989857923792
+      },
+      {
+        "fold": 2,
+        "C": 0.1,
+        "score": 0.28199622729469076
+      },
+      {
+        "fold": 2,
+        "C": 1.0,
+        "score": 0.3069896290827712
+      },
+      {
+        "fold": 2,
+        "C": 10.0,
+        "score": 0.3252282654139818
+      },
+      {
+        "fold": 3,
+        "C": 0.001,
+        "score": 0.20542026798660282
+      },
+      {
+        "fold": 3,
+        "C": 0.01,
+        "score": 0.2125989647611949
+      },
+      {
+        "fold": 3,
+        "C": 0.1,
+        "score": 0.2274030962671099
+      },
+      {
+        "fold": 3,
+        "C": 1.0,
+        "score": 0.23826886216348458
+      },
+      {
+        "fold": 3,
+        "C": 10.0,
+        "score": 0.24476614372643304
+      }
+    ],
+    "combined": [
+      {
+        "fold": 1,
+        "C": 0.001,
+        "score": 0.2209195901390055
+      },
+      {
+        "fold": 1,
+        "C": 0.01,
+        "score": 0.25651811810091774
+      },
+      {
+        "fold": 1,
+        "C": 0.1,
+        "score": 0.2860878374288136
+      },
+      {
+        "fold": 1,
+        "C": 1.0,
+        "score": 0.3046341125638433
+      },
+      {
+        "fold": 1,
+        "C": 10.0,
+        "score": 0.31648612431374296
+      },
+      {
+        "fold": 2,
+        "C": 0.001,
+        "score": 0.20941496247211283
+      },
+      {
+        "fold": 2,
+        "C": 0.01,
+        "score": 0.24434277110689112
+      },
+      {
+        "fold": 2,
+        "C": 0.1,
+        "score": 0.2797813148140236
+      },
+      {
+        "fold": 2,
+        "C": 1.0,
+        "score": 0.304925357085912
+      },
+      {
+        "fold": 2,
+        "C": 10.0,
+        "score": 0.32384347249679657
+      },
+      {
+        "fold": 3,
+        "C": 0.001,
+        "score": 0.2045529040956969
+      },
+      {
+        "fold": 3,
+        "C": 0.01,
+        "score": 0.2108810184932802
+      },
+      {
+        "fold": 3,
+        "C": 0.1,
+        "score": 0.22565033752330765
+      },
+      {
+        "fold": 3,
+        "C": 1.0,
+        "score": 0.2368287050648268
+      },
+      {
+        "fold": 3,
+        "C": 10.0,
+        "score": 0.243994020511621
+      }
+    ]
+  },
+  "warnings": [
+    {
+      "context": "final/inner1/combined",
+      "category": "ConvergenceWarning",
+      "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=200000)."
+    },
+    {
+      "context": "final/inner1/combined",
+      "category": "path_failure",
+      "message": "Numerical warning: final/inner1/combined"
+    },
+    {
+      "context": "final/recover/0.2",
+      "category": "ConvergenceWarning",
+      "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=200000)."
+    },
+    {
+      "context": "final/recover/0.2",
+      "category": "failed",
+      "message": "Numerical warning: final/recover/0.2"
+    },
+    {
+      "context": "final/recover/0.1",
+      "category": "ConvergenceWarning",
+      "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=200000)."
+    },
+    {
+      "context": "final/recover/0.1",
+      "category": "failed",
+      "message": "Numerical warning: final/recover/0.1"
+    },
+    {
+      "context": "final/recover/0.05",
+      "category": "ConvergenceWarning",
+      "message": "Optimization terminated early, you might want to increase the number of iterations (max_iter=200000)."
+    },
+    {
+      "context": "final/recover/0.05",
+      "category": "failed",
+      "message": "Numerical warning: final/recover/0.05"
+    },
+    {
+      "context": "final/inner3/proteomic",
+      "category": "path_failure",
+      "message": "Numerical error, because weights are too large. Consider increasing alpha."
+    },
+    {
+      "context": "final/recover/1.0",
+      "category": "UserWarning",
+      "message": "all coefficients are zero, consider decreasing alpha."
+    },
+    {
+      "context": "final/recover/0.05",
+      "category": "failed",
+      "message": "Numerical error, because weights are too large. Consider increasing alpha."
+    },
+    {
+      "context": "final/inner3/combined",
+      "category": "path_failure",
+      "message": "Numerical error, because weights are too large. Consider increasing alpha."
+    },
+    {
+      "context": "final/recover/0.2",
+      "category": "failed",
+      "message": "Numerical error, because weights are too large. Consider increasing alpha."
+    },
+    {
+      "context": "final/recover/0.1",
+      "category": "failed",
+      "message": "Numerical error, because weights are too large. Consider increasing alpha."
+    },
+    {
+      "context": "final/recover/0.05",
+      "category": "failed",
+      "message": "Numerical error, because weights are too large. Consider increasing alpha."
+    }
+  ],
+  "splits": [
+    {
+      "fold": 1,
+      "train_ids": [
+        "F65",
+        "F59",
+        "F94",
+        "F101",
+        "F105",
+        "F108",
+        "F110",
+        "F102",
+        "F29",
+        "F115",
+        "F123",
+        "F124",
+        "F125",
+        "F19",
+        "F135",
+        "F27",
+        "F35",
+        "F106",
+        "F36",
+        "F14",
+        "F119",
+        "F111",
+        "F121",
+        "F38",
+        "F131",
+        "F133",
+        "F145",
+        "F113",
+        "F9",
+        "F18",
+        "F148",
+        "F162",
+        "F164",
+        "F166",
+        "F51",
+        "F152",
+        "F142",
+        "F150",
+        "F151",
+        "F154",
+        "F155",
+        "F157",
+        "F158",
+        "F174",
+        "F168",
+        "F167",
+        "F134",
+        "F107",
+        "F20",
+        "F70",
+        "F173",
+        "F172",
+        "F66",
+        "F163",
+        "F26",
+        "F22",
+        "F176",
+        "F149",
+        "F177",
+        "F99",
+        "F109",
+        "F179",
+        "F175",
+        "F53",
+        "F75",
+        "F74",
+        "F76",
+        "F37",
+        "F77",
+        "F78",
+        "F13",
+        "F91",
+        "F93",
+        "F16",
+        "F98",
+        "F25",
+        "F24",
+        "F96",
+        "F100",
+        "F97",
+        "F86",
+        "F129",
+        "F122",
+        "F132",
+        "F30",
+        "F17",
+        "F88",
+        "F68",
+        "F71",
+        "F6",
+        "F49",
+        "F44",
+        "F45",
+        "F5",
+        "F50",
+        "F46",
+        "F1",
+        "F12",
+        "F72",
+        "F2",
+        "F61",
+        "F43",
+        "F34",
+        "F62",
+        "F52",
+        "F67",
+        "F73",
+        "F28",
+        "F64",
+        "F11",
+        "F23",
+        "F84",
+        "F80",
+        "F83",
+        "F81",
+        "F181",
+        "F21",
+        "F85"
+      ],
+      "test_ids": [
+        "F103",
+        "F104",
+        "F112",
+        "F116",
+        "F128",
+        "F130",
+        "F32",
+        "F136",
+        "F7",
+        "F41",
+        "F39",
+        "F117",
+        "F120",
+        "F126",
+        "F127",
+        "F137",
+        "F138",
+        "F143",
+        "F144",
+        "F146",
+        "F114",
+        "F118",
+        "F4",
+        "F165",
+        "F141",
+        "F156",
+        "F161",
+        "F139",
+        "F178",
+        "F159",
+        "F160",
+        "F171",
+        "F170",
+        "F60",
+        "F140",
+        "F169",
+        "F54",
+        "F89",
+        "F90",
+        "F42",
+        "F95",
+        "F10",
+        "F79",
+        "F57",
+        "F69",
+        "F8",
+        "F58",
+        "F33",
+        "F55",
+        "F56",
+        "F15",
+        "F63",
+        "F47",
+        "F92",
+        "F48",
+        "F82",
+        "F87",
+        "F180",
+        "F31"
+      ]
+    },
+    {
+      "fold": 2,
+      "train_ids": [
+        "F103",
+        "F104",
+        "F108",
+        "F110",
+        "F112",
+        "F116",
+        "F123",
+        "F124",
+        "F125",
+        "F128",
+        "F130",
+        "F19",
+        "F32",
+        "F136",
+        "F27",
+        "F35",
+        "F106",
+        "F14",
+        "F119",
+        "F7",
+        "F41",
+        "F39",
+        "F111",
+        "F117",
+        "F120",
+        "F121",
+        "F126",
+        "F127",
+        "F38",
+        "F133",
+        "F137",
+        "F138",
+        "F143",
+        "F144",
+        "F145",
+        "F146",
+        "F113",
+        "F114",
+        "F118",
+        "F4",
+        "F9",
+        "F148",
+        "F164",
+        "F165",
+        "F166",
+        "F51",
+        "F141",
+        "F151",
+        "F154",
+        "F157",
+        "F158",
+        "F156",
+        "F161",
+        "F139",
+        "F168",
+        "F167",
+        "F134",
+        "F70",
+        "F178",
+        "F173",
+        "F159",
+        "F172",
+        "F160",
+        "F171",
+        "F170",
+        "F60",
+        "F140",
+        "F169",
+        "F54",
+        "F109",
+        "F179",
+        "F75",
+        "F37",
+        "F89",
+        "F90",
+        "F42",
+        "F95",
+        "F96",
+        "F100",
+        "F97",
+        "F86",
+        "F129",
+        "F132",
+        "F30",
+        "F17",
+        "F88",
+        "F10",
+        "F79",
+        "F68",
+        "F71",
+        "F57",
+        "F69",
+        "F44",
+        "F8",
+        "F58",
+        "F33",
+        "F55",
+        "F50",
+        "F1",
+        "F12",
+        "F56",
+        "F15",
+        "F34",
+        "F63",
+        "F67",
+        "F73",
+        "F64",
+        "F47",
+        "F92",
+        "F48",
+        "F23",
+        "F84",
+        "F82",
+        "F181",
+        "F87",
+        "F180",
+        "F85",
+        "F31"
+      ],
+      "test_ids": [
+        "F65",
+        "F59",
+        "F94",
+        "F101",
+        "F105",
+        "F102",
+        "F29",
+        "F115",
+        "F135",
+        "F36",
+        "F131",
+        "F18",
+        "F162",
+        "F152",
+        "F142",
+        "F150",
+        "F155",
+        "F174",
+        "F107",
+        "F20",
+        "F66",
+        "F163",
+        "F26",
+        "F22",
+        "F176",
+        "F149",
+        "F177",
+        "F99",
+        "F175",
+        "F53",
+        "F74",
+        "F76",
+        "F77",
+        "F78",
+        "F13",
+        "F91",
+        "F93",
+        "F16",
+        "F98",
+        "F25",
+        "F24",
+        "F122",
+        "F6",
+        "F49",
+        "F45",
+        "F5",
+        "F46",
+        "F72",
+        "F2",
+        "F61",
+        "F43",
+        "F62",
+        "F52",
+        "F28",
+        "F11",
+        "F80",
+        "F83",
+        "F81",
+        "F21"
+      ]
+    },
+    {
+      "fold": 3,
+      "train_ids": [
+        "F103",
+        "F65",
+        "F59",
+        "F94",
+        "F101",
+        "F104",
+        "F105",
+        "F102",
+        "F29",
+        "F112",
+        "F115",
+        "F116",
+        "F128",
+        "F130",
+        "F32",
+        "F135",
+        "F136",
+        "F36",
+        "F7",
+        "F41",
+        "F39",
+        "F117",
+        "F120",
+        "F126",
+        "F127",
+        "F131",
+        "F137",
+        "F138",
+        "F143",
+        "F144",
+        "F146",
+        "F114",
+        "F118",
+        "F4",
+        "F18",
+        "F162",
+        "F165",
+        "F152",
+        "F141",
+        "F142",
+        "F150",
+        "F155",
+        "F156",
+        "F161",
+        "F139",
+        "F174",
+        "F107",
+        "F20",
+        "F178",
+        "F159",
+        "F160",
+        "F66",
+        "F163",
+        "F171",
+        "F26",
+        "F22",
+        "F176",
+        "F170",
+        "F60",
+        "F149",
+        "F177",
+        "F140",
+        "F169",
+        "F99",
+        "F54",
+        "F175",
+        "F53",
+        "F74",
+        "F76",
+        "F77",
+        "F78",
+        "F13",
+        "F89",
+        "F90",
+        "F91",
+        "F93",
+        "F42",
+        "F95",
+        "F16",
+        "F98",
+        "F25",
+        "F24",
+        "F122",
+        "F10",
+        "F79",
+        "F6",
+        "F57",
+        "F49",
+        "F69",
+        "F8",
+        "F58",
+        "F45",
+        "F33",
+        "F5",
+        "F55",
+        "F46",
+        "F56",
+        "F15",
+        "F72",
+        "F2",
+        "F61",
+        "F43",
+        "F63",
+        "F62",
+        "F52",
+        "F28",
+        "F11",
+        "F47",
+        "F92",
+        "F48",
+        "F80",
+        "F83",
+        "F81",
+        "F82",
+        "F87",
+        "F21",
+        "F180",
+        "F31"
+      ],
+      "test_ids": [
+        "F108",
+        "F110",
+        "F123",
+        "F124",
+        "F125",
+        "F19",
+        "F27",
+        "F35",
+        "F106",
+        "F14",
+        "F119",
+        "F111",
+        "F121",
+        "F38",
+        "F133",
+        "F145",
+        "F113",
+        "F9",
+        "F148",
+        "F164",
+        "F166",
+        "F51",
+        "F151",
+        "F154",
+        "F157",
+        "F158",
+        "F168",
+        "F167",
+        "F134",
+        "F70",
+        "F173",
+        "F172",
+        "F109",
+        "F179",
+        "F75",
+        "F37",
+        "F96",
+        "F100",
+        "F97",
+        "F86",
+        "F129",
+        "F132",
+        "F30",
+        "F17",
+        "F88",
+        "F68",
+        "F71",
+        "F44",
+        "F50",
+        "F1",
+        "F12",
+        "F34",
+        "F67",
+        "F73",
+        "F64",
+        "F23",
+        "F84",
+        "F181",
+        "F85"
+      ]
+    }
+  ]
+}

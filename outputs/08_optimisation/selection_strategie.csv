@@ -1,0 +1,13 @@
+﻿task,selected_model,outer_folds_selected
+remission,clinical_forest,3
+remission,clinical_linear,7
+remission,mito_linear,3
+remission,pathways_linear,1
+remission,pca_linear,1
+survival,clinical_forest,1
+survival,clinical_linear,1
+survival,pathways_forest,1
+survival,pathways_linear,2
+survival,pca_forest,1
+survival,pca_linear,7
+survival,therapeutic_forest,2

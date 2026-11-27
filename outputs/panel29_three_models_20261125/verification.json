@@ -1,0 +1,15 @@
+{
+  "n": 252,
+  "deaths": 98,
+  "proteins": 29,
+  "features": 33,
+  "outer_evaluations": 45,
+  "predictions": 2268,
+  "same_outer_and_inner_splits": true,
+  "all29_retained_in_preprocessing": true,
+  "archived_cox_predictions_and_all_metrics_reproduced": true,
+  "metrics_recomputed_from_oof_predictions": true,
+  "one_prediction_per_patient_repeat_model": true,
+  "numeric_failures": 0,
+  "elapsed_seconds": 207.40599999999904
+}

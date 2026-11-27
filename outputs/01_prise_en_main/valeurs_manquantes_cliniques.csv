@@ -1,0 +1,22 @@
+﻿variable,n_manquants,pct_manquants
+ID,0,0.0
+Sex,0,0.0
+Age at Diagnosis [Years],0,0.0
+Peripheral Blasts [%],0,0.0
+Bone marrow Blasts [%],0,0.0
+Precursor,0,0.0
+Karyotype,4,2.2598870056497176
+NPM1,0,0.0
+FLT3,0,0.0
+FLT3ITD VAF,140,79.09604519774011
+ELN2017,0,0.0
+FAB,0,0.0
+Induction cycles [n],0,0.0
+Day 15 bone marrow blasts,3,1.694915254237288
+CR1,0,0.0
+Allogeneic HSCT,0,0.0
+Death Event,0,0.0
+OS [months],0,0.0
+Relapse Event,5,2.824858757062147
+Relapse Date,107,60.451977401129945
+RFS [months],53,29.943502824858758

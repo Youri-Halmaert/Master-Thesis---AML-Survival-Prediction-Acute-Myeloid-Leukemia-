@@ -1,0 +1,4 @@
+﻿fold,model,alpha,inner_macro_uno36,n_genes,components
+1,clinical,1.0,0.6896966443479343,3587,
+1,pca_proteomic,10.0,0.565643274817511,3587,15.0
+1,pca_combined,1.0,0.6854304188509087,3587,15.0

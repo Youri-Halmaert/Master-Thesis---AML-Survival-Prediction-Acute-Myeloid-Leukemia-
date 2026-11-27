@@ -1,0 +1,286 @@
+{
+  "coverage": [
+    {
+      "cohorte": "Allemagne",
+      "cible": "OS",
+      "modele": "pca_linear",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "OS",
+      "modele": "therapeutic_forest",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "OS",
+      "modele": "pathways_forest",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "OS",
+      "modele": "mito_forest",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "OS",
+      "modele": "clinical_forest",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "OS",
+      "modele": "clinical_linear",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Chine",
+      "cible": "OS",
+      "modele": "therapeutic_linear",
+      "patients": 374,
+      "repetitions": 3,
+      "lignes": 1122,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Chine",
+      "cible": "OS",
+      "modele": "mito_linear",
+      "patients": 374,
+      "repetitions": 3,
+      "lignes": 1122,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Chine",
+      "cible": "OS",
+      "modele": "pca_linear",
+      "patients": 374,
+      "repetitions": 3,
+      "lignes": 1122,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Chine",
+      "cible": "OS",
+      "modele": "pathways_linear",
+      "patients": 374,
+      "repetitions": 3,
+      "lignes": 1122,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Chine",
+      "cible": "OS",
+      "modele": "clinical_linear",
+      "patients": 374,
+      "repetitions": 3,
+      "lignes": 1122,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Chine",
+      "cible": "OS",
+      "modele": "clinical_forest",
+      "patients": 374,
+      "repetitions": 3,
+      "lignes": 1122,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "BeatAML",
+      "cible": "OS",
+      "modele": "pca_combined",
+      "patients": 127,
+      "repetitions": 1,
+      "lignes": 127,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "BeatAML",
+      "cible": "OS",
+      "modele": "linear_combined",
+      "patients": 127,
+      "repetitions": 1,
+      "lignes": 127,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "BeatAML",
+      "cible": "OS",
+      "modele": "pca_proteomic",
+      "patients": 127,
+      "repetitions": 1,
+      "lignes": 127,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "BeatAML",
+      "cible": "OS",
+      "modele": "linear_proteomic",
+      "patients": 127,
+      "repetitions": 1,
+      "lignes": 127,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "BeatAML",
+      "cible": "OS",
+      "modele": "clinical",
+      "patients": 127,
+      "repetitions": 1,
+      "lignes": 127,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "CPTAC",
+      "cible": "OS",
+      "modele": "pca_combined",
+      "patients": 159,
+      "repetitions": 1,
+      "lignes": 159,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "CPTAC",
+      "cible": "OS",
+      "modele": "forest_proteomic",
+      "patients": 159,
+      "repetitions": 1,
+      "lignes": 159,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "CPTAC",
+      "cible": "OS",
+      "modele": "pca_proteomic",
+      "patients": 159,
+      "repetitions": 1,
+      "lignes": 159,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "CPTAC",
+      "cible": "OS",
+      "modele": "linear_combined",
+      "patients": 159,
+      "repetitions": 1,
+      "lignes": 159,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "CPTAC",
+      "cible": "OS",
+      "modele": "clinical",
+      "patients": 159,
+      "repetitions": 1,
+      "lignes": 159,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "CR1",
+      "modele": "mito_linear",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "CR1",
+      "modele": "therapeutic_linear",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "CR1",
+      "modele": "pathways_linear",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "CR1",
+      "modele": "pca_linear",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "CR1",
+      "modele": "clinical_forest",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    },
+    {
+      "cohorte": "Allemagne",
+      "cible": "CR1",
+      "modele": "clinical_linear",
+      "patients": 252,
+      "repetitions": 3,
+      "lignes": 756,
+      "jointure": "exacte"
+    }
+  ],
+  "source_sha256": {
+    "outputs/16_recapitulatif_20261118/recap_data.json": "45fc98d99090d28bb0cd83294c0bb82d00e353256cf74715ecc682b645f4dfa0",
+    "données allemandes/Data S1 Discovery Cohort.xlsx": "8f0cef2622696bf220a10facffe18f7ef56bf75ec1bd966397ccd821218fc2b8",
+    "outputs/04_impute_sexe_remission_validation/clinique_validation_evaluation.csv": "af00969bc93ad8ab57ddd30d96eeb422a0b1d2c340c16472e3d9e9c693bf01d5",
+    "données chinoises/blood_bld-2024-027692-mmc2.xlsx": "96e7f43e2da068abf3b6665f0a9c3a7ce347cb678b5dbe3c0af5b43b1660d4ce",
+    "outputs/11_analyse_nouveaux_20261112/results/beataml_clinique_preparee.csv": "593fbb44cbc1dc876a581122872e81c092478401853dae42ad7047880c2db4ac",
+    "outputs/11_analyse_nouveaux_20261112/results/cptac_clinique_preparee.csv": "2998117362864ff7c4f81d9b0bf4ea8fe30590e6f8a62bfc8d3b49e4b0e741f5",
+    "outputs/08_optimisation/predictions.csv": "a21102ab5ab7914c02d8deddff9ee2b227b75c540202586aca51cf1882896e02",
+    "outputs/09_chine_modeles/predictions.csv": "2b30dbe4df97a1350de06d287273ebab4a0c4ce0d723febefa7b42ef39a7a9a6",
+    "outputs/11_analyse_nouveaux_20261112/results/BeatAML/predictions.csv": "47f4ed5e16c4d1b47180af6e11fee11b52f9530fb79677c213fd997b05a96d8a",
+    "outputs/11_analyse_nouveaux_20261112/results/CPTAC/predictions.csv": "a012abb68f80ab4af8b23d7e765227d0bd4892971b9e9e50d5e2813da279eef9",
+    "outputs/11_analyse_nouveaux_20261112/results/BeatAML/resultats_sous_groupes.csv": "4f8efdacf6b39986d52637adc1b0433306029e847d2c898bb60aefab19e40314",
+    "outputs/11_analyse_nouveaux_20261112/results/CPTAC/resultats_sous_groupes.csv": "d42f3c39be353dd29e8d87285d789a4c5b4659d29937bf0df44f995051981b4c"
+  },
+  "rows": {
+    "survival": 224,
+    "horizons": 448,
+    "remission": 60
+  },
+  "checks": [
+    "28 sélections couvertes",
+    "Jointures exactes, un patient par répétition",
+    "Partition complète ELN/sexe/âge",
+    "Confusions réconciliées",
+    "Censure avant horizon exclue",
+    "Cas limites événements, censures et égalités testés",
+    "Concordance BeatAML/CPTAC égale aux scores archivés à 1e-12"
+  ],
+  "bootstrap_seed": 20261118,
+  "bootstrap_replicates": 500
+}

@@ -1,0 +1,15 @@
+﻿fold,inner,task,model,params,error
+1,2,survival,linear_proteomic,{'fraction': 0.05},"Numerical error, because weights are too large. Consider increasing alpha."
+1,2,survival,linear_combined,{'fraction': 0.05},Numerical warning: linear_combined
+3,1,survival,linear_proteomic,{'fraction': 0.05},"Numerical error, because weights are too large. Consider increasing alpha."
+3,1,survival,linear_combined,{'fraction': 0.2},"Numerical error, because weights are too large. Consider increasing alpha."
+3,1,survival,linear_combined,{'fraction': 0.1},"Numerical error, because weights are too large. Consider increasing alpha."
+3,1,survival,linear_combined,{'fraction': 0.05},"Numerical error, because weights are too large. Consider increasing alpha."
+3,3,survival,linear_proteomic,{'fraction': 0.05},"Numerical error, because weights are too large. Consider increasing alpha."
+3,3,survival,linear_combined,{'fraction': 0.05},"Numerical error, because weights are too large. Consider increasing alpha."
+4,2,survival,linear_proteomic,{'fraction': 0.2},Numerical warning: linear_proteomic
+4,2,survival,linear_proteomic,{'fraction': 0.1},Numerical warning: linear_proteomic
+4,2,survival,linear_proteomic,{'fraction': 0.05},Numerical warning: linear_proteomic
+4,2,survival,linear_combined,{'fraction': 0.2},Numerical warning: linear_combined
+4,2,survival,linear_combined,{'fraction': 0.1},Numerical warning: linear_combined
+4,2,survival,linear_combined,{'fraction': 0.05},Numerical warning: linear_combined

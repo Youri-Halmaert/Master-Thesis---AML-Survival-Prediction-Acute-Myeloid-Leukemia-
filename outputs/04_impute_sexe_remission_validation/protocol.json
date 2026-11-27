@@ -1,0 +1,74 @@
+{
+  "created_utc": "2026-10-31T13:31:24.667368+00:00",
+  "config": {
+    "version": 1,
+    "seed": 20261031,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "patients": "All 177 discovery patients; published imputed log2 matrix",
+    "features": "Unique single gene symbol in each cohort AND shared canonical UniProt accession",
+    "clinical": [
+      "age",
+      "sex_male",
+      "ELN_Intermediate",
+      "ELN_Adverse"
+    ],
+    "clinical_missing": "Training mode for ELN; no test-outcome-dependent exclusions",
+    "internal_scaling": "StandardScaler ddof=0 fitted on training only; training-constant proteins removed",
+    "external_scaling": "One prespecified rule: target-cohort mean/SD per protein on all 75 unlabeled proteomes; clinical scaling stays discovery-fitted",
+    "external_status": "Transductive cohort adaptation, not single-patient deployment; no recalibration on external outcomes",
+    "survival": "OS months + Death Event; Cox clinical (fixed ridge 1e-4), Cox elastic net protein/combined",
+    "cox_l1_ratio": 0.5,
+    "cox_fractions": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "cox_selection": "All 3 inner folds valid; sparsest within 0.01 of best mean Uno C36; then strongest penalty",
+    "cox_max_iter": 200000,
+    "cox_tol": 1e-06,
+    "combined_cox_clinical_penalty": 0.0,
+    "remission": "Recorded CR1 vs no CR1; article definition 45 days after last induction cycle, allowing residual cytopenias; not a fixed interval from diagnosis",
+    "logistic_C": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "logistic_selection": "All 3 inner folds valid; strongest L2 penalty within 0.005 of minimum mean Brier",
+    "logistic_penalty": "L2 on all predictors, including clinical predictors in combined model; intercept unpenalized",
+    "classification_threshold": 0.5,
+    "horizons_months": [
+      12.0,
+      24.0
+    ],
+    "uno_tau": 36.0,
+    "administrative_cap_metrics": 48.0,
+    "bootstrap_external": 500,
+    "external_bootstrap_scope": "Paired patient resampling of frozen predictions; conditional on fitted models and target scaling",
+    "sources_limit": "Published whole-cohort imputation cannot be replayed within CV; external ELN version retained as supplied"
+  },
+  "inputs": {
+    "discovery_workbook": "79d85a93d0b37ae1bfc87808a3c622658449ebe9f30118a9415e0c112acae259",
+    "external_workbook": "fe60999b4f5c610a17eb7e460ee13a2c1ee51a7528dd87e62823ba4af34af8ae"
+  },
+  "n_common_genes": 3823,
+  "mapping_sha256": "6995d5afdfe83de176d2e59e27edc3afa5a2915167bf80fe4b1e447341fc0c20",
+  "clinical_discovery_n": 177,
+  "CR1_discovery": {
+    "CR1": 125,
+    "no CR1": 52
+  },
+  "deaths_discovery": 67,
+  "external_clinical_read_during_prepare": false,
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scikit-survival": "0.28.0",
+    "lifelines": "0.30.3"
+  }
+}

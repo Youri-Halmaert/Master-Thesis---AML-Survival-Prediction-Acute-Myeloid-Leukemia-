@@ -1,0 +1,170 @@
+[
+  {
+    "endpoint": "OS",
+    "repeat": 2,
+    "fold": 1,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 2,
+    "fold": 2,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 2,
+    "fold": 2,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 2,
+    "fold": 1,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 2,
+    "fold": 3,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 2,
+    "fold": 4,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 2,
+    "fold": 3,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 2,
+    "fold": 4,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 2,
+    "fold": 5,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 3,
+    "fold": 1,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 2,
+    "fold": 5,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 3,
+    "fold": 1,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 3,
+    "fold": 3,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 3,
+    "fold": 2,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 3,
+    "fold": 2,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 3,
+    "fold": 3,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 3,
+    "fold": 4,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 3,
+    "fold": 5,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 3,
+    "fold": 4,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 3,
+    "fold": 5,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 1,
+    "fold": 2,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 1,
+    "fold": 2,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 1,
+    "fold": 3,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 1,
+    "fold": 3,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 1,
+    "fold": 5,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 1,
+    "fold": 4,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "OS",
+    "repeat": 1,
+    "fold": 5,
+    "exit_code": 0
+  },
+  {
+    "endpoint": "EFS",
+    "repeat": 1,
+    "fold": 4,
+    "exit_code": 0
+  }
+]

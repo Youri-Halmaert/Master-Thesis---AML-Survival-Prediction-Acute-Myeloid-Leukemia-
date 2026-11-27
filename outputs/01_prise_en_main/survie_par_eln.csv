@@ -1,0 +1,4 @@
+﻿ELN2017,Patients,Deces,Censures,Mediane_survie,Survie_12_mois,Survie_24_mois
+Favorable,57,12,45,Non atteinte pendant le suivi,0.8879882869799917,0.8038736846398562
+Intermediate,84,33,51,Non atteinte pendant le suivi,0.7287326388888897,0.6456488744981821
+Adverse,36,22,14,19.8 mois,0.6265984654731457,0.4703356382810771

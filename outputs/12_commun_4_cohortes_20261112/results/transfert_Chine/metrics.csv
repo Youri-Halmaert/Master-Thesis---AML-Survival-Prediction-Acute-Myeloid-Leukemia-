@@ -1,0 +1,5 @@
+﻿fold,cohort,model,n,events,harrell,uno36,brier12,brier24
+1,Chine,null,374,131,0.5,,,
+1,Chine,clinical,374,131,0.7028474576271186,,,
+1,Chine,pca_proteomic,374,131,0.5927593220338983,,,
+1,Chine,pca_combined,374,131,0.7085559322033899,,,

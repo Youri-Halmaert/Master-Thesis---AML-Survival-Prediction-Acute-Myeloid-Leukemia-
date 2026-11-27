@@ -1,0 +1,30 @@
+﻿cohorte,variable,groupe,n,deces,censure_statut_connu,statut_autre_ou_manquant,os_positive_statut_connu
+Allemagne découverte,ELN,Intermediate,84,33,51,0,84
+Allemagne découverte,ELN,Adverse,36,22,14,0,36
+Allemagne découverte,ELN,Favorable,57,12,45,0,57
+Allemagne découverte,Sexe,f,72,25,47,0,72
+Allemagne découverte,Sexe,m,105,42,63,0,105
+Allemagne validation,ELN,Favorable,49,17,32,0,49
+Allemagne validation,ELN,Intermediate,25,14,11,0,25
+Allemagne validation,ELN,Manquant,1,0,1,0,1
+Allemagne validation,Sexe,m,41,20,21,0,41
+Allemagne validation,Sexe,f,34,11,23,0,34
+Chine,ELN,Favorable,186,37,149,0,186
+Chine,ELN,Intermediate,69,28,41,0,69
+Chine,ELN,Adverse,119,66,53,0,119
+Chine,Sexe,F,167,48,119,0,167
+Chine,Sexe,M,207,83,124,0,207
+BeatAML avec protéome,ELN,Manquant,64,49,11,4,59
+BeatAML avec protéome,ELN,Intermediate,26,20,5,1,25
+BeatAML avec protéome,ELN,Favorable,54,19,28,7,47
+BeatAML avec protéome,ELN,Adverse,46,30,14,2,44
+BeatAML avec protéome,ELN,IntermediateOrAdverse,1,1,0,0,1
+BeatAML avec protéome,ELN,FavorableOrIntermediate,1,0,1,0,1
+BeatAML avec protéome,Sexe,Male,97,64,27,6,90
+BeatAML avec protéome,Sexe,Female,95,55,32,8,87
+CPTAC avec protéome,ELN,Adverse,63,38,25,0,62
+CPTAC avec protéome,ELN,Favorable,41,28,13,0,40
+CPTAC avec protéome,ELN,Intermediate,48,35,13,0,48
+CPTAC avec protéome,ELN,Manquant,11,7,4,0,11
+CPTAC avec protéome,Sexe,Male,66,41,25,0,66
+CPTAC avec protéome,Sexe,Female,97,67,30,0,95

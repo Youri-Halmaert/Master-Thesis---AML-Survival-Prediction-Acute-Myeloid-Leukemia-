@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "patients": 374,
+  "outer_partitions": 30,
+  "inner_partitions": 90,
+  "model_endpoint_rows": 52,
+  "complete_rows": 52,
+  "prediction_rows": 37400,
+  "expected_prediction_rows_if_complete": 37400,
+  "remission_available": false,
+  "metrics_recomputed": true,
+  "shap_additivity_max_error": 2.842170943040401e-14,
+  "failed_candidates": 89
+}
